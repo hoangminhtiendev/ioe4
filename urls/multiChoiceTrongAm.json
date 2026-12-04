@@ -1,0 +1,2812 @@
+{
+  "theory": "Quy tắc 1 – Danh từ, tính từ 2 âm tiết, danh từ ghép và thứ trong tuần thường nhấn âm 1. – VD: TEACH-er, SUN-ny, BOOK-shop, MON-day\nQuy tắc 2 – Động từ 2 âm tiết, giới từ có âm đầu nhẹ và số -teen thường nhấn âm 2. – VD: en-JOY, be-HIND, fif-TEEN\nQuy tắc 3 – Từ thêm đuôi -ly, -er, -ing vẫn nhấn giống như từ gốc. – VD: LOUD-ly, SING-er, CAMP-ing\nQuy tắc 4 – Từ 3 âm tiết: âm đầu nhẹ thì nhấn âm 2, âm giữa nhẹ thì nhấn âm 1. – VD: ba-NA-na, CIN-e-ma\nÔn tập – Nghe, vỗ tay, rồi chọn.",
+  "topics": [
+    {
+      "id": 1,
+      "text": "",
+      "imageUrl": "",
+      "scenes": [
+        {
+          "id": 1,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. classroom",
+            "B. listen",
+            "C. relaxing",
+            "D. messy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. relaxing\n👉 relaxing nhấn trọng âm ở âm tiết thứ 2; classroom, listen, messy nhấn ở âm tiết thứ 1.\n🔤 A. classroom /ˈklæsruːm/ · B. listen /ˈlɪsən/ · C. relaxing /rɪˈlæksɪŋ/ · D. messy /ˈmesi/"
+        },
+        {
+          "id": 2,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. busy",
+            "B. today",
+            "C. picture",
+            "D. forest"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. today\n👉 today nhấn trọng âm ở âm tiết thứ 2; busy, picture, forest nhấn ở âm tiết thứ 1.\n🔤 A. busy /ˈbɪzi/ · B. today /təˈdeɪ/ · C. picture /ˈpɪktʃə/ · D. forest /ˈfɒrɪst/"
+        },
+        {
+          "id": 3,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. April",
+            "B. December",
+            "C. arrive",
+            "D. nineteen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. April\n👉 April nhấn trọng âm ở âm tiết thứ 1; December, arrive, nineteen nhấn ở âm tiết thứ 2.\n🔤 A. April /ˈeɪprəl/ · B. December /dɪˈsembə/ · C. arrive /əˈraɪv/ · D. nineteen /ˈnaɪntiːn/"
+        },
+        {
+          "id": 4,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pancake",
+            "B. Wednesday",
+            "C. factory",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. banana\n👉 banana nhấn trọng âm ở âm tiết thứ 2; pancake, Wednesday, factory nhấn ở âm tiết thứ 1.\n🔤 A. pancake /ˈpæŋkeɪk/ · B. Wednesday /ˈwenzdeɪ/ · C. factory /ˈfæktəri/ · D. banana /bəˈnɑːnə/"
+        },
+        {
+          "id": 5,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bakery",
+            "B. fifteen",
+            "C. yesterday",
+            "D. village"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; bakery, yesterday, village nhấn ở âm tiết thứ 1.\n🔤 A. bakery /ˈbeɪkəri/ · B. fifteen /ˈfɪftiːn/ · C. yesterday /ˈjestəˌdeɪ/ · D. village /ˈvɪlɪdʒ/"
+        },
+        {
+          "id": 6,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hungry",
+            "B. garden",
+            "C. thirteen",
+            "D. August"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. thirteen\n👉 thirteen nhấn trọng âm ở âm tiết thứ 2; hungry, garden, August nhấn ở âm tiết thứ 1.\n🔤 A. hungry /ˈhʌŋgri/ · B. garden /ˈgɑːdən/ · C. thirteen /ˈθɜːtiːn/ · D. August /ˈɔːgəst/"
+        },
+        {
+          "id": 7,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. umbrella",
+            "B. farmer",
+            "C. hotel",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. farmer\n👉 farmer nhấn trọng âm ở âm tiết thứ 1; umbrella, hotel, enjoy nhấn ở âm tiết thứ 2.\n🔤 A. umbrella /ʌmˈbrelə/ · B. farmer /ˈfɑːmə/ · C. hotel /həʊˈtel/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 8,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. panda",
+            "B. beside",
+            "C. family",
+            "D. monkey"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. beside\n👉 beside nhấn trọng âm ở âm tiết thứ 2; panda, family, monkey nhấn ở âm tiết thứ 1.\n🔤 A. panda /ˈpændə/ · B. beside /bɪˈsaɪd/ · C. family /ˈfæmɪli/ · D. monkey /ˈmʌŋki/"
+        },
+        {
+          "id": 9,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. skating",
+            "B. study",
+            "C. city",
+            "D. between"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. between\n👉 between nhấn trọng âm ở âm tiết thứ 2; skating, study, city nhấn ở âm tiết thứ 1.\n🔤 A. skating /ˈskeɪtɪŋ/ · B. study /ˈstʌdi/ · C. city /ˈsɪti/ · D. between /bɪˈtwiːn/"
+        },
+        {
+          "id": 10,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. actor",
+            "B. Friday",
+            "C. gymnastics",
+            "D. shopping"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. gymnastics\n👉 gymnastics nhấn trọng âm ở âm tiết thứ 2; actor, Friday, shopping nhấn ở âm tiết thứ 1.\n🔤 A. actor /ˈæktə/ · B. Friday /ˈfraɪdeɪ/ · C. gymnastics /dʒɪmˈnæstɪks/ · D. shopping /ˈʃɒpɪŋ/"
+        },
+        {
+          "id": 11,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. about",
+            "B. doctor",
+            "C. October",
+            "D. spaghetti"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. doctor\n👉 doctor nhấn trọng âm ở âm tiết thứ 1; about, October, spaghetti nhấn ở âm tiết thứ 2.\n🔤 A. about /əˈbaʊt/ · B. doctor /ˈdɒktə/ · C. October /ɒkˈtəʊbə/ · D. spaghetti /spəˈgeti/"
+        },
+        {
+          "id": 12,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. again",
+            "B. tomato",
+            "C. potato",
+            "D. tidy"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. tidy\n👉 tidy nhấn trọng âm ở âm tiết thứ 1; again, tomato, potato nhấn ở âm tiết thứ 2.\n🔤 A. again /əˈgen/ · B. tomato /təˈmɑːtəʊ/ · C. potato /pəˈteɪtəʊ/ · D. tidy /ˈtaɪdi/"
+        },
+        {
+          "id": 13,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. windy",
+            "B. cheerful",
+            "C. crocodile",
+            "D. exciting"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. exciting\n👉 exciting nhấn trọng âm ở âm tiết thứ 2; windy, cheerful, crocodile nhấn ở âm tiết thứ 1.\n🔤 A. windy /ˈwɪndi/ · B. cheerful /ˈtʃɪəfəl/ · C. crocodile /ˈkrɒkəˌdaɪl/ · D. exciting /ɪkˈsaɪtɪŋ/"
+        },
+        {
+          "id": 14,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. campfire",
+            "B. taxi",
+            "C. castle",
+            "D. across"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. across\n👉 across nhấn trọng âm ở âm tiết thứ 2; campfire, taxi, castle nhấn ở âm tiết thứ 1.\n🔤 A. campfire /ˈkæmpfaɪə/ · B. taxi /ˈtæksi/ · C. castle /ˈkæsəl/ · D. across /əˈkrɒs/"
+        },
+        {
+          "id": 15,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pizza",
+            "B. rainy",
+            "C. holiday",
+            "D. behind"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. behind\n👉 behind nhấn trọng âm ở âm tiết thứ 2; pizza, rainy, holiday nhấn ở âm tiết thứ 1.\n🔤 A. pizza /ˈpiːtsə/ · B. rainy /ˈreɪni/ · C. holiday /ˈhɒlɪˌdeɪ/ · D. behind /bɪˈhaɪnd/"
+        },
+        {
+          "id": 16,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cupcake",
+            "B. eighteen",
+            "C. subway",
+            "D. cousin"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. eighteen\n👉 eighteen nhấn trọng âm ở âm tiết thứ 2; cupcake, subway, cousin nhấn ở âm tiết thứ 1.\n🔤 A. cupcake /ˈkʌpkeɪk/ · B. eighteen /ˈeɪtiːn/ · C. subway /ˈsʌbweɪ/ · D. cousin /ˈkʌzən/"
+        },
+        {
+          "id": 17,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. slowly",
+            "B. hiking",
+            "C. painter",
+            "D. away"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. away\n👉 away nhấn trọng âm ở âm tiết thứ 2; slowly, hiking, painter nhấn ở âm tiết thứ 1.\n🔤 A. slowly /ˈsləʊli/ · B. hiking /ˈhaɪkɪŋ/ · C. painter /ˈpeɪntə/ · D. away /əˈweɪ/"
+        },
+        {
+          "id": 18,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. relax",
+            "B. pretty",
+            "C. because",
+            "D. around"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. pretty\n👉 pretty nhấn trọng âm ở âm tiết thứ 1; relax, because, around nhấn ở âm tiết thứ 2.\n🔤 A. relax /rɪˈlæks/ · B. pretty /ˈprɪti/ · C. because /bɪˈkɒz/ · D. around /əˈraʊnd/"
+        },
+        {
+          "id": 19,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. computer",
+            "B. fourteen",
+            "C. sunny",
+            "D. September"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. sunny\n👉 sunny nhấn trọng âm ở âm tiết thứ 1; computer, fourteen, September nhấn ở âm tiết thứ 2.\n🔤 A. computer /kəmˈpjuːtə/ · B. fourteen /ˈfɔːtiːn/ · C. sunny /ˈsʌni/ · D. September /sepˈtembə/"
+        },
+        {
+          "id": 20,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. repeat",
+            "B. reading",
+            "C. sixteen",
+            "D. forget"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. reading\n👉 reading nhấn trọng âm ở âm tiết thứ 1; repeat, sixteen, forget nhấn ở âm tiết thứ 2.\n🔤 A. repeat /rɪˈpiːt/ · B. reading /ˈriːdɪŋ/ · C. sixteen /ˈsɪkstiːn/ · D. forget /fəˈget/"
+        },
+        {
+          "id": 21,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. cloudy",
+            "C. mountain",
+            "D. noisy"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. piano\n👉 piano nhấn trọng âm ở âm tiết thứ 2; cloudy, mountain, noisy nhấn ở âm tiết thứ 1.\n🔤 A. piano /piˈænəʊ/ · B. cloudy /ˈklaʊdi/ · C. mountain /ˈmaʊntɪn/ · D. noisy /ˈnɔɪzi/"
+        },
+        {
+          "id": 22,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. return",
+            "B. mother",
+            "C. father",
+            "D. temple"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. return\n👉 return nhấn trọng âm ở âm tiết thứ 2; mother, father, temple nhấn ở âm tiết thứ 1.\n🔤 A. return /rɪˈtɜːn/ · B. mother /ˈmʌðə/ · C. father /ˈfɑːðə/ · D. temple /ˈtempəl/"
+        },
+        {
+          "id": 23,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. July",
+            "B. alone",
+            "C. curly",
+            "D. begin"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. curly\n👉 curly nhấn trọng âm ở âm tiết thứ 1; July, alone, begin nhấn ở âm tiết thứ 2.\n🔤 A. July /dʒuːˈlaɪ/ · B. alone /əˈləʊn/ · C. curly /ˈkɜːli/ · D. begin /bɪˈgɪn/"
+        },
+        {
+          "id": 24,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fishing",
+            "B. dancer",
+            "C. animal",
+            "D. along"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. along\n👉 along nhấn trọng âm ở âm tiết thứ 2; fishing, dancer, animal nhấn ở âm tiết thứ 1.\n🔤 A. fishing /ˈfɪʃɪŋ/ · B. dancer /ˈdænsə/ · C. animal /ˈænɪməl/ · D. along /əˈlɒŋ/"
+        },
+        {
+          "id": 25,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. happy",
+            "B. asleep",
+            "C. birthday",
+            "D. bookshop"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. asleep\n👉 asleep nhấn trọng âm ở âm tiết thứ 2; happy, birthday, bookshop nhấn ở âm tiết thứ 1.\n🔤 A. happy /ˈhæpi/ · B. asleep /əˈsliːp/ · C. birthday /ˈbɜːθdeɪ/ · D. bookshop /ˈbʊkʃɒp/"
+        },
+        {
+          "id": 26,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. invite",
+            "B. Japan",
+            "C. complete",
+            "D. daughter"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. daughter\n👉 daughter nhấn trọng âm ở âm tiết thứ 1; invite, Japan, complete nhấn ở âm tiết thứ 2.\n🔤 A. invite /ɪnˈvaɪt/ · B. Japan /dʒəˈpæn/ · C. complete /kəmˈpliːt/ · D. daughter /ˈdɔːtə/"
+        },
+        {
+          "id": 27,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. potato",
+            "B. November",
+            "C. eighteen",
+            "D. singer"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. singer\n👉 singer nhấn trọng âm ở âm tiết thứ 1; potato, November, eighteen nhấn ở âm tiết thứ 2.\n🔤 A. potato /pəˈteɪtəʊ/ · B. November /nəʊˈvembə/ · C. eighteen /ˈeɪtiːn/ · D. singer /ˈsɪŋə/"
+        },
+        {
+          "id": 28,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. loudly",
+            "B. postcard",
+            "C. building",
+            "D. explore"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; loudly, postcard, building nhấn ở âm tiết thứ 1.\n🔤 A. loudly /ˈlaʊdli/ · B. postcard /ˈpəʊstkɑːd/ · C. building /ˈbɪldɪŋ/ · D. explore /ɪkˈsplɔː/"
+        },
+        {
+          "id": 29,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. football",
+            "B. library",
+            "C. weather",
+            "D. museum"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. museum\n👉 museum nhấn trọng âm ở âm tiết thứ 2; football, library, weather nhấn ở âm tiết thứ 1.\n🔤 A. football /ˈfʊtbɔːl/ · B. library /ˈlaɪbrəri/ · C. weather /ˈweðə/ · D. museum /mjuˈziːəm/"
+        },
+        {
+          "id": 30,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. gymnastics",
+            "B. along",
+            "C. November",
+            "D. kangaroo"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. kangaroo\n👉 kangaroo nhấn trọng âm ở âm tiết thứ 3; gymnastics, along, November nhấn ở âm tiết thứ 2.\n🔤 A. gymnastics /dʒɪmˈnæstɪks/ · B. along /əˈlɒŋ/ · C. November /nəʊˈvembə/ · D. kangaroo /ˈkæŋgəˌruː/"
+        },
+        {
+          "id": 31,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tiger",
+            "B. museum",
+            "C. hotel",
+            "D. December"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. tiger\n👉 tiger nhấn trọng âm ở âm tiết thứ 1; museum, hotel, December nhấn ở âm tiết thứ 2.\n🔤 A. tiger /ˈtaɪgə/ · B. museum /mjuˈziːəm/ · C. hotel /həʊˈtel/ · D. December /dɪˈsembə/"
+        },
+        {
+          "id": 32,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. snowman",
+            "B. banana",
+            "C. forget",
+            "D. exciting"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. snowman\n👉 snowman nhấn trọng âm ở âm tiết thứ 1; banana, forget, exciting nhấn ở âm tiết thứ 2.\n🔤 A. snowman /ˈsnəʊmən/ · B. banana /bəˈnɑːnə/ · C. forget /fəˈget/ · D. exciting /ɪkˈsaɪtɪŋ/"
+        },
+        {
+          "id": 33,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. across",
+            "B. sixteen",
+            "C. fourteen",
+            "D. island"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. island\n👉 island nhấn trọng âm ở âm tiết thứ 1; across, sixteen, fourteen nhấn ở âm tiết thứ 2.\n🔤 A. across /əˈkrɒs/ · B. sixteen /ˈsɪkstiːn/ · C. fourteen /ˈfɔːtiːn/ · D. island /ˈaɪlənd/"
+        },
+        {
+          "id": 34,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. stadium",
+            "B. water",
+            "C. pasta",
+            "D. explore"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; stadium, water, pasta nhấn ở âm tiết thứ 1.\n🔤 A. stadium /ˈsteɪdɪəm/ · B. water /ˈwɔːtə/ · C. pasta /ˈpæstə/ · D. explore /ɪkˈsplɔː/"
+        },
+        {
+          "id": 35,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. scary",
+            "B. afternoon",
+            "C. Saturday",
+            "D. foggy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. afternoon\n👉 afternoon nhấn trọng âm ở âm tiết thứ 3; scary, Saturday, foggy nhấn ở âm tiết thứ 1.\n🔤 A. scary /ˈskeəri/ · B. afternoon /ˌæftəˈnuːn/ · C. Saturday /ˈsætəˌdeɪ/ · D. foggy /ˈfɒgi/"
+        },
+        {
+          "id": 36,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. stormy",
+            "B. begin",
+            "C. rhino",
+            "D. snowy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. begin\n👉 begin nhấn trọng âm ở âm tiết thứ 2; stormy, rhino, snowy nhấn ở âm tiết thứ 1.\n🔤 A. stormy /ˈstɔːmi/ · B. begin /bɪˈgɪn/ · C. rhino /ˈraɪnəʊ/ · D. snowy /ˈsnəʊi/"
+        },
+        {
+          "id": 37,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. away",
+            "B. quiet",
+            "C. party",
+            "D. cinema"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. away\n👉 away nhấn trọng âm ở âm tiết thứ 2; quiet, party, cinema nhấn ở âm tiết thứ 1.\n🔤 A. away /əˈweɪ/ · B. quiet /ˈkwaɪət/ · C. party /ˈpɑːti/ · D. cinema /ˈsɪnəmə/"
+        },
+        {
+          "id": 38,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. spaghetti",
+            "B. thirteen",
+            "C. open",
+            "D. arrive"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. open\n👉 open nhấn trọng âm ở âm tiết thứ 1; spaghetti, thirteen, arrive nhấn ở âm tiết thứ 2.\n🔤 A. spaghetti /spəˈgeti/ · B. thirteen /ˈθɜːtiːn/ · C. open /ˈəʊpən/ · D. arrive /əˈraɪv/"
+        },
+        {
+          "id": 39,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. teacher",
+            "B. science",
+            "C. Monday",
+            "D. fifteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; teacher, science, Monday nhấn ở âm tiết thứ 1.\n🔤 A. teacher /ˈtiːtʃə/ · B. science /ˈsaɪəns/ · C. Monday /ˈmʌndeɪ/ · D. fifteen /ˈfɪftiːn/"
+        },
+        {
+          "id": 40,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. camel",
+            "B. October",
+            "C. corner",
+            "D. sofa"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. October\n👉 October nhấn trọng âm ở âm tiết thứ 2; camel, corner, sofa nhấn ở âm tiết thứ 1.\n🔤 A. camel /ˈkæməl/ · B. October /ɒkˈtəʊbə/ · C. corner /ˈkɔːnə/ · D. sofa /ˈsəʊfə/"
+        },
+        {
+          "id": 41,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. September",
+            "B. today",
+            "C. behind",
+            "D. email"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. email\n👉 email nhấn trọng âm ở âm tiết thứ 1; September, today, behind nhấn ở âm tiết thứ 2.\n🔤 A. September /sepˈtembə/ · B. today /təˈdeɪ/ · C. behind /bɪˈhaɪnd/ · D. email /ˈiːmeɪl/"
+        },
+        {
+          "id": 42,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. market",
+            "B. beside",
+            "C. about",
+            "D. nineteen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. market\n👉 market nhấn trọng âm ở âm tiết thứ 1; beside, about, nineteen nhấn ở âm tiết thứ 2.\n🔤 A. market /ˈmɑːkɪt/ · B. beside /bɪˈsaɪd/ · C. about /əˈbaʊt/ · D. nineteen /ˈnaɪntiːn/"
+        },
+        {
+          "id": 43,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. around",
+            "B. invite",
+            "C. swimming",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. swimming\n👉 swimming nhấn trọng âm ở âm tiết thứ 1; around, invite, enjoy nhấn ở âm tiết thứ 2.\n🔤 A. around /əˈraʊnd/ · B. invite /ɪnˈvaɪt/ · C. swimming /ˈswɪmɪŋ/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 44,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. thirsty",
+            "B. relax",
+            "C. because",
+            "D. alone"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. thirsty\n👉 thirsty nhấn trọng âm ở âm tiết thứ 1; relax, because, alone nhấn ở âm tiết thứ 2.\n🔤 A. thirsty /ˈθɜːsti/ · B. relax /rɪˈlæks/ · C. because /bɪˈkɒz/ · D. alone /əˈləʊn/"
+        },
+        {
+          "id": 45,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tower",
+            "B. wonderful",
+            "C. piano",
+            "D. Tuesday"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. piano\n👉 piano nhấn trọng âm ở âm tiết thứ 2; tower, wonderful, Tuesday nhấn ở âm tiết thứ 1.\n🔤 A. tower /ˈtaʊə/ · B. wonderful /ˈwʌndəfəl/ · C. piano /piˈænəʊ/ · D. Tuesday /ˈtjuːzdeɪ/"
+        },
+        {
+          "id": 46,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. player",
+            "B. repeat",
+            "C. friendly",
+            "D. music"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. repeat\n👉 repeat nhấn trọng âm ở âm tiết thứ 2; player, friendly, music nhấn ở âm tiết thứ 1.\n🔤 A. player /ˈpleɪə/ · B. repeat /rɪˈpiːt/ · C. friendly /ˈfrendli/ · D. music /mˈjuːzɪk/"
+        },
+        {
+          "id": 47,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. playground",
+            "B. asleep",
+            "C. complete",
+            "D. computer"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. playground\n👉 playground nhấn trọng âm ở âm tiết thứ 1; asleep, complete, computer nhấn ở âm tiết thứ 2.\n🔤 A. playground /ˈpleɪgraʊnd/ · B. asleep /əˈsliːp/ · C. complete /kəmˈpliːt/ · D. computer /kəmˈpjuːtə/"
+        },
+        {
+          "id": 48,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. English",
+            "B. Thursday",
+            "C. relaxing",
+            "D. camping"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. relaxing\n👉 relaxing nhấn trọng âm ở âm tiết thứ 2; English, Thursday, camping nhấn ở âm tiết thứ 1.\n🔤 A. English /ˈɪŋglɪʃ/ · B. Thursday /ˈθɜːzdeɪ/ · C. relaxing /rɪˈlæksɪŋ/ · D. camping /ˈkæmpɪŋ/"
+        },
+        {
+          "id": 49,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japan",
+            "B. July",
+            "C. elephant",
+            "D. tomato"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. elephant\n👉 elephant nhấn trọng âm ở âm tiết thứ 1; Japan, July, tomato nhấn ở âm tiết thứ 2.\n🔤 A. Japan /dʒəˈpæn/ · B. July /dʒuːˈlaɪ/ · C. elephant /ˈelɪfənt/ · D. tomato /təˈmɑːtəʊ/"
+        },
+        {
+          "id": 50,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dolphin",
+            "B. sandwich",
+            "C. campsite",
+            "D. between"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. between\n👉 between nhấn trọng âm ở âm tiết thứ 2; dolphin, sandwich, campsite nhấn ở âm tiết thứ 1.\n🔤 A. dolphin /ˈdɒlfɪn/ · B. sandwich /ˈsændwɪtʃ/ · C. campsite /ˈkæmpsaɪt/ · D. between /bɪˈtwiːn/"
+        },
+        {
+          "id": 51,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bookshelf",
+            "B. clever",
+            "C. hospital",
+            "D. again"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. again\n👉 again nhấn trọng âm ở âm tiết thứ 2; bookshelf, clever, hospital nhấn ở âm tiết thứ 1.\n🔤 A. bookshelf /ˈbʊkʃelf/ · B. clever /ˈklevə/ · C. hospital /ˈhɒspɪtəl/ · D. again /əˈgen/"
+        },
+        {
+          "id": 52,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. relax",
+            "B. waiter",
+            "C. umbrella",
+            "D. return"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. waiter\n👉 waiter nhấn trọng âm ở âm tiết thứ 1; relax, umbrella, return nhấn ở âm tiết thứ 2.\n🔤 A. relax /rɪˈlæks/ · B. waiter /ˈweɪtə/ · C. umbrella /ʌmˈbrelə/ · D. return /rɪˈtɜːn/"
+        },
+        {
+          "id": 53,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. alone",
+            "B. salad",
+            "C. penguin",
+            "D. cooking"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. alone\n👉 alone nhấn trọng âm ở âm tiết thứ 2; salad, penguin, cooking nhấn ở âm tiết thứ 1.\n🔤 A. alone /əˈləʊn/ · B. salad /ˈsæləd/ · C. penguin /ˈpeŋgwɪn/ · D. cooking /ˈkʊkɪŋ/"
+        },
+        {
+          "id": 54,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. restaurant",
+            "B. dinosaur",
+            "C. October",
+            "D. visit"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. October\n👉 October nhấn trọng âm ở âm tiết thứ 2; restaurant, dinosaur, visit nhấn ở âm tiết thứ 1.\n🔤 A. restaurant /ˈrestrɒnt/ · B. dinosaur /ˈdaɪnəˌsɔː/ · C. October /ɒkˈtəʊbə/ · D. visit /ˈvɪzɪt/"
+        },
+        {
+          "id": 55,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. raincoat",
+            "B. hotel",
+            "C. answer",
+            "D. quickly"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. hotel\n👉 hotel nhấn trọng âm ở âm tiết thứ 2; raincoat, answer, quickly nhấn ở âm tiết thứ 1.\n🔤 A. raincoat /ˈreɪŋkəʊt/ · B. hotel /həʊˈtel/ · C. answer /ˈænsə/ · D. quickly /ˈkwɪkli/"
+        },
+        {
+          "id": 56,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Tuesday",
+            "B. zebra",
+            "C. beautiful",
+            "D. gymnastics"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. gymnastics\n👉 gymnastics nhấn trọng âm ở âm tiết thứ 2; Tuesday, zebra, beautiful nhấn ở âm tiết thứ 1.\n🔤 A. Tuesday /ˈtjuːzdeɪ/ · B. zebra /ˈzebrə/ · C. beautiful /ˈbjuːtifəl/ · D. gymnastics /dʒɪmˈnæstɪks/"
+        },
+        {
+          "id": 57,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. computer",
+            "B. seafood",
+            "C. umbrella",
+            "D. today"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. seafood\n👉 seafood nhấn trọng âm ở âm tiết thứ 1; computer, umbrella, today nhấn ở âm tiết thứ 2.\n🔤 A. computer /kəmˈpjuːtə/ · B. seafood /ˈsiːfuːd/ · C. umbrella /ʌmˈbrelə/ · D. today /təˈdeɪ/"
+        },
+        {
+          "id": 58,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Sunday",
+            "B. because",
+            "C. arrive",
+            "D. Japan"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Sunday\n👉 Sunday nhấn trọng âm ở âm tiết thứ 1; because, arrive, Japan nhấn ở âm tiết thứ 2.\n🔤 A. Sunday /ˈsʌndeɪ/ · B. because /bɪˈkɒz/ · C. arrive /əˈraɪv/ · D. Japan /dʒəˈpæn/"
+        },
+        {
+          "id": 59,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. eighteen",
+            "B. subway",
+            "C. handsome",
+            "D. holiday"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. eighteen\n👉 eighteen nhấn trọng âm ở âm tiết thứ 2; subway, handsome, holiday nhấn ở âm tiết thứ 1.\n🔤 A. eighteen /ˈeɪtiːn/ · B. subway /ˈsʌbweɪ/ · C. handsome /ˈhændsʌm/ · D. holiday /ˈhɒlɪˌdeɪ/"
+        },
+        {
+          "id": 60,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. understand",
+            "B. December",
+            "C. asleep",
+            "D. July"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. understand\n👉 understand nhấn trọng âm ở âm tiết thứ 3; December, asleep, July nhấn ở âm tiết thứ 2.\n🔤 A. understand /ˌʌndəˈstænd/ · B. December /dɪˈsembə/ · C. asleep /əˈsliːp/ · D. July /dʒuːˈlaɪ/"
+        },
+        {
+          "id": 61,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. weather",
+            "B. relaxing",
+            "C. fourteen",
+            "D. around"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. weather\n👉 weather nhấn trọng âm ở âm tiết thứ 1; relaxing, fourteen, around nhấn ở âm tiết thứ 2.\n🔤 A. weather /ˈweðə/ · B. relaxing /rɪˈlæksɪŋ/ · C. fourteen /ˈfɔːtiːn/ · D. around /əˈraʊnd/"
+        },
+        {
+          "id": 62,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. about",
+            "B. November",
+            "C. cookie",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. cookie\n👉 cookie nhấn trọng âm ở âm tiết thứ 1; about, November, enjoy nhấn ở âm tiết thứ 2.\n🔤 A. about /əˈbaʊt/ · B. November /nəʊˈvembə/ · C. cookie /ˈkʊki/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 63,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. explore",
+            "B. restaurant",
+            "C. thirteen",
+            "D. repeat"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. restaurant\n👉 restaurant nhấn trọng âm ở âm tiết thứ 1; explore, thirteen, repeat nhấn ở âm tiết thứ 2.\n🔤 A. explore /ɪkˈsplɔː/ · B. restaurant /ˈrestrɒnt/ · C. thirteen /ˈθɜːtiːn/ · D. repeat /rɪˈpiːt/"
+        },
+        {
+          "id": 64,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fishing",
+            "B. cooking",
+            "C. tower",
+            "D. return"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. return\n👉 return nhấn trọng âm ở âm tiết thứ 2; fishing, cooking, tower nhấn ở âm tiết thứ 1.\n🔤 A. fishing /ˈfɪʃɪŋ/ · B. cooking /ˈkʊkɪŋ/ · C. tower /ˈtaʊə/ · D. return /rɪˈtɜːn/"
+        },
+        {
+          "id": 65,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. postcard",
+            "B. doctor",
+            "C. behind",
+            "D. sofa"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. behind\n👉 behind nhấn trọng âm ở âm tiết thứ 2; postcard, doctor, sofa nhấn ở âm tiết thứ 1.\n🔤 A. postcard /ˈpəʊstkɑːd/ · B. doctor /ˈdɒktə/ · C. behind /bɪˈhaɪnd/ · D. sofa /ˈsəʊfə/"
+        },
+        {
+          "id": 66,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. friendly",
+            "B. party",
+            "C. open",
+            "D. engineer"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. engineer\n👉 engineer nhấn trọng âm ở âm tiết thứ 3; friendly, party, open nhấn ở âm tiết thứ 1.\n🔤 A. friendly /ˈfrendli/ · B. party /ˈpɑːti/ · C. open /ˈəʊpən/ · D. engineer /ˌendʒɪˈnɪə/"
+        },
+        {
+          "id": 67,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. away",
+            "B. foggy",
+            "C. along",
+            "D. across"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. foggy\n👉 foggy nhấn trọng âm ở âm tiết thứ 1; away, along, across nhấn ở âm tiết thứ 2.\n🔤 A. away /əˈweɪ/ · B. foggy /ˈfɒgi/ · C. along /əˈlɒŋ/ · D. across /əˈkrɒs/"
+        },
+        {
+          "id": 68,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. nineteen",
+            "B. begin",
+            "C. museum",
+            "D. daughter"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. daughter\n👉 daughter nhấn trọng âm ở âm tiết thứ 1; nineteen, begin, museum nhấn ở âm tiết thứ 2.\n🔤 A. nineteen /ˈnaɪntiːn/ · B. begin /bɪˈgɪn/ · C. museum /mjuˈziːəm/ · D. daughter /ˈdɔːtə/"
+        },
+        {
+          "id": 69,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. September",
+            "B. swimming",
+            "C. between",
+            "D. beside"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. swimming\n👉 swimming nhấn trọng âm ở âm tiết thứ 1; September, between, beside nhấn ở âm tiết thứ 2.\n🔤 A. September /sepˈtembə/ · B. swimming /ˈswɪmɪŋ/ · C. between /bɪˈtwiːn/ · D. beside /bɪˈsaɪd/"
+        },
+        {
+          "id": 70,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. corner",
+            "B. music",
+            "C. scary",
+            "D. fifteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; corner, music, scary nhấn ở âm tiết thứ 1.\n🔤 A. corner /ˈkɔːnə/ · B. music /mˈjuːzɪk/ · C. scary /ˈskeəri/ · D. fifteen /ˈfɪftiːn/"
+        },
+        {
+          "id": 71,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sixteen",
+            "B. invite",
+            "C. science",
+            "D. potato"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. science\n👉 science nhấn trọng âm ở âm tiết thứ 1; sixteen, invite, potato nhấn ở âm tiết thứ 2.\n🔤 A. sixteen /ˈsɪkstiːn/ · B. invite /ɪnˈvaɪt/ · C. science /ˈsaɪəns/ · D. potato /pəˈteɪtəʊ/"
+        },
+        {
+          "id": 72,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. exciting",
+            "C. hungry",
+            "D. spaghetti"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. hungry\n👉 hungry nhấn trọng âm ở âm tiết thứ 1; piano, exciting, spaghetti nhấn ở âm tiết thứ 2.\n🔤 A. piano /piˈænəʊ/ · B. exciting /ɪkˈsaɪtɪŋ/ · C. hungry /ˈhʌŋgri/ · D. spaghetti /spəˈgeti/"
+        },
+        {
+          "id": 73,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. rainy",
+            "B. tomato",
+            "C. crocodile",
+            "D. Thursday"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. tomato\n👉 tomato nhấn trọng âm ở âm tiết thứ 2; rainy, crocodile, Thursday nhấn ở âm tiết thứ 1.\n🔤 A. rainy /ˈreɪni/ · B. tomato /təˈmɑːtəʊ/ · C. crocodile /ˈkrɒkəˌdaɪl/ · D. Thursday /ˈθɜːzdeɪ/"
+        },
+        {
+          "id": 74,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tiger",
+            "B. complete",
+            "C. penguin",
+            "D. water"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. complete\n👉 complete nhấn trọng âm ở âm tiết thứ 2; tiger, penguin, water nhấn ở âm tiết thứ 1.\n🔤 A. tiger /ˈtaɪgə/ · B. complete /kəmˈpliːt/ · C. penguin /ˈpeŋgwɪn/ · D. water /ˈwɔːtə/"
+        },
+        {
+          "id": 75,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. banana",
+            "B. teacher",
+            "C. farmer",
+            "D. Friday"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. banana\n👉 banana nhấn trọng âm ở âm tiết thứ 2; teacher, farmer, Friday nhấn ở âm tiết thứ 1.\n🔤 A. banana /bəˈnɑːnə/ · B. teacher /ˈtiːtʃə/ · C. farmer /ˈfɑːmə/ · D. Friday /ˈfraɪdeɪ/"
+        },
+        {
+          "id": 76,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. zebra",
+            "B. again",
+            "C. pancake",
+            "D. bookshop"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. again\n👉 again nhấn trọng âm ở âm tiết thứ 2; zebra, pancake, bookshop nhấn ở âm tiết thứ 1.\n🔤 A. zebra /ˈzebrə/ · B. again /əˈgen/ · C. pancake /ˈpæŋkeɪk/ · D. bookshop /ˈbʊkʃɒp/"
+        },
+        {
+          "id": 77,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. building",
+            "B. repeat",
+            "C. hiking",
+            "D. panda"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. repeat\n👉 repeat nhấn trọng âm ở âm tiết thứ 2; building, hiking, panda nhấn ở âm tiết thứ 1.\n🔤 A. building /ˈbɪldɪŋ/ · B. repeat /rɪˈpiːt/ · C. hiking /ˈhaɪkɪŋ/ · D. panda /ˈpændə/"
+        },
+        {
+          "id": 78,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. computer",
+            "B. quiet",
+            "C. Sunday",
+            "D. clever"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. computer\n👉 computer nhấn trọng âm ở âm tiết thứ 2; quiet, Sunday, clever nhấn ở âm tiết thứ 1.\n🔤 A. computer /kəmˈpjuːtə/ · B. quiet /ˈkwaɪət/ · C. Sunday /ˈsʌndeɪ/ · D. clever /ˈklevə/"
+        },
+        {
+          "id": 79,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. campfire",
+            "B. dinosaur",
+            "C. elephant",
+            "D. eighteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. eighteen\n👉 eighteen nhấn trọng âm ở âm tiết thứ 2; campfire, dinosaur, elephant nhấn ở âm tiết thứ 1.\n🔤 A. campfire /ˈkæmpfaɪə/ · B. dinosaur /ˈdaɪnəˌsɔː/ · C. elephant /ˈelɪfənt/ · D. eighteen /ˈeɪtiːn/"
+        },
+        {
+          "id": 80,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. forget",
+            "B. dolphin",
+            "C. wonderful",
+            "D. island"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. forget\n👉 forget nhấn trọng âm ở âm tiết thứ 2; dolphin, wonderful, island nhấn ở âm tiết thứ 1.\n🔤 A. forget /fəˈget/ · B. dolphin /ˈdɒlfɪn/ · C. wonderful /ˈwʌndəfəl/ · D. island /ˈaɪlənd/"
+        },
+        {
+          "id": 81,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. potato",
+            "B. October",
+            "C. about",
+            "D. Monday"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Monday\n👉 Monday nhấn trọng âm ở âm tiết thứ 1; potato, October, about nhấn ở âm tiết thứ 2.\n🔤 A. potato /pəˈteɪtəʊ/ · B. October /ɒkˈtəʊbə/ · C. about /əˈbaʊt/ · D. Monday /ˈmʌndeɪ/"
+        },
+        {
+          "id": 82,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. behind",
+            "B. Japan",
+            "C. camping",
+            "D. fifteen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. camping\n👉 camping nhấn trọng âm ở âm tiết thứ 1; behind, Japan, fifteen nhấn ở âm tiết thứ 2.\n🔤 A. behind /bɪˈhaɪnd/ · B. Japan /dʒəˈpæn/ · C. camping /ˈkæmpɪŋ/ · D. fifteen /ˈfɪftiːn/"
+        },
+        {
+          "id": 83,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. along",
+            "B. study",
+            "C. cookie",
+            "D. tidy"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. along\n👉 along nhấn trọng âm ở âm tiết thứ 2; study, cookie, tidy nhấn ở âm tiết thứ 1.\n🔤 A. along /əˈlɒŋ/ · B. study /ˈstʌdi/ · C. cookie /ˈkʊki/ · D. tidy /ˈtaɪdi/"
+        },
+        {
+          "id": 84,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. umbrella",
+            "B. football",
+            "C. spaghetti",
+            "D. September"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. football\n👉 football nhấn trọng âm ở âm tiết thứ 1; umbrella, spaghetti, September nhấn ở âm tiết thứ 2.\n🔤 A. umbrella /ʌmˈbrelə/ · B. football /ˈfʊtbɔːl/ · C. spaghetti /spəˈgeti/ · D. September /sepˈtembə/"
+        },
+        {
+          "id": 85,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. explore",
+            "B. sixteen",
+            "C. actor",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. actor\n👉 actor nhấn trọng âm ở âm tiết thứ 1; explore, sixteen, banana nhấn ở âm tiết thứ 2.\n🔤 A. explore /ɪkˈsplɔː/ · B. sixteen /ˈsɪkstiːn/ · C. actor /ˈæktə/ · D. banana /bəˈnɑːnə/"
+        },
+        {
+          "id": 86,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. quickly",
+            "B. complete",
+            "C. invite",
+            "D. relax"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. quickly\n👉 quickly nhấn trọng âm ở âm tiết thứ 1; complete, invite, relax nhấn ở âm tiết thứ 2.\n🔤 A. quickly /ˈkwɪkli/ · B. complete /kəmˈpliːt/ · C. invite /ɪnˈvaɪt/ · D. relax /rɪˈlæks/"
+        },
+        {
+          "id": 87,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. across",
+            "B. forget",
+            "C. December",
+            "D. rhino"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. rhino\n👉 rhino nhấn trọng âm ở âm tiết thứ 1; across, forget, December nhấn ở âm tiết thứ 2.\n🔤 A. across /əˈkrɒs/ · B. forget /fəˈget/ · C. December /dɪˈsembə/ · D. rhino /ˈraɪnəʊ/"
+        },
+        {
+          "id": 88,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. playground",
+            "B. November",
+            "C. tomato",
+            "D. relaxing"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. playground\n👉 playground nhấn trọng âm ở âm tiết thứ 1; November, tomato, relaxing nhấn ở âm tiết thứ 2.\n🔤 A. playground /ˈpleɪgraʊnd/ · B. November /nəʊˈvembə/ · C. tomato /təˈmɑːtəʊ/ · D. relaxing /rɪˈlæksɪŋ/"
+        },
+        {
+          "id": 89,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. picture",
+            "B. cloudy",
+            "C. museum",
+            "D. sunny"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. museum\n👉 museum nhấn trọng âm ở âm tiết thứ 2; picture, cloudy, sunny nhấn ở âm tiết thứ 1.\n🔤 A. picture /ˈpɪktʃə/ · B. cloudy /ˈklaʊdi/ · C. museum /mjuˈziːəm/ · D. sunny /ˈsʌni/"
+        },
+        {
+          "id": 90,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. father",
+            "B. because",
+            "C. alone",
+            "D. July"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. father\n👉 father nhấn trọng âm ở âm tiết thứ 1; because, alone, July nhấn ở âm tiết thứ 2.\n🔤 A. father /ˈfɑːðə/ · B. because /bɪˈkɒz/ · C. alone /əˈləʊn/ · D. July /dʒuːˈlaɪ/"
+        },
+        {
+          "id": 91,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. temple",
+            "B. fourteen",
+            "C. cupcake",
+            "D. Wednesday"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. fourteen\n👉 fourteen nhấn trọng âm ở âm tiết thứ 2; temple, cupcake, Wednesday nhấn ở âm tiết thứ 1.\n🔤 A. temple /ˈtempəl/ · B. fourteen /ˈfɔːtiːn/ · C. cupcake /ˈkʌpkeɪk/ · D. Wednesday /ˈwenzdeɪ/"
+        },
+        {
+          "id": 92,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pasta",
+            "B. player",
+            "C. waiter",
+            "D. nineteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. nineteen\n👉 nineteen nhấn trọng âm ở âm tiết thứ 2; pasta, player, waiter nhấn ở âm tiết thứ 1.\n🔤 A. pasta /ˈpæstə/ · B. player /ˈpleɪə/ · C. waiter /ˈweɪtə/ · D. nineteen /ˈnaɪntiːn/"
+        },
+        {
+          "id": 93,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. around",
+            "B. again",
+            "C. castle",
+            "D. today"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. castle\n👉 castle nhấn trọng âm ở âm tiết thứ 1; around, again, today nhấn ở âm tiết thứ 2.\n🔤 A. around /əˈraʊnd/ · B. again /əˈgen/ · C. castle /ˈkæsəl/ · D. today /təˈdeɪ/"
+        },
+        {
+          "id": 94,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. gymnastics",
+            "B. snowman",
+            "C. begin",
+            "D. between"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. snowman\n👉 snowman nhấn trọng âm ở âm tiết thứ 1; gymnastics, begin, between nhấn ở âm tiết thứ 2.\n🔤 A. gymnastics /dʒɪmˈnæstɪks/ · B. snowman /ˈsnəʊmən/ · C. begin /bɪˈgɪn/ · D. between /bɪˈtwiːn/"
+        },
+        {
+          "id": 95,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. pizza",
+            "C. asleep",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. pizza\n👉 pizza nhấn trọng âm ở âm tiết thứ 1; piano, asleep, enjoy nhấn ở âm tiết thứ 2.\n🔤 A. piano /piˈænəʊ/ · B. pizza /ˈpiːtsə/ · C. asleep /əˈsliːp/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 96,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. thirsty",
+            "B. village",
+            "C. yesterday",
+            "D. thirteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. thirteen\n👉 thirteen nhấn trọng âm ở âm tiết thứ 2; thirsty, village, yesterday nhấn ở âm tiết thứ 1.\n🔤 A. thirsty /ˈθɜːsti/ · B. village /ˈvɪlɪdʒ/ · C. yesterday /ˈjestəˌdeɪ/ · D. thirteen /ˈθɜːtiːn/"
+        },
+        {
+          "id": 97,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. exciting",
+            "B. potato",
+            "C. snowy",
+            "D. sixteen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. snowy\n👉 snowy nhấn trọng âm ở âm tiết thứ 1; exciting, potato, sixteen nhấn ở âm tiết thứ 2.\n🔤 A. exciting /ɪkˈsaɪtɪŋ/ · B. potato /pəˈteɪtəʊ/ · C. snowy /ˈsnəʊi/ · D. sixteen /ˈsɪkstiːn/"
+        },
+        {
+          "id": 98,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. shopping",
+            "B. April",
+            "C. engineer",
+            "D. listen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. engineer\n👉 engineer nhấn trọng âm ở âm tiết thứ 3; shopping, April, listen nhấn ở âm tiết thứ 1.\n🔤 A. shopping /ˈʃɒpɪŋ/ · B. April /ˈeɪprəl/ · C. engineer /ˌendʒɪˈnɪə/ · D. listen /ˈlɪsən/"
+        },
+        {
+          "id": 99,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. skating",
+            "B. singer",
+            "C. raincoat",
+            "D. away"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. away\n👉 away nhấn trọng âm ở âm tiết thứ 2; skating, singer, raincoat nhấn ở âm tiết thứ 1.\n🔤 A. skating /ˈskeɪtɪŋ/ · B. singer /ˈsɪŋə/ · C. raincoat /ˈreɪŋkəʊt/ · D. away /əˈweɪ/"
+        },
+        {
+          "id": 100,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. beside",
+            "B. return",
+            "C. cinema",
+            "D. arrive"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. cinema\n👉 cinema nhấn trọng âm ở âm tiết thứ 1; beside, return, arrive nhấn ở âm tiết thứ 2.\n🔤 A. beside /bɪˈsaɪd/ · B. return /rɪˈtɜːn/ · C. cinema /ˈsɪnəmə/ · D. arrive /əˈraɪv/"
+        },
+        {
+          "id": 101,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Saturday",
+            "B. computer",
+            "C. along",
+            "D. hotel"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Saturday\n👉 Saturday nhấn trọng âm ở âm tiết thứ 1; computer, along, hotel nhấn ở âm tiết thứ 2.\n🔤 A. Saturday /ˈsætəˌdeɪ/ · B. computer /kəmˈpjuːtə/ · C. along /əˈlɒŋ/ · D. hotel /həʊˈtel/"
+        },
+        {
+          "id": 102,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. animal",
+            "B. nineteen",
+            "C. pretty",
+            "D. camel"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. nineteen\n👉 nineteen nhấn trọng âm ở âm tiết thứ 2; animal, pretty, camel nhấn ở âm tiết thứ 1.\n🔤 A. animal /ˈænɪməl/ · B. nineteen /ˈnaɪntiːn/ · C. pretty /ˈprɪti/ · D. camel /ˈkæməl/"
+        },
+        {
+          "id": 103,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. painter",
+            "B. because",
+            "C. piano",
+            "D. invite"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. painter\n👉 painter nhấn trọng âm ở âm tiết thứ 1; because, piano, invite nhấn ở âm tiết thứ 2.\n🔤 A. painter /ˈpeɪntə/ · B. because /bɪˈkɒz/ · C. piano /piˈænəʊ/ · D. invite /ɪnˈvaɪt/"
+        },
+        {
+          "id": 104,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bakery",
+            "B. fourteen",
+            "C. birthday",
+            "D. answer"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. fourteen\n👉 fourteen nhấn trọng âm ở âm tiết thứ 2; bakery, birthday, answer nhấn ở âm tiết thứ 1.\n🔤 A. bakery /ˈbeɪkəri/ · B. fourteen /ˈfɔːtiːn/ · C. birthday /ˈbɜːθdeɪ/ · D. answer /ˈænsə/"
+        },
+        {
+          "id": 105,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. library",
+            "B. umbrella",
+            "C. monkey",
+            "D. forest"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. umbrella\n👉 umbrella nhấn trọng âm ở âm tiết thứ 2; library, monkey, forest nhấn ở âm tiết thứ 1.\n🔤 A. library /ˈlaɪbrəri/ · B. umbrella /ʌmˈbrelə/ · C. monkey /ˈmʌŋki/ · D. forest /ˈfɒrɪst/"
+        },
+        {
+          "id": 106,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. city",
+            "B. across",
+            "C. eighteen",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. city\n👉 city nhấn trọng âm ở âm tiết thứ 1; across, eighteen, banana nhấn ở âm tiết thứ 2.\n🔤 A. city /ˈsɪti/ · B. across /əˈkrɒs/ · C. eighteen /ˈeɪtiːn/ · D. banana /bəˈnɑːnə/"
+        },
+        {
+          "id": 107,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. August",
+            "B. away",
+            "C. reading",
+            "D. salad"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. away\n👉 away nhấn trọng âm ở âm tiết thứ 2; August, reading, salad nhấn ở âm tiết thứ 1.\n🔤 A. August /ˈɔːgəst/ · B. away /əˈweɪ/ · C. reading /ˈriːdɪŋ/ · D. salad /ˈsæləd/"
+        },
+        {
+          "id": 108,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cousin",
+            "B. visit",
+            "C. relax",
+            "D. mother"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. relax\n👉 relax nhấn trọng âm ở âm tiết thứ 2; cousin, visit, mother nhấn ở âm tiết thứ 1.\n🔤 A. cousin /ˈkʌzən/ · B. visit /ˈvɪzɪt/ · C. relax /rɪˈlæks/ · D. mother /ˈmʌðə/"
+        },
+        {
+          "id": 109,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bookshelf",
+            "B. cheerful",
+            "C. exciting",
+            "D. sandwich"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. exciting\n👉 exciting nhấn trọng âm ở âm tiết thứ 2; bookshelf, cheerful, sandwich nhấn ở âm tiết thứ 1.\n🔤 A. bookshelf /ˈbʊkʃelf/ · B. cheerful /ˈtʃɪəfəl/ · C. exciting /ɪkˈsaɪtɪŋ/ · D. sandwich /ˈsændwɪtʃ/"
+        },
+        {
+          "id": 110,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. happy",
+            "B. October",
+            "C. hotel",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. happy\n👉 happy nhấn trọng âm ở âm tiết thứ 1; October, hotel, enjoy nhấn ở âm tiết thứ 2.\n🔤 A. happy /ˈhæpi/ · B. October /ɒkˈtəʊbə/ · C. hotel /həʊˈtel/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 111,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. September",
+            "B. mountain",
+            "C. hospital",
+            "D. beautiful"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. September\n👉 September nhấn trọng âm ở âm tiết thứ 2; mountain, hospital, beautiful nhấn ở âm tiết thứ 1.\n🔤 A. September /sepˈtembə/ · B. mountain /ˈmaʊntɪn/ · C. hospital /ˈhɒspɪtəl/ · D. beautiful /ˈbjuːtifəl/"
+        },
+        {
+          "id": 112,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. slowly",
+            "B. email",
+            "C. loudly",
+            "D. about"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. about\n👉 about nhấn trọng âm ở âm tiết thứ 2; slowly, email, loudly nhấn ở âm tiết thứ 1.\n🔤 A. slowly /ˈsləʊli/ · B. email /ˈiːmeɪl/ · C. loudly /ˈlaʊdli/ · D. about /əˈbaʊt/"
+        },
+        {
+          "id": 113,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. classroom",
+            "B. noisy",
+            "C. fifteen",
+            "D. curly"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; classroom, noisy, curly nhấn ở âm tiết thứ 1.\n🔤 A. classroom /ˈklæsruːm/ · B. noisy /ˈnɔɪzi/ · C. fifteen /ˈfɪftiːn/ · D. curly /ˈkɜːli/"
+        },
+        {
+          "id": 114,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. November",
+            "B. around",
+            "C. kangaroo",
+            "D. thirteen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. kangaroo\n👉 kangaroo nhấn trọng âm ở âm tiết thứ 3; November, around, thirteen nhấn ở âm tiết thứ 2.\n🔤 A. November /nəʊˈvembə/ · B. around /əˈraʊnd/ · C. kangaroo /ˈkæŋgəˌruː/ · D. thirteen /ˈθɜːtiːn/"
+        },
+        {
+          "id": 115,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. asleep",
+            "B. stormy",
+            "C. today",
+            "D. December"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. stormy\n👉 stormy nhấn trọng âm ở âm tiết thứ 1; asleep, today, December nhấn ở âm tiết thứ 2.\n🔤 A. asleep /əˈsliːp/ · B. stormy /ˈstɔːmi/ · C. today /təˈdeɪ/ · D. December /dɪˈsembə/"
+        },
+        {
+          "id": 116,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. factory",
+            "B. afternoon",
+            "C. English",
+            "D. busy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. afternoon\n👉 afternoon nhấn trọng âm ở âm tiết thứ 3; factory, English, busy nhấn ở âm tiết thứ 1.\n🔤 A. factory /ˈfæktəri/ · B. afternoon /ˌæftəˈnuːn/ · C. English /ˈɪŋglɪʃ/ · D. busy /ˈbɪzi/"
+        },
+        {
+          "id": 117,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. return",
+            "B. museum",
+            "C. spaghetti",
+            "D. garden"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. garden\n👉 garden nhấn trọng âm ở âm tiết thứ 1; return, museum, spaghetti nhấn ở âm tiết thứ 2.\n🔤 A. return /rɪˈtɜːn/ · B. museum /mjuˈziːəm/ · C. spaghetti /spəˈgeti/ · D. garden /ˈgɑːdən/"
+        },
+        {
+          "id": 118,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. complete",
+            "B. between",
+            "C. family",
+            "D. arrive"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. family\n👉 family nhấn trọng âm ở âm tiết thứ 1; complete, between, arrive nhấn ở âm tiết thứ 2.\n🔤 A. complete /kəmˈpliːt/ · B. between /bɪˈtwiːn/ · C. family /ˈfæmɪli/ · D. arrive /əˈraɪv/"
+        },
+        {
+          "id": 119,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. windy",
+            "B. alone",
+            "C. gymnastics",
+            "D. relaxing"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. windy\n👉 windy nhấn trọng âm ở âm tiết thứ 1; alone, gymnastics, relaxing nhấn ở âm tiết thứ 2.\n🔤 A. windy /ˈwɪndi/ · B. alone /əˈləʊn/ · C. gymnastics /dʒɪmˈnæstɪks/ · D. relaxing /rɪˈlæksɪŋ/"
+        },
+        {
+          "id": 120,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. seafood",
+            "B. campsite",
+            "C. taxi",
+            "D. Japan"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Japan\n👉 Japan nhấn trọng âm ở âm tiết thứ 2; seafood, campsite, taxi nhấn ở âm tiết thứ 1.\n🔤 A. seafood /ˈsiːfuːd/ · B. campsite /ˈkæmpsaɪt/ · C. taxi /ˈtæksi/ · D. Japan /dʒəˈpæn/"
+        },
+        {
+          "id": 121,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. repeat",
+            "B. panda",
+            "C. dancer",
+            "D. waiter"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. repeat\n👉 repeat nhấn trọng âm ở âm tiết thứ 2; panda, dancer, waiter nhấn ở âm tiết thứ 1.\n🔤 A. repeat /rɪˈpiːt/ · B. panda /ˈpændə/ · C. dancer /ˈdænsə/ · D. waiter /ˈweɪtə/"
+        },
+        {
+          "id": 122,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. behind",
+            "B. stadium",
+            "C. messy",
+            "D. handsome"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. behind\n👉 behind nhấn trọng âm ở âm tiết thứ 2; stadium, messy, handsome nhấn ở âm tiết thứ 1.\n🔤 A. behind /bɪˈhaɪnd/ · B. stadium /ˈsteɪdɪəm/ · C. messy /ˈmesi/ · D. handsome /ˈhændsʌm/"
+        },
+        {
+          "id": 123,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. elephant",
+            "B. teacher",
+            "C. market",
+            "D. begin"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. begin\n👉 begin nhấn trọng âm ở âm tiết thứ 2; elephant, teacher, market nhấn ở âm tiết thứ 1.\n🔤 A. elephant /ˈelɪfənt/ · B. teacher /ˈtiːtʃə/ · C. market /ˈmɑːkɪt/ · D. begin /bɪˈgɪn/"
+        },
+        {
+          "id": 124,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sofa",
+            "B. tidy",
+            "C. understand",
+            "D. fishing"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. understand\n👉 understand nhấn trọng âm ở âm tiết thứ 3; sofa, tidy, fishing nhấn ở âm tiết thứ 1.\n🔤 A. sofa /ˈsəʊfə/ · B. tidy /ˈtaɪdi/ · C. understand /ˌʌndəˈstænd/ · D. fishing /ˈfɪʃɪŋ/"
+        },
+        {
+          "id": 125,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. beside",
+            "B. foggy",
+            "C. forget",
+            "D. July"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. foggy\n👉 foggy nhấn trọng âm ở âm tiết thứ 1; beside, forget, July nhấn ở âm tiết thứ 2.\n🔤 A. beside /bɪˈsaɪd/ · B. foggy /ˈfɒgi/ · C. forget /fəˈget/ · D. July /dʒuːˈlaɪ/"
+        },
+        {
+          "id": 126,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. island",
+            "B. pretty",
+            "C. Monday",
+            "D. tomato"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. tomato\n👉 tomato nhấn trọng âm ở âm tiết thứ 2; island, pretty, Monday nhấn ở âm tiết thứ 1.\n🔤 A. island /ˈaɪlənd/ · B. pretty /ˈprɪti/ · C. Monday /ˈmʌndeɪ/ · D. tomato /təˈmɑːtəʊ/"
+        },
+        {
+          "id": 127,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. garden",
+            "B. again",
+            "C. invite",
+            "D. return"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. garden\n👉 garden nhấn trọng âm ở âm tiết thứ 1; again, invite, return nhấn ở âm tiết thứ 2.\n🔤 A. garden /ˈgɑːdən/ · B. again /əˈgen/ · C. invite /ɪnˈvaɪt/ · D. return /rɪˈtɜːn/"
+        },
+        {
+          "id": 128,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. temple",
+            "B. computer",
+            "C. tomato",
+            "D. October"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. temple\n👉 temple nhấn trọng âm ở âm tiết thứ 1; computer, tomato, October nhấn ở âm tiết thứ 2.\n🔤 A. temple /ˈtempəl/ · B. computer /kəmˈpjuːtə/ · C. tomato /təˈmɑːtəʊ/ · D. October /ɒkˈtəʊbə/"
+        },
+        {
+          "id": 129,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. castle",
+            "B. actor",
+            "C. explore",
+            "D. English"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; castle, actor, English nhấn ở âm tiết thứ 1.\n🔤 A. castle /ˈkæsəl/ · B. actor /ˈæktə/ · C. explore /ɪkˈsplɔː/ · D. English /ˈɪŋglɪʃ/"
+        },
+        {
+          "id": 130,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. kangaroo",
+            "B. fourteen",
+            "C. alone",
+            "D. forget"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. kangaroo\n👉 kangaroo nhấn trọng âm ở âm tiết thứ 3; fourteen, alone, forget nhấn ở âm tiết thứ 2.\n🔤 A. kangaroo /ˈkæŋgəˌruː/ · B. fourteen /ˈfɔːtiːn/ · C. alone /əˈləʊn/ · D. forget /fəˈget/"
+        },
+        {
+          "id": 131,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. postcard",
+            "B. engineer",
+            "C. cloudy",
+            "D. mountain"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. engineer\n👉 engineer nhấn trọng âm ở âm tiết thứ 3; postcard, cloudy, mountain nhấn ở âm tiết thứ 1.\n🔤 A. postcard /ˈpəʊstkɑːd/ · B. engineer /ˌendʒɪˈnɪə/ · C. cloudy /ˈklaʊdi/ · D. mountain /ˈmaʊntɪn/"
+        },
+        {
+          "id": 132,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japan",
+            "B. across",
+            "C. city",
+            "D. piano"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. city\n👉 city nhấn trọng âm ở âm tiết thứ 1; Japan, across, piano nhấn ở âm tiết thứ 2.\n🔤 A. Japan /dʒəˈpæn/ · B. across /əˈkrɒs/ · C. city /ˈsɪti/ · D. piano /piˈænəʊ/"
+        },
+        {
+          "id": 133,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. wonderful",
+            "B. birthday",
+            "C. fifteen",
+            "D. campsite"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; wonderful, birthday, campsite nhấn ở âm tiết thứ 1.\n🔤 A. wonderful /ˈwʌndəfəl/ · B. birthday /ˈbɜːθdeɪ/ · C. fifteen /ˈfɪftiːn/ · D. campsite /ˈkæmpsaɪt/"
+        },
+        {
+          "id": 134,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. away",
+            "B. umbrella",
+            "C. stadium",
+            "D. asleep"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. stadium\n👉 stadium nhấn trọng âm ở âm tiết thứ 1; away, umbrella, asleep nhấn ở âm tiết thứ 2.\n🔤 A. away /əˈweɪ/ · B. umbrella /ʌmˈbrelə/ · C. stadium /ˈsteɪdɪəm/ · D. asleep /əˈsliːp/"
+        },
+        {
+          "id": 135,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hotel",
+            "B. repeat",
+            "C. rainy",
+            "D. behind"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. rainy\n👉 rainy nhấn trọng âm ở âm tiết thứ 1; hotel, repeat, behind nhấn ở âm tiết thứ 2.\n🔤 A. hotel /həʊˈtel/ · B. repeat /rɪˈpiːt/ · C. rainy /ˈreɪni/ · D. behind /bɪˈhaɪnd/"
+        },
+        {
+          "id": 136,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. spaghetti",
+            "B. begin",
+            "C. beside",
+            "D. seafood"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. seafood\n👉 seafood nhấn trọng âm ở âm tiết thứ 1; spaghetti, begin, beside nhấn ở âm tiết thứ 2.\n🔤 A. spaghetti /spəˈgeti/ · B. begin /bɪˈgɪn/ · C. beside /bɪˈsaɪd/ · D. seafood /ˈsiːfuːd/"
+        },
+        {
+          "id": 137,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. answer",
+            "B. potato",
+            "C. enjoy",
+            "D. November"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. answer\n👉 answer nhấn trọng âm ở âm tiết thứ 1; potato, enjoy, November nhấn ở âm tiết thứ 2.\n🔤 A. answer /ˈænsə/ · B. potato /pəˈteɪtəʊ/ · C. enjoy /ɪnˈdʒɔɪ/ · D. November /nəʊˈvembə/"
+        },
+        {
+          "id": 138,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. daughter",
+            "B. playground",
+            "C. cupcake",
+            "D. September"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. September\n👉 September nhấn trọng âm ở âm tiết thứ 2; daughter, playground, cupcake nhấn ở âm tiết thứ 1.\n🔤 A. daughter /ˈdɔːtə/ · B. playground /ˈpleɪgraʊnd/ · C. cupcake /ˈkʌpkeɪk/ · D. September /sepˈtembə/"
+        },
+        {
+          "id": 139,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. arrive",
+            "B. pizza",
+            "C. library",
+            "D. market"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. arrive\n👉 arrive nhấn trọng âm ở âm tiết thứ 2; pizza, library, market nhấn ở âm tiết thứ 1.\n🔤 A. arrive /əˈraɪv/ · B. pizza /ˈpiːtsə/ · C. library /ˈlaɪbrəri/ · D. market /ˈmɑːkɪt/"
+        },
+        {
+          "id": 140,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. again",
+            "B. subway",
+            "C. penguin",
+            "D. father"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. again\n👉 again nhấn trọng âm ở âm tiết thứ 2; subway, penguin, father nhấn ở âm tiết thứ 1.\n🔤 A. again /əˈgen/ · B. subway /ˈsʌbweɪ/ · C. penguin /ˈpeŋgwɪn/ · D. father /ˈfɑːðə/"
+        },
+        {
+          "id": 141,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. eighteen",
+            "B. nineteen",
+            "C. painter",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. painter\n👉 painter nhấn trọng âm ở âm tiết thứ 1; eighteen, nineteen, banana nhấn ở âm tiết thứ 2.\n🔤 A. eighteen /ˈeɪtiːn/ · B. nineteen /ˈnaɪntiːn/ · C. painter /ˈpeɪntə/ · D. banana /bəˈnɑːnə/"
+        },
+        {
+          "id": 142,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. crocodile",
+            "B. about",
+            "C. because",
+            "D. along"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. crocodile\n👉 crocodile nhấn trọng âm ở âm tiết thứ 1; about, because, along nhấn ở âm tiết thứ 2.\n🔤 A. crocodile /ˈkrɒkəˌdaɪl/ · B. about /əˈbaʊt/ · C. because /bɪˈkɒz/ · D. along /əˈlɒŋ/"
+        },
+        {
+          "id": 143,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. forest",
+            "B. water",
+            "C. today",
+            "D. farmer"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. today\n👉 today nhấn trọng âm ở âm tiết thứ 2; forest, water, farmer nhấn ở âm tiết thứ 1.\n🔤 A. forest /ˈfɒrɪst/ · B. water /ˈwɔːtə/ · C. today /təˈdeɪ/ · D. farmer /ˈfɑːmə/"
+        },
+        {
+          "id": 144,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tiger",
+            "B. dinosaur",
+            "C. sixteen",
+            "D. camping"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. sixteen\n👉 sixteen nhấn trọng âm ở âm tiết thứ 2; tiger, dinosaur, camping nhấn ở âm tiết thứ 1.\n🔤 A. tiger /ˈtaɪgə/ · B. dinosaur /ˈdaɪnəˌsɔː/ · C. sixteen /ˈsɪkstiːn/ · D. camping /ˈkæmpɪŋ/"
+        },
+        {
+          "id": 145,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. visit",
+            "B. relaxing",
+            "C. open",
+            "D. listen"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. relaxing\n👉 relaxing nhấn trọng âm ở âm tiết thứ 2; visit, open, listen nhấn ở âm tiết thứ 1.\n🔤 A. visit /ˈvɪzɪt/ · B. relaxing /rɪˈlæksɪŋ/ · C. open /ˈəʊpən/ · D. listen /ˈlɪsən/"
+        },
+        {
+          "id": 146,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. music",
+            "B. December",
+            "C. relax",
+            "D. thirteen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. music\n👉 music nhấn trọng âm ở âm tiết thứ 1; December, relax, thirteen nhấn ở âm tiết thứ 2.\n🔤 A. music /mˈjuːzɪk/ · B. December /dɪˈsembə/ · C. relax /rɪˈlæks/ · D. thirteen /ˈθɜːtiːn/"
+        },
+        {
+          "id": 147,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Saturday",
+            "B. explore",
+            "C. skating",
+            "D. monkey"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; Saturday, skating, monkey nhấn ở âm tiết thứ 1.\n🔤 A. Saturday /ˈsætəˌdeɪ/ · B. explore /ɪkˈsplɔː/ · C. skating /ˈskeɪtɪŋ/ · D. monkey /ˈmʌŋki/"
+        },
+        {
+          "id": 148,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pancake",
+            "B. cookie",
+            "C. exciting",
+            "D. thirsty"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. exciting\n👉 exciting nhấn trọng âm ở âm tiết thứ 2; pancake, cookie, thirsty nhấn ở âm tiết thứ 1.\n🔤 A. pancake /ˈpæŋkeɪk/ · B. cookie /ˈkʊki/ · C. exciting /ɪkˈsaɪtɪŋ/ · D. thirsty /ˈθɜːsti/"
+        },
+        {
+          "id": 149,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. taxi",
+            "B. complete",
+            "C. animal",
+            "D. cheerful"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. complete\n👉 complete nhấn trọng âm ở âm tiết thứ 2; taxi, animal, cheerful nhấn ở âm tiết thứ 1.\n🔤 A. taxi /ˈtæksi/ · B. complete /kəmˈpliːt/ · C. animal /ˈænɪməl/ · D. cheerful /ˈtʃɪəfəl/"
+        },
+        {
+          "id": 150,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sunny",
+            "B. camel",
+            "C. happy",
+            "D. around"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. around\n👉 around nhấn trọng âm ở âm tiết thứ 2; sunny, camel, happy nhấn ở âm tiết thứ 1.\n🔤 A. sunny /ˈsʌni/ · B. camel /ˈkæməl/ · C. happy /ˈhæpi/ · D. around /əˈraʊnd/"
+        },
+        {
+          "id": 151,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hiking",
+            "B. weather",
+            "C. swimming",
+            "D. museum"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. museum\n👉 museum nhấn trọng âm ở âm tiết thứ 2; hiking, weather, swimming nhấn ở âm tiết thứ 1.\n🔤 A. hiking /ˈhaɪkɪŋ/ · B. weather /ˈweðə/ · C. swimming /ˈswɪmɪŋ/ · D. museum /mjuˈziːəm/"
+        },
+        {
+          "id": 152,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. about",
+            "B. between",
+            "C. doctor",
+            "D. gymnastics"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. doctor\n👉 doctor nhấn trọng âm ở âm tiết thứ 1; about, between, gymnastics nhấn ở âm tiết thứ 2.\n🔤 A. about /əˈbaʊt/ · B. between /bɪˈtwiːn/ · C. doctor /ˈdɒktə/ · D. gymnastics /dʒɪmˈnæstɪks/"
+        },
+        {
+          "id": 153,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. April",
+            "B. because",
+            "C. reading",
+            "D. windy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. because\n👉 because nhấn trọng âm ở âm tiết thứ 2; April, reading, windy nhấn ở âm tiết thứ 1.\n🔤 A. April /ˈeɪprəl/ · B. because /bɪˈkɒz/ · C. reading /ˈriːdɪŋ/ · D. windy /ˈwɪndi/"
+        },
+        {
+          "id": 154,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fourteen",
+            "B. shopping",
+            "C. hotel",
+            "D. repeat"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. shopping\n👉 shopping nhấn trọng âm ở âm tiết thứ 1; fourteen, hotel, repeat nhấn ở âm tiết thứ 2.\n🔤 A. fourteen /ˈfɔːtiːn/ · B. shopping /ˈʃɒpɪŋ/ · C. hotel /həʊˈtel/ · D. repeat /rɪˈpiːt/"
+        },
+        {
+          "id": 155,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. October",
+            "B. eighteen",
+            "C. asleep",
+            "D. holiday"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. holiday\n👉 holiday nhấn trọng âm ở âm tiết thứ 1; October, eighteen, asleep nhấn ở âm tiết thứ 2.\n🔤 A. October /ɒkˈtəʊbə/ · B. eighteen /ˈeɪtiːn/ · C. asleep /əˈsliːp/ · D. holiday /ˈhɒlɪˌdeɪ/"
+        },
+        {
+          "id": 156,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. September",
+            "B. hospital",
+            "C. along",
+            "D. between"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. hospital\n👉 hospital nhấn trọng âm ở âm tiết thứ 1; September, along, between nhấn ở âm tiết thứ 2.\n🔤 A. September /sepˈtembə/ · B. hospital /ˈhɒspɪtəl/ · C. along /əˈlɒŋ/ · D. between /bɪˈtwiːn/"
+        },
+        {
+          "id": 157,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. spaghetti",
+            "B. factory",
+            "C. again",
+            "D. complete"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. factory\n👉 factory nhấn trọng âm ở âm tiết thứ 1; spaghetti, again, complete nhấn ở âm tiết thứ 2.\n🔤 A. spaghetti /spəˈgeti/ · B. factory /ˈfæktəri/ · C. again /əˈgen/ · D. complete /kəmˈpliːt/"
+        },
+        {
+          "id": 158,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. beautiful",
+            "B. sandwich",
+            "C. dolphin",
+            "D. sixteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. sixteen\n👉 sixteen nhấn trọng âm ở âm tiết thứ 2; beautiful, sandwich, dolphin nhấn ở âm tiết thứ 1.\n🔤 A. beautiful /ˈbjuːtifəl/ · B. sandwich /ˈsændwɪtʃ/ · C. dolphin /ˈdɒlfɪn/ · D. sixteen /ˈsɪkstiːn/"
+        },
+        {
+          "id": 159,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. mother",
+            "B. party",
+            "C. nineteen",
+            "D. Thursday"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. nineteen\n👉 nineteen nhấn trọng âm ở âm tiết thứ 2; mother, party, Thursday nhấn ở âm tiết thứ 1.\n🔤 A. mother /ˈmʌðə/ · B. party /ˈpɑːti/ · C. nineteen /ˈnaɪntiːn/ · D. Thursday /ˈθɜːzdeɪ/"
+        },
+        {
+          "id": 160,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. afternoon",
+            "B. July",
+            "C. forget",
+            "D. relaxing"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. afternoon\n👉 afternoon nhấn trọng âm ở âm tiết thứ 3; July, forget, relaxing nhấn ở âm tiết thứ 2.\n🔤 A. afternoon /ˌæftəˈnuːn/ · B. July /dʒuːˈlaɪ/ · C. forget /fəˈget/ · D. relaxing /rɪˈlæksɪŋ/"
+        },
+        {
+          "id": 161,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. classroom",
+            "B. hungry",
+            "C. bookshop",
+            "D. begin"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. begin\n👉 begin nhấn trọng âm ở âm tiết thứ 2; classroom, hungry, bookshop nhấn ở âm tiết thứ 1.\n🔤 A. classroom /ˈklæsruːm/ · B. hungry /ˈhʌŋgri/ · C. bookshop /ˈbʊkʃɒp/ · D. begin /bɪˈgɪn/"
+        },
+        {
+          "id": 162,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. invite",
+            "B. quickly",
+            "C. dancer",
+            "D. curly"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. invite\n👉 invite nhấn trọng âm ở âm tiết thứ 2; quickly, dancer, curly nhấn ở âm tiết thứ 1.\n🔤 A. invite /ɪnˈvaɪt/ · B. quickly /ˈkwɪkli/ · C. dancer /ˈdænsə/ · D. curly /ˈkɜːli/"
+        },
+        {
+          "id": 163,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. messy",
+            "B. rhino",
+            "C. salad",
+            "D. fifteen"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. fifteen\n👉 fifteen nhấn trọng âm ở âm tiết thứ 2; messy, rhino, salad nhấn ở âm tiết thứ 1.\n🔤 A. messy /ˈmesi/ · B. rhino /ˈraɪnəʊ/ · C. salad /ˈsæləd/ · D. fifteen /ˈfɪftiːn/"
+        },
+        {
+          "id": 164,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. stormy",
+            "B. cinema",
+            "C. return",
+            "D. football"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. return\n👉 return nhấn trọng âm ở âm tiết thứ 2; stormy, cinema, football nhấn ở âm tiết thứ 1.\n🔤 A. stormy /ˈstɔːmi/ · B. cinema /ˈsɪnəmə/ · C. return /rɪˈtɜːn/ · D. football /ˈfʊtbɔːl/"
+        },
+        {
+          "id": 165,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. November",
+            "B. friendly",
+            "C. umbrella",
+            "D. around"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. friendly\n👉 friendly nhấn trọng âm ở âm tiết thứ 1; November, umbrella, around nhấn ở âm tiết thứ 2.\n🔤 A. November /nəʊˈvembə/ · B. friendly /ˈfrendli/ · C. umbrella /ʌmˈbrelə/ · D. around /əˈraʊnd/"
+        },
+        {
+          "id": 166,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. zebra",
+            "B. Wednesday",
+            "C. banana",
+            "D. Tuesday"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. banana\n👉 banana nhấn trọng âm ở âm tiết thứ 2; zebra, Wednesday, Tuesday nhấn ở âm tiết thứ 1.\n🔤 A. zebra /ˈzebrə/ · B. Wednesday /ˈwenzdeɪ/ · C. banana /bəˈnɑːnə/ · D. Tuesday /ˈtjuːzdeɪ/"
+        },
+        {
+          "id": 167,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. alone",
+            "B. December",
+            "C. today",
+            "D. picture"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. picture\n👉 picture nhấn trọng âm ở âm tiết thứ 1; alone, December, today nhấn ở âm tiết thứ 2.\n🔤 A. alone /əˈləʊn/ · B. December /dɪˈsembə/ · C. today /təˈdeɪ/ · D. picture /ˈpɪktʃə/"
+        },
+        {
+          "id": 168,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. loudly",
+            "B. quiet",
+            "C. handsome",
+            "D. tomato"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. tomato\n👉 tomato nhấn trọng âm ở âm tiết thứ 2; loudly, quiet, handsome nhấn ở âm tiết thứ 1.\n🔤 A. loudly /ˈlaʊdli/ · B. quiet /ˈkwaɪət/ · C. handsome /ˈhændsʌm/ · D. tomato /təˈmɑːtəʊ/"
+        },
+        {
+          "id": 169,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. understand",
+            "B. study",
+            "C. restaurant",
+            "D. bookshelf"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. understand\n👉 understand nhấn trọng âm ở âm tiết thứ 3; study, restaurant, bookshelf nhấn ở âm tiết thứ 1.\n🔤 A. understand /ˌʌndəˈstænd/ · B. study /ˈstʌdi/ · C. restaurant /ˈrestrɒnt/ · D. bookshelf /ˈbʊkʃelf/"
+        },
+        {
+          "id": 170,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. gymnastics",
+            "B. across",
+            "C. busy",
+            "D. away"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. busy\n👉 busy nhấn trọng âm ở âm tiết thứ 1; gymnastics, across, away nhấn ở âm tiết thứ 2.\n🔤 A. gymnastics /dʒɪmˈnæstɪks/ · B. across /əˈkrɒs/ · C. busy /ˈbɪzi/ · D. away /əˈweɪ/"
+        },
+        {
+          "id": 171,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. thirteen",
+            "B. family",
+            "C. raincoat",
+            "D. scary"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. thirteen\n👉 thirteen nhấn trọng âm ở âm tiết thứ 2; family, raincoat, scary nhấn ở âm tiết thứ 1.\n🔤 A. thirteen /ˈθɜːtiːn/ · B. family /ˈfæmɪli/ · C. raincoat /ˈreɪŋkəʊt/ · D. scary /ˈskeəri/"
+        },
+        {
+          "id": 172,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. explore",
+            "B. science",
+            "C. Friday",
+            "D. slowly"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; science, Friday, slowly nhấn ở âm tiết thứ 1.\n🔤 A. explore /ɪkˈsplɔː/ · B. science /ˈsaɪəns/ · C. Friday /ˈfraɪdeɪ/ · D. slowly /ˈsləʊli/"
+        },
+        {
+          "id": 173,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. building",
+            "B. email",
+            "C. bakery",
+            "D. potato"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. potato\n👉 potato nhấn trọng âm ở âm tiết thứ 2; building, email, bakery nhấn ở âm tiết thứ 1.\n🔤 A. building /ˈbɪldɪŋ/ · B. email /ˈiːmeɪl/ · C. bakery /ˈbeɪkəri/ · D. potato /pəˈteɪtəʊ/"
+        },
+        {
+          "id": 174,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. yesterday",
+            "B. computer",
+            "C. corner",
+            "D. village"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. computer\n👉 computer nhấn trọng âm ở âm tiết thứ 2; yesterday, corner, village nhấn ở âm tiết thứ 1.\n🔤 A. yesterday /ˈjestəˌdeɪ/ · B. computer /kəmˈpjuːtə/ · C. corner /ˈkɔːnə/ · D. village /ˈvɪlɪdʒ/"
+        },
+        {
+          "id": 175,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. clever",
+            "B. noisy",
+            "C. campfire",
+            "D. enjoy"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. enjoy\n👉 enjoy nhấn trọng âm ở âm tiết thứ 2; clever, noisy, campfire nhấn ở âm tiết thứ 1.\n🔤 A. clever /ˈklevə/ · B. noisy /ˈnɔɪzi/ · C. campfire /ˈkæmpfaɪə/ · D. enjoy /ɪnˈdʒɔɪ/"
+        },
+        {
+          "id": 176,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. player",
+            "B. Japan",
+            "C. exciting",
+            "D. relax"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. player\n👉 player nhấn trọng âm ở âm tiết thứ 1; Japan, exciting, relax nhấn ở âm tiết thứ 2.\n🔤 A. player /ˈpleɪə/ · B. Japan /dʒəˈpæn/ · C. exciting /ɪkˈsaɪtɪŋ/ · D. relax /rɪˈlæks/"
+        },
+        {
+          "id": 177,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. beside",
+            "C. pasta",
+            "D. museum"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. pasta\n👉 pasta nhấn trọng âm ở âm tiết thứ 1; piano, beside, museum nhấn ở âm tiết thứ 2.\n🔤 A. piano /piˈænəʊ/ · B. beside /bɪˈsaɪd/ · C. pasta /ˈpæstə/ · D. museum /mjuˈziːəm/"
+        },
+        {
+          "id": 178,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. about",
+            "B. behind",
+            "C. tower",
+            "D. July"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. tower\n👉 tower nhấn trọng âm ở âm tiết thứ 1; about, behind, July nhấn ở âm tiết thứ 2.\n🔤 A. about /əˈbaʊt/ · B. behind /bɪˈhaɪnd/ · C. tower /ˈtaʊə/ · D. July /dʒuːˈlaɪ/"
+        },
+        {
+          "id": 179,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. across",
+            "B. relaxing",
+            "C. August",
+            "D. along"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. August\n👉 August nhấn trọng âm ở âm tiết thứ 1; across, relaxing, along nhấn ở âm tiết thứ 2.\n🔤 A. across /əˈkrɒs/ · B. relaxing /rɪˈlæksɪŋ/ · C. August /ˈɔːgəst/ · D. along /əˈlɒŋ/"
+        },
+        {
+          "id": 180,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. singer",
+            "B. tomato",
+            "C. potato",
+            "D. away"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. singer\n👉 singer nhấn trọng âm ở âm tiết thứ 1; tomato, potato, away nhấn ở âm tiết thứ 2.\n🔤 A. singer /ˈsɪŋə/ · B. tomato /təˈmɑːtəʊ/ · C. potato /pəˈteɪtəʊ/ · D. away /əˈweɪ/"
+        },
+        {
+          "id": 181,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Sunday",
+            "B. today",
+            "C. return",
+            "D. July"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Sunday\n👉 Sunday nhấn trọng âm ở âm tiết thứ 1; today, return, July nhấn ở âm tiết thứ 2.\n🔤 A. Sunday /ˈsʌndeɪ/ · B. today /təˈdeɪ/ · C. return /rɪˈtɜːn/ · D. July /dʒuːˈlaɪ/"
+        },
+        {
+          "id": 182,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. explore",
+            "B. cousin",
+            "C. cooking",
+            "D. snowy"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; cousin, cooking, snowy nhấn ở âm tiết thứ 1.\n🔤 A. explore /ɪkˈsplɔː/ · B. cousin /ˈkʌzən/ · C. cooking /ˈkʊkɪŋ/ · D. snowy /ˈsnəʊi/"
+        },
+        {
+          "id": 183,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pancake",
+            "B. beside",
+            "C. around",
+            "D. spaghetti"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. pancake\n👉 pancake nhấn trọng âm ở âm tiết thứ 1; beside, around, spaghetti nhấn ở âm tiết thứ 2.\n🔤 A. pancake /ˈpæŋkeɪk/ · B. beside /bɪˈsaɪd/ · C. around /əˈraʊnd/ · D. spaghetti /spəˈgeti/"
+        },
+        {
+          "id": 184,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japan",
+            "B. invite",
+            "C. Thursday",
+            "D. sixteen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Thursday\n👉 Thursday nhấn trọng âm ở âm tiết thứ 1; Japan, invite, sixteen nhấn ở âm tiết thứ 2.\n🔤 A. Japan /dʒəˈpæn/ · B. invite /ɪnˈvaɪt/ · C. Thursday /ˈθɜːzdeɪ/ · D. sixteen /ˈsɪkstiːn/"
+        },
+        {
+          "id": 185,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. snowman",
+            "B. arrive",
+            "C. bakery",
+            "D. pizza"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. arrive\n👉 arrive nhấn trọng âm ở âm tiết thứ 2; snowman, bakery, pizza nhấn ở âm tiết thứ 1.\n🔤 A. snowman /ˈsnəʊmən/ · B. arrive /əˈraɪv/ · C. bakery /ˈbeɪkəri/ · D. pizza /ˈpiːtsə/"
+        },
+        {
+          "id": 186,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. garden",
+            "B. restaurant",
+            "C. windy",
+            "D. December"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. December\n👉 December nhấn trọng âm ở âm tiết thứ 2; garden, restaurant, windy nhấn ở âm tiết thứ 1.\n🔤 A. garden /ˈgɑːdən/ · B. restaurant /ˈrestrɒnt/ · C. windy /ˈwɪndi/ · D. December /dɪˈsembə/"
+        },
+        {
+          "id": 187,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. email",
+            "B. forest",
+            "C. repeat",
+            "D. library"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. repeat\n👉 repeat nhấn trọng âm ở âm tiết thứ 2; email, forest, library nhấn ở âm tiết thứ 1.\n🔤 A. email /ˈiːmeɪl/ · B. forest /ˈfɒrɪst/ · C. repeat /rɪˈpiːt/ · D. library /ˈlaɪbrəri/"
+        },
+        {
+          "id": 188,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. begin",
+            "B. snowy",
+            "C. museum",
+            "D. hotel"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. snowy\n👉 snowy nhấn trọng âm ở âm tiết thứ 1; begin, museum, hotel nhấn ở âm tiết thứ 2.\n🔤 A. begin /bɪˈgɪn/ · B. snowy /ˈsnəʊi/ · C. museum /mjuˈziːəm/ · D. hotel /həʊˈtel/"
+        },
+        {
+          "id": 189,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. handsome",
+            "B. music",
+            "C. village",
+            "D. piano"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. piano\n👉 piano nhấn trọng âm ở âm tiết thứ 2; handsome, music, village nhấn ở âm tiết thứ 1.\n🔤 A. handsome /ˈhændsʌm/ · B. music /mˈjuːzɪk/ · C. village /ˈvɪlɪdʒ/ · D. piano /piˈænəʊ/"
+        },
+        {
+          "id": 190,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. doctor",
+            "B. umbrella",
+            "C. campsite",
+            "D. monkey"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. umbrella\n👉 umbrella nhấn trọng âm ở âm tiết thứ 2; doctor, campsite, monkey nhấn ở âm tiết thứ 1.\n🔤 A. doctor /ˈdɒktə/ · B. umbrella /ʌmˈbrelə/ · C. campsite /ˈkæmpsaɪt/ · D. monkey /ˈmʌŋki/"
+        },
+        {
+          "id": 191,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. player",
+            "B. picture",
+            "C. cookie",
+            "D. forget"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. forget\n👉 forget nhấn trọng âm ở âm tiết thứ 2; player, picture, cookie nhấn ở âm tiết thứ 1.\n🔤 A. player /ˈpleɪə/ · B. picture /ˈpɪktʃə/ · C. cookie /ˈkʊki/ · D. forget /fəˈget/"
+        },
+        {
+          "id": 192,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cloudy",
+            "B. bookshop",
+            "C. behind",
+            "D. loudly"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. behind\n👉 behind nhấn trọng âm ở âm tiết thứ 2; cloudy, bookshop, loudly nhấn ở âm tiết thứ 1.\n🔤 A. cloudy /ˈklaʊdi/ · B. bookshop /ˈbʊkʃɒp/ · C. behind /bɪˈhaɪnd/ · D. loudly /ˈlaʊdli/"
+        },
+        {
+          "id": 193,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. daughter",
+            "B. skating",
+            "C. arrive",
+            "D. clever"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. arrive\n👉 arrive nhấn trọng âm ở âm tiết thứ 2; daughter, skating, clever nhấn ở âm tiết thứ 1.\n🔤 A. daughter /ˈdɔːtə/ · B. skating /ˈskeɪtɪŋ/ · C. arrive /əˈraɪv/ · D. clever /ˈklevə/"
+        },
+        {
+          "id": 194,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. November",
+            "B. campfire",
+            "C. alone",
+            "D. fourteen"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. campfire\n👉 campfire nhấn trọng âm ở âm tiết thứ 1; November, alone, fourteen nhấn ở âm tiết thứ 2.\n🔤 A. November /nəʊˈvembə/ · B. campfire /ˈkæmpfaɪə/ · C. alone /əˈləʊn/ · D. fourteen /ˈfɔːtiːn/"
+        },
+        {
+          "id": 195,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. nineteen",
+            "B. camping",
+            "C. beautiful",
+            "D. yesterday"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. nineteen\n👉 nineteen nhấn trọng âm ở âm tiết thứ 2; camping, beautiful, yesterday nhấn ở âm tiết thứ 1.\n🔤 A. nineteen /ˈnaɪntiːn/ · B. camping /ˈkæmpɪŋ/ · C. beautiful /ˈbjuːtifəl/ · D. yesterday /ˈjestəˌdeɪ/"
+        },
+        {
+          "id": 196,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. relax",
+            "B. thirsty",
+            "C. football",
+            "D. stadium"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. relax\n👉 relax nhấn trọng âm ở âm tiết thứ 2; thirsty, football, stadium nhấn ở âm tiết thứ 1.\n🔤 A. relax /rɪˈlæks/ · B. thirsty /ˈθɜːsti/ · C. football /ˈfʊtbɔːl/ · D. stadium /ˈsteɪdɪəm/"
+        },
+        {
+          "id": 197,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. complete",
+            "B. asleep",
+            "C. messy",
+            "D. fifteen"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. messy\n👉 messy nhấn trọng âm ở âm tiết thứ 1; complete, asleep, fifteen nhấn ở âm tiết thứ 2.\n🔤 A. complete /kəmˈpliːt/ · B. asleep /əˈsliːp/ · C. messy /ˈmesi/ · D. fifteen /ˈfɪftiːn/"
+        },
+        {
+          "id": 198,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. teacher",
+            "B. computer",
+            "C. September",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. teacher\n👉 teacher nhấn trọng âm ở âm tiết thứ 1; computer, September, banana nhấn ở âm tiết thứ 2.\n🔤 A. teacher /ˈtiːtʃə/ · B. computer /kəmˈpjuːtə/ · C. September /sepˈtembə/ · D. banana /bəˈnɑːnə/"
+        },
+        {
+          "id": 199,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. exciting",
+            "B. crocodile",
+            "C. gymnastics",
+            "D. thirteen"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. crocodile\n👉 crocodile nhấn trọng âm ở âm tiết thứ 1; exciting, gymnastics, thirteen nhấn ở âm tiết thứ 2.\n🔤 A. exciting /ɪkˈsaɪtɪŋ/ · B. crocodile /ˈkrɒkəˌdaɪl/ · C. gymnastics /dʒɪmˈnæstɪks/ · D. thirteen /ˈθɜːtiːn/"
+        },
+        {
+          "id": 200,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. eighteen",
+            "B. island",
+            "C. enjoy",
+            "D. again"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. island\n👉 island nhấn trọng âm ở âm tiết thứ 1; eighteen, enjoy, again nhấn ở âm tiết thứ 2.\n🔤 A. eighteen /ˈeɪtiːn/ · B. island /ˈaɪlənd/ · C. enjoy /ɪnˈdʒɔɪ/ · D. again /əˈgen/"
+        }
+      ]
+    }
+  ]
+}
