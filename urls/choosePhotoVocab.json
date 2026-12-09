@@ -1697,8 +1697,8 @@
           ""
         ],
         "imageNames": [
-          "When is your boy?",
-          "When is your billiards?",
+          "When is your bay?",
+          "When is your bow?",
           "When is your birthday?"
         ],
         "correctIndex": 2,
@@ -2959,12 +2959,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/thebabyissleepinginthecradle.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/thebabyiscryinginthecradle.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/thebabyissleepinginthestroller.png"
+          "#N/A"
         ],
         "imageNames": [
           "The baby is sleeping in the cradle.",
           "The baby is crying in the cradle.",
-          "The baby is sleeping in the stroller."
+          "The baby is sleeping in the city."
         ],
         "correctIndex": 0,
         "hint": "The baby is sleeping in the cradle: Em bé đang ngủ trong nôi."
@@ -3439,8 +3439,8 @@
         ],
         "imageNames": [
           "My brother and I shut the red box.",
-          "My brother and I shut the relaxed box.",
-          "My brother and I shut the reading box."
+          "My brother and I shut the root box.",
+          "My brother and I shut the round box."
         ],
         "correctIndex": 0,
         "hint": "My brother and I shut the red box: Anh em mình đóng chiếc hộp đỏ"
@@ -3506,8 +3506,8 @@
           ""
         ],
         "imageNames": [
-          "Grandpa is thin than my uncle's son.",
-          "Grandpa is tidy than my uncle's son.",
+          "Grandpa is twinner than my uncle's son.",
+          "Grandpa is topper than my uncle's son.",
           "Grandpa is tidier than my uncle's son."
         ],
         "correctIndex": 2,
@@ -3779,8 +3779,8 @@
         ],
         "imageNames": [
           "Dad works at the old market.",
-          "Dad works at the open market.",
-          "Dad works at the one market."
+          "Dad works at the over market.",
+          "Dad works at the oval market."
         ],
         "correctIndex": 0,
         "hint": "Dad works at the old market: Bố làm việc ở chợ cũ"
@@ -3863,9 +3863,9 @@
           ""
         ],
         "imageNames": [
-          "My father is in the kite.",
+          "My father is in the kettle.",
           "My father is in the kitchen.",
-          "My father is in the keyboard."
+          "My father is in the karate."
         ],
         "correctIndex": 1,
         "hint": "My father is in the kitchen: Bố mình đang ở trong bếp"
@@ -3915,8 +3915,8 @@
         ],
         "imageNames": [
           "Dad was at the office.",
-          "Dad was at the oval.",
-          "Dad was at the ostrich."
+          "Dad was at the october.",
+          "Dad was at the ocean."
         ],
         "correctIndex": 0,
         "hint": "Dad was at the office: Bố đã ở cơ quan"
@@ -3948,8 +3948,8 @@
           ""
         ],
         "imageNames": [
-          "My brother got up at fourteen fifty.",
-          "My brother got up at fifty fifty.",
+          "My brother got up at four fifty.",
+          "My brother got up at fifteen fifty.",
           "My brother got up at five fifty."
         ],
         "correctIndex": 2,
@@ -5979,8 +5979,8 @@
         ],
         "imageNames": [
           "The old man has a large black hat.",
-          "The open man has a large black hat.",
-          "The one man has a large black hat."
+          "The orange man has a large black hat.",
+          "The opposite man has a large black hat."
         ],
         "correctIndex": 0,
         "hint": "The old man has a large black hat: Cụ già đội mũ đen to"
@@ -5995,9 +5995,9 @@
           ""
         ],
         "imageNames": [
-          "She wants her hair in plaits.",
+          "She wears her hive in plaits.",
           "She wears her hair in plaits.",
-          "She wears her hair in pigtails."
+          "She wears her headband in plaits."
         ],
         "correctIndex": 1,
         "hint": "She wears her hair in plaits: Cô ấy để tóc tết"
@@ -6097,8 +6097,8 @@
           ""
         ],
         "imageNames": [
-          "My sister has a red face.",
-          "My sister has a reading face.",
+          "My sister has a relaxed face.",
+          "My sister has a right face.",
           "My sister has a round face."
         ],
         "correctIndex": 2,
@@ -8586,7 +8586,7 @@
           ""
         ],
         "imageNames": [
-          "He is a close bus driver.",
+          "He is a cross bus driver.",
           "He is a careful bus driver.",
           "He is a cheerful bus driver."
         ],
@@ -8756,9 +8756,9 @@
           ""
         ],
         "imageNames": [
-          "He is a collect boy.",
+          "He is a clean boy.",
           "He is a careful boy.",
-          "He is a close boy."
+          "He is a curious boy."
         ],
         "correctIndex": 1,
         "hint": "He is a careful boy: Cậu ấy là cậu bé cẩn thận"
@@ -10090,8 +10090,8 @@
         ],
         "imageNames": [
           "My timetable is on the top shelf.",
-          "My timetable is on the tidy shelf.",
-          "My timetable is on the there shelf."
+          "My timetable is on the talkative shelf.",
+          "My timetable is on the tidy shelf."
         ],
         "correctIndex": 0,
         "hint": "My timetable is on the top shelf: Thời khóa biểu ở trên kệ cao"
@@ -10446,8 +10446,8 @@
           ""
         ],
         "imageNames": [
-          "When is your skates day?",
-          "When is your stairs day?",
+          "When is your science day?",
+          "When is your sleepover day?",
           "When is your sports day?"
         ],
         "correctIndex": 2,
@@ -13292,9 +13292,9 @@
           ""
         ],
         "imageNames": [
-          "She is sleeping on the sandbox.",
+          "She is sleeping on the sofa.",
           "She is sleeping on the swing.",
-          "She is sleeping on the seesaw."
+          "She is sleeping on the submarine."
         ],
         "correctIndex": 1,
         "hint": "She is sleeping on the swing: Cô ấy đang ngủ trên xích đu"
@@ -14540,8 +14540,8 @@
           ""
         ],
         "imageNames": [
-          "My mum's friend works at a hall.",
-          "My mum's friend works at a hen.",
+          "My mum's friend works at a handbag.",
+          "My mum's friend works at a hologram.",
           "My mum's friend works at a hotel."
         ],
         "correctIndex": 2,
@@ -15221,8 +15221,8 @@
         ],
         "imageNames": [
           "My mum works at a hospital.",
-          "My mum works at a horse.",
-          "My mum works at a hail."
+          "My mum works at a hockey.",
+          "My mum works at a hill."
         ],
         "correctIndex": 0,
         "hint": "My mum works at a hospital: Mẹ mình làm ở bệnh viện"
@@ -17472,8 +17472,8 @@
         ],
         "imageNames": [
           "They are camping in the morning.",
-          "They are camping in the movie.",
-          "They are camping in the mermaid."
+          "They are camping in the market.",
+          "They are camping in the monitor."
         ],
         "correctIndex": 0,
         "hint": "They are camping in the morning: Họ đang cắm trại buổi sáng"
@@ -19008,8 +19008,8 @@
           ""
         ],
         "imageNames": [
-          "They are jogging in the path.",
           "They are jogging in the pond.",
+          "They are jogging in the prize.",
           "They are jogging in the park."
         ],
         "correctIndex": 2,
@@ -19144,8 +19144,8 @@
           ""
         ],
         "imageNames": [
-          "They clap for the wild team.",
-          "They clap for the wash team.",
+          "They clap for the wide team.",
+          "They clap for the wood team.",
           "They clap for the white team."
         ],
         "correctIndex": 2,
@@ -19994,8 +19994,8 @@
           ""
         ],
         "imageNames": [
-          "When is your skis day?",
-          "When is your stockings day?",
+          "When is your swimming day?",
+          "When is your school day?",
           "When is your sports day?"
         ],
         "correctIndex": 2,
@@ -21463,9 +21463,9 @@
           ""
         ],
         "imageNames": [
-          "My fat drink has lemon in it.",
+          "My fresh drink has lemon in it.",
           "My favourite drink has lemon in it.",
-          "My first drink has lemon in it."
+          "My fizzy drink has lemon in it."
         ],
         "correctIndex": 1,
         "hint": "My favourite drink has lemon in it: Đồ uống mình thích có chanh vàng"
@@ -21718,9 +21718,9 @@
           ""
         ],
         "imageNames": [
-          "Is the sausage too high?",
+          "Is the sausage too humid?",
           "Is the sausage too hot?",
-          "Is the sausage too hurt?"
+          "Is the sausage too happy?"
         ],
         "correctIndex": 1,
         "hint": "Is the sausage too hot?: Xúc xích nóng quá à?"
@@ -21973,8 +21973,8 @@
           ""
         ],
         "imageNames": [
+          "Dad cooks the cabbage for us.",
           "Dad cooks the cheese for us.",
-          "Dad cooks the cow for us.",
           "Dad cooks the chicken for us."
         ],
         "correctIndex": 2,
@@ -23596,7 +23596,7 @@
         ],
         "imageNames": [
           "Drink more of this warm milk.",
-          "Drink more of this wash milk.",
+          "Drink more of this well milk.",
           "Drink more of this windy milk."
         ],
         "correctIndex": 0,
@@ -26323,8 +26323,8 @@
         ],
         "imageNames": [
           "She wears a mask.",
-          "She wears a mud.",
-          "She wears a march."
+          "She wears a message.",
+          "She wears a moose."
         ],
         "correctIndex": 0,
         "hint": "She wears a mask: Cô ấy đeo mặt nạ"
@@ -28080,8 +28080,8 @@
           ""
         ],
         "imageNames": [
-          "We have snow last week.",
-          "We have storms last week.",
+          "We had snow last week.",
+          "We had sunshine last week.",
           "We had storms last week."
         ],
         "correctIndex": 2,
@@ -28335,9 +28335,9 @@
           ""
         ],
         "imageNames": [
-          "She is wearing a rainy dress.",
+          "She is wearing a root dress.",
           "She is wearing a red dress.",
-          "She is wearing a reading dress."
+          "She is wearing a rainy dress."
         ],
         "correctIndex": 1,
         "hint": "She is wearing a red dress: Cô ấy đang mặc váy đỏ"
@@ -28599,7 +28599,7 @@
       },
       {
         "id": 2458,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wehavesnowlastweek.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wehadsnowlastweek.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -28608,11 +28608,11 @@
         ],
         "imageNames": [
           "We had storms last week.",
-          "We have snow last week.",
-          "We had snow last week."
+          "We had snow last week.",
+          "We had showers last week."
         ],
         "correctIndex": 1,
-        "hint": "We have snow last week: Chúng mình có tuyết từ tuần trước"
+        "hint": "We had snow last week: Chúng mình có tuyết từ tuần trước"
       },
       {
         "id": 2459,
@@ -28745,7 +28745,7 @@
         "imageNames": [
           "We can sunbathe in winter.",
           "We cannot sunbathe in winter.",
-          "We cannot swim in winter."
+          "We cannot spiral in winter."
         ],
         "correctIndex": 1,
         "hint": "We cannot sunbathe in winter: Mùa đông chúng mình không tắm nắng được"
@@ -30263,9 +30263,9 @@
           ""
         ],
         "imageNames": [
-          "Look at the close rabbit.",
+          "Look at the cub rabbit.",
           "Look at the cute rabbit.",
-          "Look at the cross rabbit."
+          "Look at the collect rabbit."
         ],
         "correctIndex": 1,
         "hint": "Look at the cute rabbit: Nhìn chú thỏ dễ thương"
@@ -30382,9 +30382,9 @@
           ""
         ],
         "imageNames": [
-          "A whale lives in the starfish.",
+          "A whale lives in the stool.",
           "A whale lives in the sea.",
-          "A whale lives in the sheep."
+          "A whale lives in the shell."
         ],
         "correctIndex": 1,
         "hint": "A whale lives in the sea: Cá voi sống ở biển"
@@ -30841,9 +30841,9 @@
           ""
         ],
         "imageNames": [
-          "Monkeys swing in the triplets.",
+          "Monkeys swing in the trams.",
           "Monkeys swing in the trees.",
-          "Monkeys swing in the trousers."
+          "Monkeys swing in the toasters."
         ],
         "correctIndex": 1,
         "hint": "Monkeys swing in the trees: Khỉ đu trên cây"
@@ -31062,8 +31062,8 @@
           ""
         ],
         "imageNames": [
-          "My parrot is in the cow.",
-          "My parrot is in the claw.",
+          "My parrot is in the collar.",
+          "My parrot is in the chalk.",
           "My parrot is in the car."
         ],
         "correctIndex": 2,
@@ -31250,8 +31250,8 @@
         ],
         "imageNames": [
           "Look at the clever rooster.",
-          "Look at the close rooster.",
-          "Look at the collect rooster."
+          "Look at the clean rooster.",
+          "Look at the cross rooster."
         ],
         "correctIndex": 0,
         "hint": "Look at the clever rooster: Nhìn chú gà trống thông minh"
@@ -32584,7 +32584,7 @@
         "imageNames": [
           "Many bees live in this glacier.",
           "Many bees live in this grass.",
-          "Many bees live in this grandma."
+          "Many bees live in this gate."
         ],
         "correctIndex": 1,
         "hint": "Many bees live in this grass: Nhiều ong sống trong bãi cỏ này"
@@ -32600,8 +32600,8 @@
         ],
         "imageNames": [
           "I live near the white beach.",
-          "I live near the wide beach.",
-          "I live near the wash beach."
+          "I live near the wet beach.",
+          "I live near the wide beach."
         ],
         "correctIndex": 0,
         "hint": "I live near the white beach: Mình sống gần bãi biển trắng"
@@ -32839,7 +32839,7 @@
         "imageNames": [
           "We can swim in the swamp.",
           "We can swim in the stream.",
-          "We can swim in the seaweed."
+          "We can swim in the sea."
         ],
         "correctIndex": 1,
         "hint": "We can swim in the stream: Chúng ta bơi được ở suối"
@@ -35157,8 +35157,8 @@
         ],
         "imageNames": [
           "His hometown is in the north.",
-          "His hometown is in the nurse.",
-          "His hometown is in the necklace."
+          "His hometown is in the night.",
+          "His hometown is in the notebook."
         ],
         "correctIndex": 0,
         "hint": "His hometown is in the north: Quê anh ấy ở miền bắc"
@@ -36999,8 +36999,8 @@
           ""
         ],
         "imageNames": [
-          "My uncle hires a very open car.",
-          "My uncle hires a very opposite car.",
+          "My uncle hires a very outside car.",
+          "My uncle hires a very one car.",
           "My uncle hires a very old car."
         ],
         "correctIndex": 2,
@@ -37288,8 +37288,8 @@
           ""
         ],
         "imageNames": [
-          "We sit at the bus.",
-          "We sit at the body.",
+          "We sit at the bulldozer.",
+          "We sit at the bicycle.",
           "We sit at the back."
         ],
         "correctIndex": 2,
@@ -37901,7 +37901,7 @@
         ],
         "imageNames": [
           "Wear your helmet now.",
-          "Wear your hands now.",
+          "Wear your headband now.",
           "Wash your helmet now."
         ],
         "correctIndex": 0,
@@ -39123,7 +39123,7 @@
       },
       {
         "id": 2750,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewantstofrance.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewantstogotofrance.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -39131,12 +39131,12 @@
           ""
         ],
         "imageNames": [
-          "She wants to France.",
+          "She wants to go to France.",
           "She went to Finland.",
-          "She wants to Finland."
+          "She wants to go to Finland."
         ],
         "correctIndex": 0,
-        "hint": "She wants to France: Cô ấy muốn đến nước Pháp"
+        "hint": "She wants to go to France: Cô ấy muốn đến nước Pháp"
       },
       {
         "id": 2751,
@@ -39422,7 +39422,7 @@
         "imageNames": [
           "She went to Finland.",
           "She went to France.",
-          "She wants to France."
+          "She wants to go to France."
         ],
         "correctIndex": 0,
         "hint": "She went to Finland: Cô ấy đã đến Phần Lan"
@@ -40203,7 +40203,7 @@
         ],
         "imageNames": [
           "Can you reach the mountain top?",
-          "Can you read the mountain top?",
+          "Can you rainy the mountain top?",
           "Can you read the map?"
         ],
         "correctIndex": 0,
@@ -41333,7 +41333,7 @@
         "imageNames": [
           "She works at a station.",
           "She works at a school.",
-          "She works at a soldier."
+          "She works at a scooter."
         ],
         "correctIndex": 1,
         "hint": "She works at a school: Cô ấy làm ở trường"
@@ -41552,8 +41552,8 @@
           ""
         ],
         "imageNames": [
-          "The worker wears an uncle.",
-          "The worker wears an umbrella.",
+          "The worker wears an upset.",
+          "The worker wears an underline.",
           "The worker wears a uniform."
         ],
         "correctIndex": 2,
@@ -41705,9 +41705,9 @@
           ""
         ],
         "imageNames": [
-          "My aunt works in a hairdresser.",
+          "My aunt works in a hill.",
           "My aunt works in a hospital.",
-          "My aunt works in a hill."
+          "My aunt works in a hail."
         ],
         "correctIndex": 1,
         "hint": "My aunt works in a hospital: Dì mình làm ở bệnh viện"
@@ -41841,9 +41841,9 @@
           ""
         ],
         "imageNames": [
-          "The cook is in the kite.",
+          "The cook is in the skatepark.",
           "The cook is in the kitchen.",
-          "The cook is in the kitten."
+          "The cook is in the pool."
         ],
         "correctIndex": 1,
         "hint": "The cook is in the kitchen: Đầu bếp đang ở trong bếp"
@@ -41909,9 +41909,9 @@
           ""
         ],
         "imageNames": [
-          "My aunt's son works in a hospital.",
+          "My aunt's son works in a hopscotch.",
           "My aunt's son works in a hotel.",
-          "My aunt's son works in a hairdresser."
+          "My aunt's son works in a hail."
         ],
         "correctIndex": 1,
         "hint": "My aunt's son works in a hotel: Con trai dì làm ở khách sạn"
@@ -44810,12 +44810,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/thechildrengocyclingonsaturday.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/thechildrengoswimmingonsaturday.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/thechildrengoswimmingonsunday.png"
+          "#N/A"
         ],
         "imageNames": [
           "The children go cycling on Saturday.",
           "The children go swimming on Saturday.",
-          "The children go swimming on Sunday."
+          "The children go swimming on seven."
         ],
         "correctIndex": 1,
         "hint": "The children go swimming on Saturday: Trẻ em đi bơi thứ Bảy."
@@ -46259,8 +46259,8 @@
         ],
         "imageNames": [
           "My dad cooks the dinner.",
-          "My dad cooks the designer.",
-          "My dad cooks the daughter."
+          "My dad cooks the dish.",
+          "My dad cooks the decoration."
         ],
         "correctIndex": 0,
         "hint": "My dad cooks the dinner: Bố mình nấu bữa tối"
@@ -46362,7 +46362,7 @@
         "imageNames": [
           "My dad cleans the dinner.",
           "My dad cleans the dining room.",
-          "My dad cooks the dining room."
+          "My dad couples the dining room."
         ],
         "correctIndex": 1,
         "hint": "My dad cleans the dining room: Bố mình dọn phòng ăn"
@@ -46479,9 +46479,9 @@
           ""
         ],
         "imageNames": [
-          "She has breakfast at sixty fifteen.",
+          "She has breakfast at seventy fifteen.",
           "She has breakfast at six fifteen.",
-          "She has breakfast at seven fifteen."
+          "She has breakfast at sixty fifteen."
         ],
         "correctIndex": 1,
         "hint": "She has breakfast at six fifteen: Cô ấy ăn sáng lúc 6 giờ 15"
@@ -52850,7 +52850,7 @@
       },
       {
         "id": 3165,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hisshirtwerewet.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hisshirtwaswet.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -52858,12 +52858,12 @@
           ""
         ],
         "imageNames": [
-          "His shirt were white.",
-          "His shirt were wet.",
-          "His shirt were wash."
+          "His shirt was white.",
+          "His shirt was wet.",
+          "His shirt was washed."
         ],
         "correctIndex": 1,
-        "hint": "His shirt were wet: Áo của cậu ấy đã bị ướt"
+        "hint": "His shirt was wet: Áo của cậu ấy đã bị ướt"
       },
       {
         "id": 3166,
@@ -53589,8 +53589,8 @@
           ""
         ],
         "imageNames": [
-          "I can smell a reading rose.",
           "I can smell a rough rose.",
+          "I can smell a root rose.",
           "I can smell a red rose."
         ],
         "correctIndex": 2,
@@ -54990,9 +54990,9 @@
           ""
         ],
         "imageNames": [
-          "The pen is in the blouse.",
+          "The pen is in the bus.",
           "The pen is in the box.",
-          "The pen is in the bone."
+          "The pen is in the bike."
         ],
         "correctIndex": 1,
         "hint": "The pen is in the box: Cái bút ở trong hộp"
@@ -55466,9 +55466,9 @@
           ""
         ],
         "imageNames": [
-          "Hold up your photographer.",
+          "Hold up your pear.",
           "Hold up your paper.",
-          "Hold up your pagoda."
+          "Hold up your popcorn."
         ],
         "correctIndex": 1,
         "hint": "Hold up your paper: Giơ bài của em lên"
