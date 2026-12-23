@@ -2989,7 +2989,7 @@
           ""
         ],
         "imageNames": [
-          "a week",
+          "a window",
           "a workshop",
           "a writer"
         ],
@@ -3092,8 +3092,8 @@
         ],
         "imageNames": [
           "have breakfast",
-          "heat breakfast",
-          "hate breakfast"
+          "have a big breakfast",
+          "hurry breakfast"
         ],
         "correctIndex": 0,
         "hint": "have breakfast: ăn sáng"
@@ -3501,7 +3501,7 @@
         "imageNames": [
           "spell",
           "speak",
-          "sp"
+          "sport"
         ],
         "correctIndex": 1,
         "hint": "speak: nói"
@@ -3603,7 +3603,7 @@
         "imageNames": [
           "make a cake",
           "build a cake",
-          "drive a cake"
+          "buy a cake"
         ],
         "correctIndex": 0,
         "hint": "make a cake: làm bánh"
@@ -3618,9 +3618,9 @@
           ""
         ],
         "imageNames": [
-          "fold the dog",
+          "follow the dog",
           "feed the dog",
-          "make the dog"
+          "meet the dog"
         ],
         "correctIndex": 1,
         "hint": "feed the dog: cho chó ăn"
@@ -3807,7 +3807,7 @@
         "imageNames": [
           "She can't play chess.",
           "She can't play cricket.",
-          "She can't play computer."
+          "She can't play cards."
         ],
         "correctIndex": 0,
         "hint": "She can't play chess: Cô ấy không biết chơi cờ vua."
@@ -3856,7 +3856,7 @@
           ""
         ],
         "imageNames": [
-          "I'll play a tree.",
+          "I'll paint a tree.",
           "I'll plant a tree.",
           "I'll make a tree."
         ],
@@ -3899,7 +3899,7 @@
       },
       {
         "id": 1880,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/iwenttobedyesterday.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/iplayedtabletennislastnight.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -3907,12 +3907,12 @@
           ""
         ],
         "imageNames": [
-          "I wanted to bed yesterday.",
-          "I walked to bed yesterday.",
-          "I went to bed yesterday."
+          "I played tennis last night.",
+          "I played table tennis last Friday.",
+          "I played table tennis last night."
         ],
         "correctIndex": 2,
-        "hint": "I went to bed yesterday: Mình đi ngủ hôm qua."
+        "hint": "I played table tennis last night: Mình chơi bóng bàn tối qua."
       },
       {
         "id": 1881,
@@ -3942,8 +3942,8 @@
         ],
         "imageNames": [
           "My sister is a writer.",
-          "My school is a writer.",
-          "My schoolbag is a writer."
+          "My sister's friend is a writer.",
+          "My sister-in-law is a writer."
         ],
         "correctIndex": 0,
         "hint": "My sister is a writer: Chị gái mình là nhà văn."
@@ -3975,8 +3975,8 @@
           ""
         ],
         "imageNames": [
-          "The dog is on the soup.",
-          "The dog is on the south.",
+          "The dog is on the seat.",
+          "The dog is on the stairs.",
           "The dog is on the sofa."
         ],
         "correctIndex": 2,
@@ -3993,8 +3993,8 @@
         ],
         "imageNames": [
           "My aunt is a gardener.",
-          "My aunt is a garage.",
-          "My aunt is a game."
+          "My aunt is a guide.",
+          "My aunt is a guard."
         ],
         "correctIndex": 0,
         "hint": "My aunt is a gardener: Cô mình là người làm vườn."
@@ -4009,8 +4009,8 @@
           ""
         ],
         "imageNames": [
-          "Dinosaurs were on the door.",
-          "Mammoths were on the door.",
+          "Drawings were on the door.",
+          "Monkeys were on the door.",
           "Balloons were on the door."
         ],
         "correctIndex": 2,
@@ -4145,7 +4145,7 @@
           ""
         ],
         "imageNames": [
-          "It was a bad egg.",
+          "It was a blue egg.",
           "It was a brown egg.",
           "It was a big egg."
         ],
@@ -4180,7 +4180,7 @@
         ],
         "imageNames": [
           "He cleaned the floor yesterday.",
-          "He thought the floor yesterday.",
+          "He chose the floor yesterday.",
           "He walked the floor yesterday."
         ],
         "correctIndex": 0,
@@ -4351,7 +4351,7 @@
         "imageNames": [
           "Its head was smart.",
           "Its head was small.",
-          "Its head was slow."
+          "Its head was soft."
         ],
         "correctIndex": 1,
         "hint": "Its head was small: Đầu của nó nhỏ."
@@ -4587,7 +4587,7 @@
           ""
         ],
         "imageNames": [
-          "Did they swam in the pool?",
+          "Did they sit in the pool?",
           "Did they see in the pool?",
           "Did they swim in the pool?"
         ],
@@ -4604,9 +4604,9 @@
           ""
         ],
         "imageNames": [
-          "The monkey is having a tree.",
+          "The monkey is cutting a tree.",
           "The monkey is climbing a tree.",
-          "The monkey is telling a tree."
+          "The monkey is touching a tree."
         ],
         "correctIndex": 1,
         "hint": "The monkey is climbing a tree: Con khỉ đang trèo cây."
@@ -4673,7 +4673,7 @@
         ],
         "imageNames": [
           "We watch concerts every morning.",
-          "We watch circuses every morning.",
+          "We watch cooking shows every morning.",
           "We watch cartoons every morning."
         ],
         "correctIndex": 2,
@@ -4757,7 +4757,7 @@
           ""
         ],
         "imageNames": [
-          "Hi Mai works in a school.",
+          "Hoang Mai works in a school.",
           "Teacher Mai works in a school.",
           "Hoa Mai works in a school."
         ],
@@ -4775,7 +4775,7 @@
         ],
         "imageNames": [
           "I go to my grandparents' room.",
-          "I go to my grandparents' day.",
+          "I go to my grandparents' hotel.",
           "I go to my grandparents' house."
         ],
         "correctIndex": 2,
@@ -4792,7 +4792,7 @@
         ],
         "imageNames": [
           "Malaysia is near Viet Nam.",
-          "Malaysia is from Viet Nam.",
+          "Malaysia is north of Viet Nam.",
           "Malaysia is in Viet Nam."
         ],
         "correctIndex": 0,
@@ -4809,7 +4809,7 @@
         ],
         "imageNames": [
           "You make a cake on Saturdays.",
-          "You carry a cake on Saturdays.",
+          "You cut a cake on Saturdays.",
           "You build a cake on Saturdays."
         ],
         "correctIndex": 0,
@@ -4978,7 +4978,7 @@
           ""
         ],
         "imageNames": [
-          "She rides a bike to space.",
+          "She rides a bike to supermarket.",
           "She rides a bike to school.",
           "She rides a bike to hospital."
         ],
@@ -5063,9 +5063,9 @@
           ""
         ],
         "imageNames": [
-          "Where were your father last summer?",
+          "Where was your father last summer?",
           "Where were your family last summer?",
-          "Where were your farm last summer?"
+          "Where was your farm last summer?"
         ],
         "correctIndex": 1,
         "hint": "Where were your family last summer?: Mùa hè năm ngoái gia đình bạn đã ở đâu?"
@@ -5097,7 +5097,7 @@
           ""
         ],
         "imageNames": [
-          "It's sunny. Let's have a piano.",
+          "It's sunny. Let's have a party.",
           "It's sunny. Let's have a picture.",
           "It's sunny. Let's have a picnic."
         ],
@@ -5151,12 +5151,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/car.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/taxi.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/bike.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/tram.png"
         ],
         "imageNames": [
           "car",
-          "taxi",
+          "bike",
           "tram"
         ],
         "correctIndex": 0,
@@ -6393,15 +6393,15 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/wife.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/boy.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/brother.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/baby.png"
         ],
         "imageNames": [
           "wife",
           "boy",
-          "brother"
+          "baby"
         ],
         "correctIndex": 1,
-        "hint": "boy: cậu bé"
+        "hint": "boy: bé trai"
       },
       {
         "id": 227,
@@ -6885,12 +6885,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/heisswimming.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/theywaterpark.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/isometimesgotothewaterpark.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/hedrinkswater.png"
         ],
         "imageNames": [
           "He is swimming.",
-          "They water park.",
+          "I sometimes go to the water park.",
           "He drinks water."
         ],
         "correctIndex": 2,
@@ -8980,9 +8980,9 @@
           ""
         ],
         "imageNames": [
-          "I can drive a cake.",
+          "I can decorate a cake.",
           "I can make a cake.",
-          "I can use a cake."
+          "I can eat a cake."
         ],
         "correctIndex": 1,
         "hint": "I can make a cake: Mình có thể làm bánh."
@@ -8998,8 +8998,8 @@
         ],
         "imageNames": [
           "She can't play the piano.",
-          "She can't play the pillow.",
-          "She can't play the picture."
+          "She can't play the pan flute.",
+          "She can't play the pipes."
         ],
         "correctIndex": 0,
         "hint": "She can't play the piano: Cô ấy không biết chơi đàn pi-a-nô."
@@ -9048,9 +9048,9 @@
           ""
         ],
         "imageNames": [
-          "My sister is a burrow.",
+          "My sister is a baker.",
           "My sister is a builder.",
-          "My sister is a burger."
+          "My sister is a banker."
         ],
         "correctIndex": 1,
         "hint": "My sister is a builder: Chị gái mình là thợ xây."
@@ -9100,7 +9100,7 @@
         ],
         "imageNames": [
           "Don't run in the class!",
-          "Don't run in the clever!",
+          "Don't run in the club!",
           "Don't run in the classroom!"
         ],
         "correctIndex": 2,
@@ -9134,7 +9134,7 @@
         ],
         "imageNames": [
           "I would like lemonade, please.",
-          "I would like last, please.",
+          "I would like lunch, please.",
           "I would like cake, please."
         ],
         "correctIndex": 0,
@@ -9507,9 +9507,9 @@
           ""
         ],
         "imageNames": [
-          "The cups are in the driver.",
+          "The cups are in the dresser.",
           "The cups are in the drawer.",
-          "The cups are in the doctor."
+          "The cups are in the desk."
         ],
         "correctIndex": 1,
         "hint": "The cups are in the drawer: Những chiếc cốc ở trong ngăn kéo."
@@ -9611,7 +9611,7 @@
         "imageNames": [
           "Ben and Linh will dance.",
           "Ben and Linh will drink.",
-          "Ben and Linh will do."
+          "Ben and Linh will draw."
         ],
         "correctIndex": 0,
         "hint": "Ben and Linh will dance: Ben và Linh sẽ nhảy múa."
@@ -9746,8 +9746,8 @@
         ],
         "imageNames": [
           "Autumn is cool and cloudy.",
-          "Aunt is cool and cloudy.",
-          "Apple is cool and cloudy."
+          "April is cool and cloudy.",
+          "August is cool and cloudy."
         ],
         "correctIndex": 0,
         "hint": "Autumn is cool and cloudy: Mùa thu mát mẻ và nhiều mây."
@@ -9762,16 +9762,16 @@
           ""
         ],
         "imageNames": [
-          "Next Sunday I was at home.",
+          "Saturday or Sunday I was at home.",
           "Last Sunday I was at home.",
-          "Sunny Sunday I was at home."
+          "Some Sunday I was at home."
         ],
         "correctIndex": 1,
         "hint": "Last Sunday I was at home: Chủ nhật tuần trước mình đã ở nhà."
       },
       {
         "id": 2075,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/grandpaisjumpingonthebed.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/grandpaisreadingabookinthelibrary.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -9779,12 +9779,12 @@
           ""
         ],
         "imageNames": [
-          "Grandpa is jumping on the bed.",
-          "Grandma is jumping on the bed.",
-          "Grasshopper is jumping on the bed."
+          "Grandpa is reading a book in the library.",
+          "Grandma is reading a book in the library.",
+          "Grandpa is reading a book in the living room."
         ],
         "correctIndex": 0,
-        "hint": "Grandpa is jumping on the bed: Ông đang nhảy trên giường."
+        "hint": "Grandpa is reading a book in the library: Ông đang đọc sách trong thư viện."
       },
       {
         "id": 2076,
@@ -9830,8 +9830,8 @@
           ""
         ],
         "imageNames": [
-          "Yesterday I jogged in the moment.",
-          "Yesterday I jogged in the mountain.",
+          "Yesterday I jogged in the museum.",
+          "Yesterday I jogged in the mall.",
           "Yesterday I jogged in the morning."
         ],
         "correctIndex": 2,
@@ -9865,7 +9865,7 @@
         ],
         "imageNames": [
           "I was at home last Tuesday.",
-          "I was at guitar last Tuesday.",
+          "I was at gym last Tuesday.",
           "I was at school last Tuesday."
         ],
         "correctIndex": 2,
@@ -9915,7 +9915,7 @@
           ""
         ],
         "imageNames": [
-          "In space, we have a picnic.",
+          "In summer camp, we have a picnic.",
           "In summer, we have a picnic.",
           "In spring, we have a picnic."
         ],
@@ -9984,8 +9984,8 @@
         ],
         "imageNames": [
           "They're the ant and the grasshopper.",
-          "They're the zoo and the grasshopper.",
-          "They're the cat and the grasshopper."
+          "They're the zebra and the grasshopper.",
+          "They're the crab and the grasshopper."
         ],
         "correctIndex": 0,
         "hint": "They're the ant and the grasshopper: Đó là con kiến và con châu chấu."
@@ -10000,7 +10000,7 @@
           ""
         ],
         "imageNames": [
-          "Ben did experiments last minute.",
+          "Ben did experiments last weekend.",
           "Ben did experiments last week.",
           "Ben did experiments last night."
         ],
@@ -10068,8 +10068,8 @@
           ""
         ],
         "imageNames": [
-          "In the mountain, we planted trees.",
-          "In the matter, we planted trees.",
+          "In the museum garden, we planted trees.",
+          "In the market garden, we planted trees.",
           "In the morning, we planted trees."
         ],
         "correctIndex": 2,
@@ -10104,7 +10104,7 @@
         "imageNames": [
           "There's a zebra in the wild.",
           "There's a zebra in the zoo.",
-          "There's a zebra in the dolphin."
+          "There's a zebra in the den."
         ],
         "correctIndex": 1,
         "hint": "There's a zebra in the zoo: Có một con ngựa vằn ở sở thú."
@@ -10120,7 +10120,7 @@
         ],
         "imageNames": [
           "We're playing in the new fountain.",
-          "We're playing in the new food.",
+          "We're playing in the new field.",
           "We're playing in the new friend."
         ],
         "correctIndex": 0,
@@ -10136,8 +10136,8 @@
           ""
         ],
         "imageNames": [
-          "At Tet, we do the house.",
-          "At Tet, we draw the house.",
+          "At Tet, we dust the house.",
+          "At Tet, we dry-clean the house.",
           "At Tet, we decorate the house."
         ],
         "correctIndex": 2,
@@ -10170,7 +10170,7 @@
           ""
         ],
         "imageNames": [
-          "Rosy went sightseeing last minute.",
+          "Rosy went sightseeing last weekend.",
           "Rosy went sightseeing last week.",
           "Rosy went sightseeing last night."
         ],
@@ -10411,12 +10411,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/nephew.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/aunt.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/father.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/mother.png"
         ],
         "imageNames": [
           "nephew",
-          "aunt",
+          "father",
           "mother"
         ],
         "correctIndex": 2,
@@ -11593,7 +11593,7 @@
           "girl"
         ],
         "correctIndex": 2,
-        "hint": "girl: cô bé"
+        "hint": "girl: bé gái"
       },
       {
         "id": 382,
@@ -11971,20 +11971,20 @@
       },
       {
         "id": 404,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ilikehotdog.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ilikehotdogs.mp3",
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/iliketodance.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/ilikeiceskating.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/ilikehotdog.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/ilikehotdogs.png"
         ],
         "imageNames": [
           "I like to dance.",
           "I like ice skating.",
-          "I like hot dog."
+          "I like hot dogs."
         ],
         "correctIndex": 2,
-        "hint": "I like hot dog: Mình thích bánh mì kẹp xúc xích."
+        "hint": "I like hot dogs: Mình thích bánh mì kẹp xúc xích."
       },
       {
         "id": 405,
@@ -13256,7 +13256,7 @@
         "imageNames": [
           "cold",
           "colourful",
-          "cool"
+          "windy"
         ],
         "correctIndex": 0,
         "hint": "cold: trời lạnh"
@@ -13306,7 +13306,7 @@
         ],
         "imageNames": [
           "make the bed",
-          "miss the bed",
+          "move the bed",
           "mop the bed"
         ],
         "correctIndex": 0,
@@ -13357,8 +13357,8 @@
         ],
         "imageNames": [
           "play the guitar",
-          "play the gym",
-          "play the gardening"
+          "play the gong",
+          "play the guzheng"
         ],
         "correctIndex": 0,
         "hint": "play the guitar: chơi đàn ghi-ta"
@@ -13526,7 +13526,7 @@
           ""
         ],
         "imageNames": [
-          "cold",
+          "sunny",
           "cool",
           "confident"
         ],
@@ -14257,8 +14257,8 @@
           ""
         ],
         "imageNames": [
-          "Yesterday was a beautiful voice.",
-          "Yesterday was a beautiful turkey.",
+          "Yesterday was a beautiful visit.",
+          "Yesterday was a beautiful date.",
           "Yesterday was a beautiful day."
         ],
         "correctIndex": 2,
@@ -14276,7 +14276,7 @@
         "imageNames": [
           "Hoa did exercises yesterday.",
           "Hoa did experiments yesterday.",
-          "Hoa did examples yesterday."
+          "Hoa did errands yesterday."
         ],
         "correctIndex": 1,
         "hint": "Hoa did experiments yesterday: Hôm qua Hoa đã làm thí nghiệm."
@@ -14292,8 +14292,8 @@
         ],
         "imageNames": [
           "Where were your family yesterday?",
-          "Where were your farm yesterday?",
-          "Where were your sister yesterday?"
+          "Where was your farm yesterday?",
+          "Where was your sister yesterday?"
         ],
         "correctIndex": 0,
         "hint": "Where were your family yesterday?: Hôm qua gia đình bạn đã ở đâu?"
@@ -14479,15 +14479,15 @@
         ],
         "imageNames": [
           "He eats a big dinner.",
-          "He eats a big dinosaur.",
-          "He eats a big drawer."
+          "He eats a big dumpling.",
+          "He eats a big doughnut."
         ],
         "correctIndex": 0,
         "hint": "He eats a big dinner: Cậu ấy ăn một bữa tối thật no."
       },
       {
         "id": 2202,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewillgetuptomorrow.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewilllearnenglishtomorrowmorning.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -14495,12 +14495,12 @@
           ""
         ],
         "imageNames": [
-          "She will get up yesterday.",
-          "She will get up tomorrow.",
-          "She will get up rubbish."
+          "She will learn English this morning.",
+          "She will learn English tomorrow morning.",
+          "She will learn Maths tomorrow morning."
         ],
         "correctIndex": 1,
-        "hint": "She will get up tomorrow: Cô ấy sẽ thức dậy ngày mai."
+        "hint": "She will learn English tomorrow morning: Cô ấy sẽ học tiếng Anh sáng mai."
       },
       {
         "id": 2203,
@@ -14988,9 +14988,9 @@
           ""
         ],
         "imageNames": [
-          "We play the rubbish in class.",
+          "We play the robot game in class.",
           "We play the recorder in class.",
-          "We play the rabbit in class."
+          "We play the rattle in class."
         ],
         "correctIndex": 1,
         "hint": "We play the recorder in class: Chúng mình thổi sáo dọc trong lớp."
@@ -15039,7 +15039,7 @@
           ""
         ],
         "imageNames": [
-          "A vet works in a cough.",
+          "A vet works in a college.",
           "A vet works in a clinic.",
           "A vet works in a cinema."
         ],
@@ -15073,8 +15073,8 @@
           ""
         ],
         "imageNames": [
-          "They're the fox and the crosswalk.",
-          "They're the fox and the cheetah.",
+          "They're the fox and the cow.",
+          "They're the fox and the cat.",
           "They're the fox and the crow."
         ],
         "correctIndex": 2,
@@ -15090,9 +15090,9 @@
           ""
         ],
         "imageNames": [
-          "They're the tree and the hare.",
+          "They're the turkey and the hare.",
           "They're the tortoise and the hare.",
-          "They're the table and the hare."
+          "They're the tiger and the hare."
         ],
         "correctIndex": 1,
         "hint": "They're the tortoise and the hare: Đó là rùa và thỏ."
@@ -15116,7 +15116,7 @@
       },
       {
         "id": 2239,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/nickwillgetuptomorrow.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/nickandhungwilltravelbyplanenextsunday.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -15124,12 +15124,12 @@
           ""
         ],
         "imageNames": [
-          "Nick will get up yesterday.",
-          "Nick will get up tomorrow.",
-          "Nick will get up rubbish."
+          "Nick and Hung will travel by train next Sunday.",
+          "Nick and Hung will travel by plane next Sunday.",
+          "Nick and Hung will travel by plane next Monday."
         ],
         "correctIndex": 1,
-        "hint": "Nick will get up tomorrow: Nick sẽ thức dậy ngày mai."
+        "hint": "Nick and Hung will travel by plane next Sunday: Nick và Hung sẽ đi du lịch bằng máy bay Chủ nhật tuần sau."
       },
       {
         "id": 2240,
@@ -16930,12 +16930,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/isometimesplaytherecorder.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/icanplaytheviolin.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/isometimescatchtheplane.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png"
         ],
         "imageNames": [
           "I sometimes play the recorder.",
           "I can play the violin.",
-          "I sometimes catch the plane."
+          "She sometimes gets on the ferry."
         ],
         "correctIndex": 0,
         "hint": "I sometimes play the recorder: Thỉnh thoảng mình thổi sáo dọc."
@@ -17098,12 +17098,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ialwaysplaytherecorder.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/isometimescatchtheplane.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/ialwaysplaytherecorder.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/icanplaytheviolin.png"
         ],
         "imageNames": [
-          "I sometimes catch the plane.",
+          "She sometimes gets on the ferry.",
           "I always play the recorder.",
           "I can play the violin."
         ],
@@ -17727,12 +17727,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/weusuallygotothecinema.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/iusuallygototheschool.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/igotoschoolbybus.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/wegototheartroom.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/weusuallygotothecinema.png"
         ],
         "imageNames": [
-          "I usually go to the school.",
+          "I go to school by bus.",
           "We go to the art room.",
           "We usually go to the cinema."
         ],
@@ -18047,7 +18047,7 @@
       },
       {
         "id": 2261,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/astrongfish.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/afastfish.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -18057,10 +18057,10 @@
         "imageNames": [
           "a scary fish",
           "a small fish",
-          "a strong fish"
+          "a fast fish"
         ],
         "correctIndex": 2,
-        "hint": "a strong fish: một con cá khỏe"
+        "hint": "a fast fish: một con cá bơi nhanh"
       },
       {
         "id": 2262,
@@ -18336,7 +18336,7 @@
       },
       {
         "id": 2278,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/adangerouscat.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/abigelephant.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -18344,12 +18344,12 @@
           ""
         ],
         "imageNames": [
-          "a dangerous cat",
-          "a dangerous sheep",
-          "a dangerous panda"
+          "a big elephant",
+          "a big hamster",
+          "a big tortoise"
         ],
         "correctIndex": 0,
-        "hint": "a dangerous cat: một con mèo nguy hiểm"
+        "hint": "a big elephant: một con voi to."
       },
       {
         "id": 2279,
@@ -18412,8 +18412,8 @@
           ""
         ],
         "imageNames": [
-          "walk a film",
-          "want a film",
+          "wash a film",
+          "wrap a film",
           "watch a film"
         ],
         "correctIndex": 2,
@@ -18872,8 +18872,8 @@
         ],
         "imageNames": [
           "I often go into the classroom.",
-          "I often go into the clock.",
-          "I often go into the closet."
+          "I often go into the clinic.",
+          "I often go into the club."
         ],
         "correctIndex": 0,
         "hint": "I often go into the classroom: Mình thường đi vào lớp học."
@@ -19211,9 +19211,9 @@
           ""
         ],
         "imageNames": [
-          "I'm cold because it is snorkeling.",
+          "I'm cold because it is swimming in ice.",
           "I'm cold because it is snowing.",
-          "I'm cold because it is shaking."
+          "I'm cold because it is snowy."
         ],
         "correctIndex": 1,
         "hint": "I'm cold because it is snowing: Mình thấy lạnh vì trời đang có tuyết."
@@ -19365,7 +19365,7 @@
         ],
         "imageNames": [
           "We will read comics this morning.",
-          "We will read comics every morning.",
+          "We will read comics every Monday morning.",
           "We will read comics tomorrow morning."
         ],
         "correctIndex": 2,
@@ -19739,7 +19739,7 @@
         ],
         "imageNames": [
           "A dice looks like a cube.",
-          "A dice looked like a cube.",
+          "A dice lies like a cube.",
           "A dice feels like a cube."
         ],
         "correctIndex": 0,
@@ -19874,7 +19874,7 @@
           ""
         ],
         "imageNames": [
-          "There are three towels in the balloon.",
+          "There are three towels in the basket.",
           "There are three towels in the bathroom.",
           "There are three towels in the bath."
         ],
@@ -19942,8 +19942,8 @@
           ""
         ],
         "imageNames": [
-          "Pears in Viet Nam speak Vietnamese.",
-          "Pencils in Viet Nam speak Vietnamese.",
+          "Parents in Viet Nam speak Vietnamese.",
+          "Pupils in Viet Nam speak Vietnamese.",
           "People in Viet Nam speak Vietnamese."
         ],
         "correctIndex": 2,
@@ -19976,7 +19976,7 @@
           ""
         ],
         "imageNames": [
-          "A party works at a post office.",
+          "A painter works at a post office.",
           "A pharmacist works at a post office.",
           "A postman works at a post office."
         ],
@@ -20011,8 +20011,8 @@
         ],
         "imageNames": [
           "I put my notebooks on the bookshelf.",
-          "I did my notebooks on the bookshelf.",
-          "I hurt my notebooks on the bookshelf."
+          "I dusted my notebooks on the bookshelf.",
+          "I hid my notebooks on the bookshelf."
         ],
         "correctIndex": 0,
         "hint": "I put my notebooks on the bookshelf: Mình đặt những quyển vở lên giá sách."
@@ -20181,7 +20181,7 @@
         ],
         "imageNames": [
           "There is a big tree in the house.",
-          "There is a big tree to the house.",
+          "There is a big tree inside the house.",
           "There is a big tree behind the house."
         ],
         "correctIndex": 2,
@@ -20386,7 +20386,7 @@
         "imageNames": [
           "We're thinking about going to the theatre.",
           "We're talking about going to the theatre.",
-          "We're worrying about going to the theatre."
+          "We're wondering about going to the theatre."
         ],
         "correctIndex": 0,
         "hint": "We're thinking about going to the theatre: Chúng mình đang nghĩ đến việc đi xem kịch."
@@ -20804,7 +20804,7 @@
           "a small elephant"
         ],
         "correctIndex": 1,
-        "hint": "a tall boy: một cậu bé cao"
+        "hint": "a tall boy: một bé trai cao"
       },
       {
         "id": 623,
@@ -23927,8 +23927,8 @@
           ""
         ],
         "imageNames": [
-          "She wants to be a tail.",
-          "She wants to be a taxi.",
+          "She wants to be a teacher.",
+          "She wants to be a tour guide.",
           "She wants to be a tailor."
         ],
         "correctIndex": 2,
@@ -23978,8 +23978,8 @@
           ""
         ],
         "imageNames": [
-          "It's between the desk and the charger.",
-          "It's between the desk and the cheetah.",
+          "It's between the desk and the cupboard.",
+          "It's between the desk and the cheese.",
           "It's between the desk and the chair."
         ],
         "correctIndex": 2,
@@ -23997,7 +23997,7 @@
         "imageNames": [
           "Lan's storybook is in the desk.",
           "Lan's storybook is in the desert.",
-          "Lan's storybook is in the dentist."
+          "Lan's storybook is in the dining room."
         ],
         "correctIndex": 0,
         "hint": "Lan's storybook is in the desk: Quyển truyện của Lan ở trong ngăn bàn."
@@ -24250,7 +24250,7 @@
           ""
         ],
         "imageNames": [
-          "It was great! We were early.",
+          "It was great! We were excellent.",
           "It was great! We were scary.",
           "It was great! We were excited."
         ],
@@ -24285,8 +24285,8 @@
         ],
         "imageNames": [
           "How's the weather in Ha Noi?",
-          "How's the flower in Ha Noi?",
-          "How's the hamster in Ha Noi?"
+          "How's the food in Ha Noi?",
+          "How's the house in Ha Noi?"
         ],
         "correctIndex": 0,
         "hint": "How's the weather in Ha Noi?: Thời tiết ở Hà Nội thế nào?"
@@ -24301,9 +24301,9 @@
           ""
         ],
         "imageNames": [
-          "I am taking my teeth now.",
+          "I am tapping my teeth now.",
           "I am brushing my teeth now.",
-          "I am doing my teeth now."
+          "I am drying my teeth now."
         ],
         "correctIndex": 1,
         "hint": "I am brushing my teeth now: Mình đang đánh răng bây giờ."
@@ -24386,7 +24386,7 @@
           ""
         ],
         "imageNames": [
-          "I'm listening to swim in the sea.",
+          "I'm learning to swim in the sea.",
           "I'm going to swim in the sea.",
           "I'm running to swim in the sea."
         ],
@@ -24403,8 +24403,8 @@
           ""
         ],
         "imageNames": [
-          "The witch lived in the fox.",
-          "The witch lived in the fountain.",
+          "The witch lived in the flat.",
+          "The witch lived in the farmhouse.",
           "The witch lived in the forest."
         ],
         "correctIndex": 2,
@@ -24446,7 +24446,7 @@
       },
       {
         "id": 2487,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandpaisbraveandnaughty.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmaisslimshelikescollectingstamps.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -24454,12 +24454,12 @@
           ""
         ],
         "imageNames": [
-          "My grandfather is brave and naughty.",
-          "My grandma is brave and naughty.",
-          "My grandpa is brave and naughty."
+          "My grandpa is slim. He likes collecting stamps.",
+          "My grandma is slim. She likes collecting shells.",
+          "My grandma is slim. She likes collecting stamps."
         ],
         "correctIndex": 2,
-        "hint": "My grandpa is brave and naughty: Ông mình dũng cảm và nghịch ngợm."
+        "hint": "My grandma is slim. She likes collecting stamps: Bà mình mảnh mai. Bà thích sưu tầm tem."
       },
       {
         "id": 2488,
@@ -24575,7 +24575,7 @@
         "imageNames": [
           "Wind is colder than autumn.",
           "Winter is colder than autumn.",
-          "Window is colder than autumn."
+          "Wind from the north is colder than autumn."
         ],
         "correctIndex": 1,
         "hint": "Winter is colder than autumn: Mùa đông lạnh hơn mùa thu."
@@ -24591,8 +24591,8 @@
         ],
         "imageNames": [
           "We can go hiking on the mountain.",
-          "We can go hiking on the mouse.",
-          "We can go hiking on the moment."
+          "We can go hiking on the moon.",
+          "We can go hiking on the motorway."
         ],
         "correctIndex": 0,
         "hint": "We can go hiking on the mountain: Chúng mình có thể đi bộ đường dài trên núi."
@@ -24607,8 +24607,8 @@
           ""
         ],
         "imageNames": [
-          "Nam said the floor last night.",
-          "Nam was the floor last night.",
+          "Nam sang about the floor last night.",
+          "Nam washed the floor last night.",
           "Nam swept the floor last night."
         ],
         "correctIndex": 2,
@@ -24675,9 +24675,9 @@
           ""
         ],
         "imageNames": [
-          "That monkey is taking your school!",
+          "That monkey is taking your scarf!",
           "That monkey is taking your sandwich!",
-          "That monkey is taking your sun!"
+          "That monkey is taking your sunglasses!"
         ],
         "correctIndex": 1,
         "hint": "That monkey is taking your sandwich!: Con khỉ kia đang lấy chiếc bánh mì kẹp của bạn kìa!"
@@ -24728,7 +24728,7 @@
         "imageNames": [
           "She'd like to be an astronaut.",
           "She'd love to be an astronaut.",
-          "She'd long to be an astronaut."
+          "She'd hate to be an astronaut."
         ],
         "correctIndex": 0,
         "hint": "She'd like to be an astronaut: Cô ấy muốn trở thành phi hành gia."
@@ -24779,7 +24779,7 @@
         "imageNames": [
           "She eats fish, vegetables and fish.",
           "She eats fish, vegetables and fruit.",
-          "She eats fish, vegetables and ferry."
+          "She eats fish, vegetables and French fries."
         ],
         "correctIndex": 1,
         "hint": "She eats fish, vegetables and fruit: Bạn ấy ăn cá, rau và hoa quả."
@@ -24880,8 +24880,8 @@
         ],
         "imageNames": [
           "Amy climbed a mountain last Sunday.",
-          "Amy climbed a morning last Sunday.",
-          "Amy climbed a mother last Sunday."
+          "Amy climbed a mound last Sunday.",
+          "Amy climbed a motorbike last Sunday."
         ],
         "correctIndex": 0,
         "hint": "Amy climbed a mountain last Sunday: Chủ nhật tuần trước Amy đã leo núi."
@@ -24964,7 +24964,7 @@
           ""
         ],
         "imageNames": [
-          "What did you do there in the monkey?",
+          "What did you do there in the museum?",
           "What did you do there in the morning?",
           "What did you do there in the mountain?"
         ],
@@ -25066,7 +25066,7 @@
           ""
         ],
         "imageNames": [
-          "Turn left at the supermarket. Go somewhere.",
+          "Turn left at the supermarket. Go straight on.",
           "Turn left at the supermarket. Go ahead.",
           "Turn left at the supermarket. Go straight."
         ],
@@ -25102,7 +25102,7 @@
         "imageNames": [
           "Hung plays online at five o'clock.",
           "Hung plays outside at five o'clock.",
-          "Hung plays often at five o'clock."
+          "Hung plays online often at five o'clock."
         ],
         "correctIndex": 1,
         "hint": "Hung plays outside at five o'clock: Hùng chơi ở ngoài trời lúc năm giờ."
@@ -25160,7 +25160,7 @@
       },
       {
         "id": 2529,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/sheusuallylearnsanewlanguage.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/inmyfreetimeiamgoingtolearnanewlanguagewithmyfriends.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -25168,12 +25168,12 @@
           ""
         ],
         "imageNames": [
-          "She usually learns a new laptop.",
-          "She usually learns a new rule.",
-          "She usually learns a new language."
+          "In my free time, I am going to learn a new song with my friends.",
+          "In my free time, I am going to learn a new language with my family.",
+          "In my free time, I am going to learn a new language with my friends."
         ],
         "correctIndex": 2,
-        "hint": "She usually learns a new language: Cô ấy thường học một ngôn ngữ mới."
+        "hint": "In my free time, I am going to learn a new language with my friends: Lúc rảnh, mình sẽ học một ngôn ngữ mới cùng các bạn."
       },
       {
         "id": 2530,
@@ -25287,7 +25287,7 @@
           ""
         ],
         "imageNames": [
-          "That's a snake. Those are students.",
+          "That's a snake. Those are sheep.",
           "That's a snake. Those are snakes.",
           "That's a snake. Those are lions."
         ],
@@ -25305,7 +25305,7 @@
         ],
         "imageNames": [
           "This is my family. He is a worker.",
-          "This is my face. He is a worker.",
+          "This is my friend. He is a worker.",
           "This is my father. He is a worker."
         ],
         "correctIndex": 2,
@@ -25440,7 +25440,7 @@
           ""
         ],
         "imageNames": [
-          "Let's make sandwiches and have a pink.",
+          "Let's make sandwiches and have a party.",
           "Let's make sandwiches and have a piano.",
           "Let's make sandwiches and have a picnic."
         ],
@@ -25513,7 +25513,7 @@
           "The boy is drinking milk at the desk."
         ],
         "correctIndex": 0,
-        "hint": "The boy is doing homework at the desk: Cậu bé đang làm bài tập ở bàn học."
+        "hint": "The boy is doing homework at the desk: Bé trai đang làm bài tập ở bàn học."
       },
       {
         "id": 2550,
@@ -26608,7 +26608,7 @@
           "a slim girl"
         ],
         "correctIndex": 2,
-        "hint": "a slim girl: một cô bé mảnh khảnh"
+        "hint": "a slim girl: một bé gái mảnh khảnh"
       },
       {
         "id": 814,
@@ -27037,20 +27037,20 @@
       },
       {
         "id": 839,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherisbigtoo.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherhaslonghair.mp3",
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/mygrandmotherisadentist.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/mygrandmotherisapainter.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/mygrandmotherisbigtoo.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/mygrandmotherhaslonghair.png"
         ],
         "imageNames": [
           "My grandmother is a dentist.",
           "My grandmother is a painter.",
-          "My grandmother is big, too."
+          "My grandmother has long hair."
         ],
         "correctIndex": 2,
-        "hint": "My grandmother is big, too: Bà mình cũng to béo."
+        "hint": "My grandmother has long hair: Bà mình có mái tóc dài."
       },
       {
         "id": 840,
@@ -27700,20 +27700,20 @@
       },
       {
         "id": 878,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/isometimescatchthetaxi.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/isometimesgototheparkwithmybrother.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/isometimescatchtheplane.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/isometimescatchthetaxi.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/isometimesgototheparkwithmybrother.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/isometimesplaytherecorder.png"
         ],
         "imageNames": [
-          "I sometimes catch the plane.",
-          "I sometimes catch the taxi.",
+          "She sometimes gets on the ferry.",
+          "I sometimes go to the park with my brother.",
           "I sometimes play the recorder."
         ],
         "correctIndex": 1,
-        "hint": "I sometimes catch the taxi: Thỉnh thoảng mình đi taxi."
+        "hint": "I sometimes go to the park with my brother: Thỉnh thoảng mình đến công viên với anh trai."
       },
       {
         "id": 879,
@@ -27739,12 +27739,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/igotothebusstation.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/igototheamusementpark.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/iusuallygototheschool.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/igotoschoolbybus.png"
         ],
         "imageNames": [
           "I go to the bus station.",
           "I go to the amusement park.",
-          "I usually go to the school."
+          "I go to school by bus."
         ],
         "correctIndex": 1,
         "hint": "I go to the amusement park: Mình đi đến công viên giải trí."
@@ -27926,12 +27926,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesplaystheviolin.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesplaystherecorder.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/isometimescatchtheplane.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png"
         ],
         "imageNames": [
           "She sometimes plays the violin.",
           "She sometimes plays the recorder.",
-          "I sometimes catch the plane."
+          "She sometimes gets on the ferry."
         ],
         "correctIndex": 1,
         "hint": "She sometimes plays the recorder: Thỉnh thoảng cô ấy thổi sáo dọc."
@@ -28508,7 +28508,7 @@
         ],
         "imageNames": [
           "drive a car",
-          "drink a car",
+          "drop a car",
           "draw a car"
         ],
         "correctIndex": 0,
@@ -28611,7 +28611,7 @@
         "imageNames": [
           "drive a bus",
           "draw a bus",
-          "drink a bus"
+          "dry a bus"
         ],
         "correctIndex": 0,
         "hint": "drive a bus: lái xe buýt"
@@ -29325,7 +29325,7 @@
         "imageNames": [
           "Were you on the beach last spring?",
           "Were you on the beach last summer?",
-          "Were you on the beach last school?"
+          "Were you on the beach last Sunday?"
         ],
         "correctIndex": 1,
         "hint": "Were you on the beach last summer?: Mùa hè năm ngoái bạn có ở bãi biển không?"
@@ -29392,7 +29392,7 @@
         ],
         "imageNames": [
           "There is a bee on the floor.",
-          "There is a bee on the flute.",
+          "There is a bee on the fridge.",
           "There is a bee on the flower."
         ],
         "correctIndex": 2,
@@ -29562,8 +29562,8 @@
         ],
         "imageNames": [
           "They write an email on Saturdays.",
-          "They wear an email on Saturdays.",
-          "They visit an email on Saturdays."
+          "They want an email on Saturdays.",
+          "They view an email on Saturdays."
         ],
         "correctIndex": 0,
         "hint": "They write an email on Saturdays: Họ viết thư điện tử vào các ngày thứ Bảy."
@@ -29867,7 +29867,7 @@
           ""
         ],
         "imageNames": [
-          "Linda and playing are really cool!",
+          "Skipping and playing are really cool!",
           "Skiing and playing are really cool!",
           "Learning and playing are really cool!"
         ],
@@ -30378,7 +30378,7 @@
         ],
         "imageNames": [
           "Dinosaurs were here before our time.",
-          "Dinosaurs were here before our tent.",
+          "Dinosaurs were here before our test.",
           "Dinosaurs were here before our trip."
         ],
         "correctIndex": 0,
@@ -30413,7 +30413,7 @@
         "imageNames": [
           "I'm not reading. I'm eating a sandcastle.",
           "I'm not reading. I'm eating a sandwich.",
-          "I'm not reading. I'm eating a sailor."
+          "I'm not reading. I'm eating a salad."
         ],
         "correctIndex": 1,
         "hint": "I'm not reading. I'm eating a sandwich: Mình không đọc sách. Mình đang ăn một chiếc bánh mì kẹp."
@@ -30531,8 +30531,8 @@
         ],
         "imageNames": [
           "You go upstairs, and it's on the left.",
-          "You go upstairs, and it's on the leaf.",
-          "You go upstairs, and it's on the lesson."
+          "You go upstairs, and it's on the library.",
+          "You go upstairs, and it's on the landing."
         ],
         "correctIndex": 0,
         "hint": "You go upstairs, and it's on the left: Bạn đi lên tầng, và nó ở bên trái."
@@ -31944,12 +31944,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgoesclimbing.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgoestobed.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesplaysinthesnow.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgoesiceskating.png"
         ],
         "imageNames": [
           "She sometimes goes climbing.",
-          "She sometimes goes to bed.",
+          "She sometimes plays in the snow.",
           "She sometimes goes ice skating."
         ],
         "correctIndex": 2,
@@ -33990,7 +33990,7 @@
         "imageNames": [
           "Hung's storybook is in his notebook.",
           "Hung's storybook is beside his notebook.",
-          "Hung's storybook is to his notebook."
+          "Hung's storybook is inside his notebook."
         ],
         "correctIndex": 1,
         "hint": "Hung's storybook is beside his notebook: Quyển truyện của Hùng ở bên cạnh quyển vở của cậu ấy."
@@ -34244,7 +34244,7 @@
         ],
         "imageNames": [
           "Where was Bao yesterday? – He was at home.",
-          "Where was Bao yesterday? – He was at half.",
+          "Where was Bao yesterday? – He was at the hospital.",
           "Where was Bao yesterday? – He was at night."
         ],
         "correctIndex": 0,
@@ -34277,8 +34277,8 @@
           ""
         ],
         "imageNames": [
-          "I often visit a fridge and a waterfall.",
-          "I often visit a film and a waterfall.",
+          "I often visit a farm and a waterfall.",
+          "I often visit a factory and a waterfall.",
           "I often visit a forest and a waterfall."
         ],
         "correctIndex": 2,
@@ -34418,7 +34418,7 @@
           "The girl wants to paint animals."
         ],
         "correctIndex": 0,
-        "hint": "The girl wants to take pictures of animals: Cô bé muốn chụp ảnh các con vật."
+        "hint": "The girl wants to take pictures of animals: Bé gái muốn chụp ảnh các con vật."
       },
       {
         "id": 2773,
@@ -34622,7 +34622,7 @@
           "The little girl carries her grandma's bag."
         ],
         "correctIndex": 0,
-        "hint": "The helpful girl carries her grandma's bag: Cô bé hay giúp đỡ xách túi cho bà."
+        "hint": "The helpful girl carries her grandma's bag: Bé gái hay giúp đỡ xách túi cho bà."
       },
       {
         "id": 2785,
@@ -34635,7 +34635,7 @@
         ],
         "imageNames": [
           "Nam was a fish. His trip was blue.",
-          "Nam was a fish. His friend was blue.",
+          "Nam was a fish. His fin was blue.",
           "Nam was a fish. His costume was blue."
         ],
         "correctIndex": 2,
@@ -34652,7 +34652,7 @@
         ],
         "imageNames": [
           "My grandparents live in a house in the countryside.",
-          "My grandparents live in a hole in the countryside.",
+          "My grandparents live in a hut in the countryside.",
           "My grandparents live in a hotel in the countryside."
         ],
         "correctIndex": 0,
@@ -34668,7 +34668,7 @@
           ""
         ],
         "imageNames": [
-          "I go to the museum to learn about trust.",
+          "I go to the museum to learn about fashion.",
           "I go to the museum to learn about history.",
           "I go to the museum to learn about food."
         ],
@@ -34736,9 +34736,9 @@
           ""
         ],
         "imageNames": [
-          "What does your father do? - He's a mustache.",
+          "What does your father do? - He's a miner.",
           "What does your father do? - He's a musician.",
-          "What does your father do? - He's a museum."
+          "What does your father do? - He's a mechanic."
         ],
         "correctIndex": 1,
         "hint": "What does your father do? - He's a musician: Bố bạn làm nghề gì? - Anh ấy là nhạc sĩ."
@@ -34754,8 +34754,8 @@
         ],
         "imageNames": [
           "Hello. Welcome to my restaurant. What would you like?",
-          "Hood. Welcome to my restaurant. What would you like?",
-          "Hop. Welcome to my restaurant. What would you like?"
+          "Hey. Welcome to my restaurant. What would you like?",
+          "Hi. Welcome to my restaurant. What would you like?"
         ],
         "correctIndex": 0,
         "hint": "Hello. Welcome to my restaurant. What would you like?: Xin chào. Chào mừng đến với nhà hàng của tôi. Bạn muốn dùng gì?"
@@ -34889,7 +34889,7 @@
           ""
         ],
         "imageNames": [
-          "There's jam on the table. I want some lemonade.",
+          "There's juice on the table. I want some lemonade.",
           "There's cake on the table. I want some lemonade.",
           "There's lemonade on the table. I want some lemonade."
         ],
@@ -34975,8 +34975,8 @@
         ],
         "imageNames": [
           "Where were you last week? – I was at the museum.",
-          "Where were you last week? – I was at the music.",
-          "Where were you last week? – I was at the mud."
+          "Where were you last week? – I was at the mall.",
+          "Where were you last week? – I was at the market."
         ],
         "correctIndex": 0,
         "hint": "Where were you last week? – I was at the museum: Tuần trước bạn ở đâu? – Mình ở bảo tàng."
@@ -34992,8 +34992,8 @@
         ],
         "imageNames": [
           "My uncle is a driver. He works on the street.",
-          "My uncle is a drink. He works on the street.",
-          "My uncle is a dragonfly. He works on the street."
+          "My uncle is a doctor. He works on the street.",
+          "My uncle is a dustman. He works on the street."
         ],
         "correctIndex": 0,
         "hint": "My uncle is a driver. He works on the street: Chú mình là tài xế. Chú ấy làm việc trên đường phố."
@@ -35059,7 +35059,7 @@
           ""
         ],
         "imageNames": [
-          "I go to the money to buy fruit and vegetables.",
+          "I go to the mall to buy fruit and vegetables.",
           "I go to the museum to buy fruit and vegetables.",
           "I go to the market to buy fruit and vegetables."
         ],
@@ -35078,7 +35078,7 @@
         "imageNames": [
           "What will you do tonight? I will paint a picture.",
           "What will you do tomorrow? I will paint a picture.",
-          "What will you do taekwondo? I will paint a picture."
+          "What will you do this afternoon? I will paint a picture."
         ],
         "correctIndex": 1,
         "hint": "What will you do tomorrow? I will paint a picture: Ngày mai bạn sẽ làm gì? - Mình sẽ vẽ một bức tranh."
@@ -35195,9 +35195,9 @@
           ""
         ],
         "imageNames": [
-          "Where was Lan last Monday? – She was on the truth.",
+          "Where was Lan last Monday? – She was on the truck.",
           "Where was Lan last Monday? – She was on the train.",
-          "Where was Lan last Monday? – She was on the trash."
+          "Where was Lan last Monday? – She was on the tram."
         ],
         "correctIndex": 1,
         "hint": "Where was Lan last Monday? – She was on the train: Thứ Hai tuần trước Lan ở đâu? – Bạn ấy ở trên tàu hỏa."
@@ -35264,7 +35264,7 @@
         ],
         "imageNames": [
           "I can cook. On Saturdays, I cook and do housework.",
-          "I can come. On Saturdays, I cook and do housework.",
+          "I can clean. On Saturdays, I cook and do housework.",
           "I can climb. On Saturdays, I cook and do housework."
         ],
         "correctIndex": 0,
@@ -35314,7 +35314,7 @@
           ""
         ],
         "imageNames": [
-          "It's warm in space. It's very hot in the south.",
+          "It's warm in the south of England. It's very hot in the south.",
           "It's warm in summer. It's very hot in the south.",
           "It's warm in spring. It's very hot in the south."
         ],
@@ -35383,8 +35383,8 @@
         ],
         "imageNames": [
           "Ha can swim fast, but she can't play the drums.",
-          "Ha can swim fast, but she can't play the ducks.",
-          "Ha can swim fast, but she can't play the dishes."
+          "Ha can swim fast, but she can't play the darts.",
+          "Ha can swim fast, but she can't play the dominoes."
         ],
         "correctIndex": 0,
         "hint": "Ha can swim fast, but she can't play the drums: Hà biết bơi nhanh, nhưng không biết chơi trống."
@@ -35438,7 +35438,7 @@
           "When my grandpa was a little girl, she was cute."
         ],
         "correctIndex": 0,
-        "hint": "When my grandma was a little girl, she was cute: Khi bà mình còn là cô bé, bà rất dễ thương."
+        "hint": "When my grandma was a little girl, she was cute: Khi bà mình còn là bé gái, bà rất dễ thương."
       },
       {
         "id": 2833,
@@ -35467,8 +35467,8 @@
           ""
         ],
         "imageNames": [
-          "How was your house to Quy Nhon? – It was fun!",
-          "How was your friend to Quy Nhon? – It was fun!",
+          "How was your tour to Quy Nhon? – It was fun!",
+          "How was your time to Quy Nhon? – It was fun!",
           "How was your trip to Quy Nhon? – It was fun!"
         ],
         "correctIndex": 2,
@@ -35501,7 +35501,7 @@
           ""
         ],
         "imageNames": [
-          "What do you do when it's white? – I fly a kite.",
+          "What do you do when it's warm? – I fly a kite.",
           "What do you do when it's windy? – I fly a kite.",
           "What do you do when it's cold? – I fly a kite."
         ],
@@ -35510,7 +35510,7 @@
       },
       {
         "id": 2837,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/thegirlhurtsherfingershegoestothenurse.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ihaveaheadacheishouldtakearest.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -35518,12 +35518,12 @@
           ""
         ],
         "imageNames": [
-          "The girl hurts her finger. She goes to the nurse.",
-          "The girl hurts her family. She goes to the nurse.",
-          "The girl hurts her friend. She goes to the nurse."
+          "I have a headache. I should take a rest.",
+          "I have a cough. I should drink warm water.",
+          "I have a fever. I should see a doctor."
         ],
         "correctIndex": 0,
-        "hint": "The girl hurts her finger. She goes to the nurse: Cô bé bị đau ngón tay. Bạn ấy đến gặp cô y tá."
+        "hint": "I have a headache. I should take a rest: Mình bị đau đầu. Mình nên nghỉ ngơi."
       },
       {
         "id": 2838,
@@ -35642,7 +35642,7 @@
           "Two boys are playing with a ball. A dog is swimming."
         ],
         "correctIndex": 2,
-        "hint": "Two boys are playing with a ball. A dog is swimming: Hai cậu bé đang chơi bóng. Một chú chó đang bơi."
+        "hint": "Two boys are playing with a ball. A dog is swimming: Hai bé trai đang chơi bóng. Một chú chó đang bơi."
       },
       {
         "id": 2845,
@@ -35655,7 +35655,7 @@
         ],
         "imageNames": [
           "Her bedroom is tidy. All the books are on the shelf.",
-          "Her bedroom is tidy. All the boys are on the shelf.",
+          "Her bedroom is tidy. All the bags are on the shelf.",
           "Her bedroom is tidy. All the balls are on the shelf."
         ],
         "correctIndex": 0,
@@ -35707,7 +35707,7 @@
         "imageNames": [
           "Our family is a nurse. He works at a nursing home.",
           "Our father is a nurse. He works at a nursing home.",
-          "Our farm is a nurse. He works at a nursing home."
+          "Our friend is a nurse. He works at a nursing home."
         ],
         "correctIndex": 1,
         "hint": "Our father is a nurse. He works at a nursing home: Bố của chúng mình là y tá. Bố làm việc ở viện dưỡng lão."
@@ -36183,12 +36183,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/arm.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/hand.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/leg.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/lip.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/arm.png"
         ],
         "imageNames": [
-          "hand",
+          "leg",
           "lip",
           "arm"
         ],
@@ -36792,20 +36792,20 @@
       },
       {
         "id": 1112,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wesometimesworkinasupermarket.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wegoshoppingatthesupermarket.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/wesometimesworkinasupermarket.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/wesometimesworkinalab.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/wesometimesworkinarestaurant.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/wegoshoppingatthesupermarket.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/webuybooksatthebookshop.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/webuymedicineatthepharmacy.png"
         ],
         "imageNames": [
-          "We sometimes work in a supermarket.",
-          "We sometimes work in a lab.",
-          "We sometimes work in a restaurant."
+          "We go shopping at the supermarket.",
+          "We buy books at the bookshop.",
+          "We buy medicine at the pharmacy."
         ],
         "correctIndex": 0,
-        "hint": "We sometimes work in a supermarket: Thỉnh thoảng chúng mình làm việc ở siêu thị."
+        "hint": "We go shopping at the supermarket: Chúng mình đi mua sắm ở siêu thị."
       },
       {
         "id": 1113,
@@ -37084,12 +37084,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/youcangettherebytaxi.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/theyoftengetoffthetaxi.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/youcangettherebytaxi.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/igotothemarketbytaxi.png"
         ],
         "imageNames": [
-          "They often get off the taxi.",
+          "She sometimes gets on the ferry.",
           "You can get there by taxi.",
           "I go to the market by taxi."
         ],
@@ -37706,7 +37706,7 @@
           "The boy is jumping on the bed."
         ],
         "correctIndex": 2,
-        "hint": "The boy is jumping on the bed: Cậu bé đang nhảy trên giường."
+        "hint": "The boy is jumping on the bed: Bé trai đang nhảy trên giường."
       },
       {
         "id": 1166,
@@ -37846,20 +37846,20 @@
       },
       {
         "id": 1174,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/theyoftengetoffthetaxi.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shesometimesgetsontheferry.mp3",
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/theysometimesgetofftheship.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/theygetoffthebus.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/theyoftengetoffthetaxi.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/shesometimesgetsontheferry.png"
         ],
         "imageNames": [
           "They sometimes get off the ship.",
           "They get off the bus.",
-          "They often get off the taxi."
+          "She sometimes gets on the ferry."
         ],
         "correctIndex": 2,
-        "hint": "They often get off the taxi: Họ thường xuống taxi."
+        "hint": "She sometimes gets on the ferry: Thỉnh thoảng cô ấy lên phà."
       },
       {
         "id": 1175,
@@ -37953,12 +37953,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/igototheparkbycar.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/igotothezoobyferry.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/igotothemarketbyship.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/igotoschoolbybike.png"
         ],
         "imageNames": [
           "I go to the park by car.",
           "I go to the zoo by ferry.",
-          "I go to the market by ship."
+          "I go to school by bike."
         ],
         "correctIndex": 1,
         "hint": "I go to the zoo by ferry: Mình đến sở thú bằng phà."
@@ -38037,12 +38037,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/igotothemarketbytaxi.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/igotothemarketbyship.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/igotoschoolbybike.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/igotothemarketbycyclo.png"
         ],
         "imageNames": [
           "I go to the market by taxi.",
-          "I go to the market by ship.",
+          "I go to school by bike.",
           "I go to the market by cyclo."
         ],
         "correctIndex": 2,
@@ -38471,7 +38471,7 @@
           "a slim girl"
         ],
         "correctIndex": 0,
-        "hint": "a little girl: một cô bé nhỏ"
+        "hint": "a little girl: một bé gái nhỏ"
       },
       {
         "id": 2861,
@@ -39198,8 +39198,8 @@
         ],
         "imageNames": [
           "Bring your cap because it's sunny today.",
-          "Borrow your cap because it's sunny today.",
-          "Raise your cap because it's sunny today."
+          "Buy your cap because it's sunny today.",
+          "Brush your cap because it's sunny today."
         ],
         "correctIndex": 0,
         "hint": "Bring your cap because it's sunny today: Hãy mang mũ lưỡi trai vì hôm nay trời nắng."
@@ -39231,9 +39231,9 @@
           ""
         ],
         "imageNames": [
-          "Look! That monkey is taking your school!",
+          "Look! That monkey is taking your scarf!",
           "Look! That monkey is taking your sandwich!",
-          "Look! That monkey is taking your sun!"
+          "Look! That monkey is taking your sunglasses!"
         ],
         "correctIndex": 1,
         "hint": "Look! That monkey is taking your sandwich!: Nhìn kìa! Con khỉ kia đang lấy chiếc bánh mì kẹp của bạn!"
@@ -39376,7 +39376,7 @@
       },
       {
         "id": 2914,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/miagoestothebeachbyschoolbus.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/igotoschoolbymotorbike.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -39384,12 +39384,12 @@
           ""
         ],
         "imageNames": [
-          "Mia goes to the beach by school bus.",
-          "Mia goes to the beach by sightseeing bus.",
-          "Mia goes to the beach by shuttle bus."
+          "I go to school by motorbike.",
+          "I go to the market by cyclo.",
+          "I go to the zoo by ferry."
         ],
         "correctIndex": 0,
-        "hint": "Mia goes to the beach by school bus: Mia đi ra bãi biển bằng xe buýt của trường."
+        "hint": "I go to school by motorbike: Mình đi học bằng xe máy."
       },
       {
         "id": 2915,
@@ -39454,7 +39454,7 @@
         "imageNames": [
           "I'm hot because the sun is very strong.",
           "I'm hot because the sun is very small.",
-          "I'm hot because the sun is very selfish."
+          "I'm hot because the sun is very shiny."
         ],
         "correctIndex": 0,
         "hint": "I'm hot because the sun is very strong: Mình thấy nóng vì nắng rất gắt."
@@ -39503,9 +39503,9 @@
           ""
         ],
         "imageNames": [
-          "Were you at the dog yesterday? – Yes, I was.",
+          "Were you at the shop yesterday? – Yes, I was.",
           "Were you at the zoo yesterday? – Yes, I was.",
-          "Were you at the cat yesterday? – Yes, I was."
+          "Were you at the park yesterday? – Yes, I was."
         ],
         "correctIndex": 1,
         "hint": "Were you at the zoo yesterday? – Yes, I was: Hôm qua bạn có ở sở thú không? – Có."
@@ -39590,7 +39590,7 @@
         "imageNames": [
           "How can I get to Hoan Kiem Lake?",
           "How can I go to Hoan Kiem Lake?",
-          "How can I have to Hoan Kiem Lake?"
+          "How can I drive to Hoan Kiem Lake?"
         ],
         "correctIndex": 0,
         "hint": "How can I get to Hoan Kiem Lake?: Mình đến Hồ Hoàn Kiếm bằng cách nào?"
@@ -39690,9 +39690,9 @@
           ""
         ],
         "imageNames": [
-          "Turn left. It's between the music and the park.",
+          "Turn left. It's between the market and the park.",
           "Turn left. It's between the museum and the park.",
-          "Turn left. It's between the morning and the park."
+          "Turn left. It's between the mall and the park."
         ],
         "correctIndex": 1,
         "hint": "Turn left. It's between the museum and the park: Rẽ trái. Nó ở giữa bảo tàng và công viên."
@@ -39709,7 +39709,7 @@
         "imageNames": [
           "Where was Peter yesterday? – He was at the zoo.",
           "Where was Peter yesterday? – He was at the zebra.",
-          "Where was Peter yesterday? – He was at the wild."
+          "Where was Peter yesterday? – He was at the water park."
         ],
         "correctIndex": 0,
         "hint": "Where was Peter yesterday? – He was at the zoo: Hôm qua Peter ở đâu? – Cậu ấy ở sở thú."
@@ -39793,7 +39793,7 @@
         ],
         "imageNames": [
           "My aunt is a writer. She works at home.",
-          "My aunt is a week. She works at home.",
+          "My aunt is a waiter. She works at home.",
           "My aunt is a worker. She works at home."
         ],
         "correctIndex": 0,
@@ -39843,7 +39843,7 @@
           ""
         ],
         "imageNames": [
-          "They can use the princess in the computer lab.",
+          "They can use the printer in the computer lab.",
           "They can use the plane in the computer lab.",
           "They can use the projector in the computer lab."
         ],
@@ -39894,8 +39894,8 @@
           ""
         ],
         "imageNames": [
-          "He's a factory. He feeds animals on the farm.",
-          "He's a frog. He feeds animals on the farm.",
+          "He's a fisherman. He feeds animals on the farm.",
+          "He's a florist. He feeds animals on the farm.",
           "He's a farmer. He feeds animals on the farm."
         ],
         "correctIndex": 2,
@@ -39947,7 +39947,7 @@
         "imageNames": [
           "In the rainy season, it is rainy and humid.",
           "In the rainy day, it is rainy and humid.",
-          "In the rainy today, it is rainy and humid."
+          "In the rainy time, it is rainy and humid."
         ],
         "correctIndex": 0,
         "hint": "In the rainy season, it is rainy and humid: Vào mùa mưa, trời mưa và ẩm ướt."
@@ -40013,9 +40013,9 @@
           ""
         ],
         "imageNames": [
-          "Bao can catch a tree, but he can't swim.",
+          "Bao can colour a tree, but he can't swim.",
           "Bao can climb a tree, but he can't swim.",
-          "Bao can carry a tree, but he can't swim."
+          "Bao can draw a tree, but he can't swim."
         ],
         "correctIndex": 1,
         "hint": "Bao can climb a tree, but he can't swim: Bảo biết trèo cây, nhưng không biết bơi."
@@ -40098,9 +40098,9 @@
           ""
         ],
         "imageNames": [
-          "I can see a windy. I can see a box.",
+          "I can see a wardrobe. I can see a box.",
           "I can see a window. I can see a box.",
-          "I can see a workshop. I can see a box."
+          "I can see a watch. I can see a box."
         ],
         "correctIndex": 1,
         "hint": "I can see a window. I can see a box: Mình có thể nhìn thấy một cái cửa sổ. Mình có thể nhìn thấy một cái hộp."
@@ -40185,7 +40185,7 @@
         "imageNames": [
           "Would you like some milk? Would you like a sandwich?",
           "Would you like some milk? Would you like a sausage?",
-          "Would you like some milk? Would you like a sandcastle?"
+          "Would you like some milk? Would you like a salad?"
         ],
         "correctIndex": 0,
         "hint": "Would you like some milk? Would you like a sandwich?: Bạn có muốn uống chút sữa không? Bạn có muốn ăn bánh mì kẹp không?"
@@ -40201,8 +40201,8 @@
         ],
         "imageNames": [
           "I can ride a scooter. What can you do, Ben?",
-          "I can ride a scarf. What can you do, Ben?",
-          "I can ride a school. What can you do, Ben?"
+          "I can ride a skateboard. What can you do, Ben?",
+          "I can ride a surfboard. What can you do, Ben?"
         ],
         "correctIndex": 0,
         "hint": "I can ride a scooter. What can you do, Ben?: Mình biết đi xe trượt scooter. Bạn làm được gì, Ben?"
@@ -40234,9 +40234,9 @@
           ""
         ],
         "imageNames": [
-          "I go to the cafe to put up a tent.",
+          "I go to the cave to put up a tent.",
           "I go to the campsite to put up a tent.",
-          "I go to the card to put up a tent."
+          "I go to the car park to put up a tent."
         ],
         "correctIndex": 1,
         "hint": "I go to the campsite to put up a tent: Mình đến khu cắm trại để dựng lều."
@@ -40370,7 +40370,7 @@
           ""
         ],
         "imageNames": [
-          "Vy and Mary are going to the cake right now.",
+          "Vy and Mary are going to the cafe right now.",
           "Vy and Mary are going to the cinema right now.",
           "Vy and Mary are going to the park right now."
         ],
@@ -40387,8 +40387,8 @@
           ""
         ],
         "imageNames": [
-          "Would you like to do arts and cooks with me?",
-          "Would you like to do arts and vegetables with me?",
+          "Would you like to do arts and activities with me?",
+          "Would you like to do arts and violin with me?",
           "Would you like to do arts and crafts with me?"
         ],
         "correctIndex": 2,
@@ -40409,7 +40409,7 @@
           "There are some boys and some apples in the park."
         ],
         "correctIndex": 1,
-        "hint": "There are some boys and some girls in the park: Có vài cậu bé và vài cô bé trong công viên."
+        "hint": "There are some boys and some girls in the park: Có vài bé trai và vài bé gái trong công viên."
       },
       {
         "id": 2975,
@@ -40457,7 +40457,7 @@
         "imageNames": [
           "Tom is running to visit Phu Quoc for a holiday.",
           "Tom is going to visit Phu Quoc for a holiday.",
-          "Tom is listening to visit Phu Quoc for a holiday."
+          "Tom is learning to visit Phu Quoc for a holiday."
         ],
         "correctIndex": 1,
         "hint": "Tom is going to visit Phu Quoc for a holiday: Tom sẽ đến Phú Quốc nghỉ mát."
@@ -40489,7 +40489,7 @@
           ""
         ],
         "imageNames": [
-          "Hi, Tom. It's Charlie. Do you want to play table?",
+          "Hi, Tom. It's Charlie. Do you want to play tag?",
           "Hi, Tom. It's Charlie. Do you want to play tennis?",
           "Hi, Tom. It's Charlie. Do you want to play today?"
         ],
@@ -40591,8 +40591,8 @@
           ""
         ],
         "imageNames": [
-          "Would you like to play the ducks? – Yes, I'd love to.",
-          "Would you like to play the doctors? – Yes, I'd love to.",
+          "Would you like to play the dominoes? – Yes, I'd love to.",
+          "Would you like to play the dice? – Yes, I'd love to.",
           "Would you like to play the drums? – Yes, I'd love to."
         ],
         "correctIndex": 2,
@@ -40659,9 +40659,9 @@
           ""
         ],
         "imageNames": [
-          "My mother is a test. My brother and I are pupils.",
+          "My mother is a tailor. My brother and I are pupils.",
           "My mother is a teacher. My brother and I are pupils.",
-          "My mother is a tent. My brother and I are pupils."
+          "My mother is a typist. My brother and I are pupils."
         ],
         "correctIndex": 1,
         "hint": "My mother is a teacher. My brother and I are pupils: Mẹ mình là giáo viên. Anh trai mình và mình là học sinh."
@@ -40677,7 +40677,7 @@
         ],
         "imageNames": [
           "Bring your lunchbox and a drink. Wear your sun hat.",
-          "Bring your left and a drink. Wear your sun hat.",
+          "Bring your lunch and a drink. Wear your sun hat.",
           "Bring your umbrella and a drink. Wear your sun hat."
         ],
         "correctIndex": 0,
@@ -40795,7 +40795,7 @@
           ""
         ],
         "imageNames": [
-          "I can cut paper. I can do it with my shoes.",
+          "I can cut paper. I can do it with my sister.",
           "I can cut paper. I can do it with my scissors.",
           "I can cut paper. I can do it with my parents."
         ],
@@ -40831,7 +40831,7 @@
         "imageNames": [
           "What did Lan do last week? – She took out the rug.",
           "What did Lan do last week? – She took out the rubbish.",
-          "What did Lan do last week? – She took out the right."
+          "What did Lan do last week? – She took out the recycling."
         ],
         "correctIndex": 1,
         "hint": "What did Lan do last week? – She took out the rubbish: Tuần trước Lan đã làm gì? – Bạn ấy đã đổ rác."
@@ -41001,12 +41001,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shirt.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/t-shirt.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/skirt.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/shirt.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/watch.png"
         ],
         "imageNames": [
-          "T-shirt",
+          "skirt",
           "shirt",
           "watch"
         ],
@@ -42762,7 +42762,7 @@
           "The boy is skating in the street."
         ],
         "correctIndex": 2,
-        "hint": "The boy is skating in the street: Cậu bé đang trượt pa-tanh trên phố."
+        "hint": "The boy is skating in the street: Bé trai đang trượt pa-tanh trên phố."
       },
       {
         "id": 1313,
@@ -43439,7 +43439,7 @@
         "imageNames": [
           "a blue scarf",
           "a blue shirt",
-          "a blue school"
+          "a blue suitcase"
         ],
         "correctIndex": 1,
         "hint": "a blue shirt: một chiếc áo sơ mi màu xanh dương"
@@ -44084,7 +44084,7 @@
         ],
         "imageNames": [
           "write the question",
-          "clear the question",
+          "copy the question",
           "answer the question"
         ],
         "correctIndex": 2,
@@ -44186,7 +44186,7 @@
         ],
         "imageNames": [
           "For lunch, I have pho and soda.",
-          "For learning, I have pho and soda.",
+          "For late dinner, I have pho and soda.",
           "For dinner, I have pho and soda."
         ],
         "correctIndex": 0,
@@ -44253,7 +44253,7 @@
           ""
         ],
         "imageNames": [
-          "I'm listening to visit Phu Quoc Island.",
+          "I'm learning to visit Phu Quoc Island.",
           "I'm going to visit Phu Quoc Island.",
           "I'm running to visit Phu Quoc Island."
         ],
@@ -44474,8 +44474,8 @@
           ""
         ],
         "imageNames": [
-          "We wanted a film and ate popcorn.",
-          "We wore a film and ate popcorn.",
+          "We washed a film and ate popcorn.",
+          "We went to a film and ate popcorn.",
           "We watched a film and ate popcorn."
         ],
         "correctIndex": 2,
@@ -44509,8 +44509,8 @@
         ],
         "imageNames": [
           "The weather here is hot, sunny, and rainy.",
-          "The food here is hot, sunny, and rainy.",
-          "The right here is hot, sunny, and rainy."
+          "The wind here is hot, sunny, and rainy.",
+          "The room here is hot, sunny, and rainy."
         ],
         "correctIndex": 0,
         "hint": "The weather here is hot, sunny, and rainy: Thời tiết ở đây nóng, nắng và có mưa."
@@ -44527,7 +44527,7 @@
         "imageNames": [
           "I wear a T-shirt and shoes in summer.",
           "I wear a T-shirt and shorts in summer.",
-          "I wear a T-shirt and sweets in summer."
+          "I wear a T-shirt and sandals in summer."
         ],
         "correctIndex": 1,
         "hint": "I wear a T-shirt and shorts in summer: Mình mặc áo phông và quần soóc vào mùa hè."
@@ -44577,7 +44577,7 @@
         ],
         "imageNames": [
           "It's cold in winter. I wear a jumper.",
-          "It's cold in water. I wear a jumper.",
+          "It's cold in autumn. I wear a jumper.",
           "It's cold in summer. I wear a jumper."
         ],
         "correctIndex": 0,
@@ -44611,8 +44611,8 @@
         ],
         "imageNames": [
           "Mary is visiting her grandparents at the moment.",
-          "Mary is visiting her grandparents at the morning.",
-          "Mary is visiting her grandparents at the mountain."
+          "Mary is visiting her grandparents at the mall.",
+          "Mary is visiting her grandparents at the museum."
         ],
         "correctIndex": 0,
         "hint": "Mary is visiting her grandparents at the moment: Mary đang thăm ông bà lúc này."
@@ -44627,7 +44627,7 @@
           ""
         ],
         "imageNames": [
-          "On holiday, I listen to swim in the sea.",
+          "On holiday, I long to swim in the sea.",
           "On holiday, I love to swim in the sea.",
           "On holiday, I like to swim in the sea."
         ],
@@ -44663,7 +44663,7 @@
         "imageNames": [
           "He is going to visit Vinpearl Safari Park.",
           "He is running to visit Vinpearl Safari Park.",
-          "He is listening to visit Vinpearl Safari Park."
+          "He is learning to visit Vinpearl Safari Park."
         ],
         "correctIndex": 0,
         "hint": "He is going to visit Vinpearl Safari Park: Cậu ấy sẽ đi thăm Vinpearl Safari."
@@ -44768,7 +44768,7 @@
           "The young girl is holding a small kitten."
         ],
         "correctIndex": 2,
-        "hint": "The young girl is holding a small kitten: Cô bé đang ôm một chú mèo con nhỏ."
+        "hint": "The young girl is holding a small kitten: Bé gái đang ôm một chú mèo con nhỏ."
       },
       {
         "id": 3081,
@@ -44781,8 +44781,8 @@
         ],
         "imageNames": [
           "We can play on the swings at the playground.",
-          "We can play on the flowers at the playground.",
-          "We can play on the sandwiches at the playground."
+          "We can play on the seats at the playground.",
+          "We can play on the stairs at the playground."
         ],
         "correctIndex": 0,
         "hint": "We can play on the swings at the playground: Chúng ta có thể chơi xích đu ở sân chơi."
@@ -44900,7 +44900,7 @@
         ],
         "imageNames": [
           "How can I go to Thien Mu Pagoda?",
-          "How can I have to Thien Mu Pagoda?",
+          "How can I drive to Thien Mu Pagoda?",
           "How can I get to Thien Mu Pagoda?"
         ],
         "correctIndex": 2,
@@ -44950,9 +44950,9 @@
           ""
         ],
         "imageNames": [
-          "Twins. Welcome to my restaurant. What would you like?",
+          "Teachers. Welcome to my restaurant. What would you like?",
           "Thanks. Welcome to my restaurant. What would you like?",
-          "Brothers. Welcome to my restaurant. What would you like?"
+          "Boys. Welcome to my restaurant. What would you like?"
         ],
         "correctIndex": 1,
         "hint": "Thanks. Welcome to my restaurant. What would you like?: Cảm ơn. Chào mừng đến với nhà hàng của tôi. Bạn muốn dùng gì?"
@@ -45018,7 +45018,7 @@
           ""
         ],
         "imageNames": [
-          "We can send a lemonade at the post office.",
+          "We can send a lamp at the post office.",
           "We can send a letter at the post office.",
           "We can send a lesson at the post office."
         ],
@@ -45053,8 +45053,8 @@
         ],
         "imageNames": [
           "I have a new friend at school. He's Malaysian.",
-          "I have a new food at school. He's Malaysian.",
-          "I have a new baby at school. He's Malaysian."
+          "I have a new friend's brother at school. He's Malaysian.",
+          "I have a new neighbour at school. He's Malaysian."
         ],
         "correctIndex": 0,
         "hint": "I have a new friend at school. He's Malaysian: Mình có một người bạn mới ở trường. Bạn ấy là người Ma-lai-xi-a."
@@ -45069,7 +45069,7 @@
           ""
         ],
         "imageNames": [
-          "What does your aunt do? - She's an activity.",
+          "What does your aunt do? - She's an architect.",
           "What does your aunt do? - She's an actor.",
           "What does your aunt do? - She's an artist."
         ],
@@ -45137,8 +45137,8 @@
           ""
         ],
         "imageNames": [
-          "Let's go hiking. We can walk up the mouse.",
-          "Let's go hiking. We can walk up the moment.",
+          "Let's go hiking. We can walk up the moor.",
+          "Let's go hiking. We can walk up the mound.",
           "Let's go hiking. We can walk up the mountain."
         ],
         "correctIndex": 2,
@@ -45146,7 +45146,7 @@
       },
       {
         "id": 3103,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/fordinnerihavehotdogandhotchocolate.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/amyishavingdinnerrightnow.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -45154,12 +45154,12 @@
           ""
         ],
         "imageNames": [
-          "For dinner, I have hot dog and hot chocolate.",
-          "For dinner, I have hot dog and hot milk.",
-          "For dinner, I have hot dog and hot soup."
+          "Amy is having dinner right now.",
+          "Amy is having lunch right now.",
+          "Anna is having dinner right now."
         ],
         "correctIndex": 0,
-        "hint": "For dinner, I have hot dog and hot chocolate: Vào bữa tối, mình ăn bánh mì xúc xích và uống sô-cô-la nóng."
+        "hint": "Amy is having dinner right now: Amy đang ăn tối ngay bây giờ."
       },
       {
         "id": 3104,
@@ -45239,9 +45239,9 @@
           ""
         ],
         "imageNames": [
-          "On Teachers' Day, we give flowers to our things.",
+          "On Teachers' Day, we give flowers to our tutors.",
           "On Teachers' Day, we give flowers to our teachers.",
-          "On Teachers' Day, we give flowers to our seats."
+          "On Teachers' Day, we give flowers to our sisters."
         ],
         "correctIndex": 1,
         "hint": "On Teachers' Day, we give flowers to our teachers: Vào Ngày Nhà giáo, chúng mình tặng hoa cho thầy cô."
@@ -45325,8 +45325,8 @@
         ],
         "imageNames": [
           "My father is a reporter. He works in an office.",
-          "My father is a rest. He works in an office.",
-          "My father is a rectangle. He works in an office."
+          "My father is a repairman. He works in an office.",
+          "My father is a receptionist. He works in an office."
         ],
         "correctIndex": 0,
         "hint": "My father is a reporter. He works in an office: Bố mình là phóng viên. Bố làm việc ở văn phòng."
@@ -45359,7 +45359,7 @@
         ],
         "imageNames": [
           "Were we at the temple last month? – Yes, we were.",
-          "Were we at the floor last month? – Yes, we were.",
+          "Were we at the tailor's last month? – Yes, we were.",
           "Were we at the tower last month? – Yes, we were."
         ],
         "correctIndex": 2,
@@ -45376,8 +45376,8 @@
         ],
         "imageNames": [
           "My brother is a pilot. He works at an airport.",
-          "My birthday is a pilot. He works at an airport.",
-          "My bicycle is a pilot. He works at an airport."
+          "My best friend is a pilot. He works at an airport.",
+          "My big cousin is a pilot. He works at an airport."
         ],
         "correctIndex": 0,
         "hint": "My brother is a pilot. He works at an airport: Anh trai mình là phi công. Anh ấy làm việc ở sân bay."
@@ -45545,8 +45545,8 @@
           ""
         ],
         "imageNames": [
-          "I'd like to have some spaghetti for my lunch time.",
-          "I'd like to have some spaghetti for my lunch yesterday.",
+          "I'd like to have some spaghetti for my lunch today.",
+          "I'd like to have some spaghetti for my lunch tonight.",
           "I'd like to have some spaghetti for my lunch tomorrow."
         ],
         "correctIndex": 2,
@@ -45580,8 +45580,8 @@
         ],
         "imageNames": [
           "Put on your sun hat because it's sunny and hot.",
-          "Put on your sun hat because it's sweet and hot.",
-          "Put on your sun hat because it's small and hot."
+          "Put on your sun hat because it's so dry and hot.",
+          "Put on your sun hat because it's sweltering and hot."
         ],
         "correctIndex": 0,
         "hint": "Put on your sun hat because it's sunny and hot: Hãy đội mũ chống nắng vì trời nắng và nóng."
@@ -45664,7 +45664,7 @@
           ""
         ],
         "imageNames": [
-          "Brush your umbrella and your raincoat because it's rainy today.",
+          "Buy your umbrella and your raincoat because it's rainy today.",
           "Borrow your umbrella and your raincoat because it's rainy today.",
           "Bring your umbrella and your raincoat because it's rainy today."
         ],
@@ -45682,8 +45682,8 @@
         ],
         "imageNames": [
           "He works at night. He goes to bed in the morning.",
-          "He works at night. He goes to bed in the moment.",
-          "He works at night. He goes to bed in the mountain."
+          "He works at night. He goes to bed in the motel.",
+          "He works at night. He goes to bed in the mobile home."
         ],
         "correctIndex": 0,
         "hint": "He works at night. He goes to bed in the morning: Anh ấy làm việc vào ban đêm. Anh ấy đi ngủ vào buổi sáng."
@@ -45717,7 +45717,7 @@
         "imageNames": [
           "Bring your umbrella, your brown umbrella, because it's rainy today.",
           "Borrow your umbrella, your brown umbrella, because it's rainy today.",
-          "Raise your umbrella, your brown umbrella, because it's rainy today."
+          "Bang-up your umbrella, your brown umbrella, because it's rainy today."
         ],
         "correctIndex": 0,
         "hint": "Bring your umbrella, your brown umbrella, because it's rainy today: Hãy mang ô của bạn, chiếc ô màu nâu, vì hôm nay trời mưa."
@@ -45802,7 +45802,7 @@
         "imageNames": [
           "I was in Egypt with my family. We were on holiday.",
           "I was in Egypt with my father. We were on holiday.",
-          "I was in Egypt with my face. We were on holiday."
+          "I was in Egypt with my friends. We were on holiday."
         ],
         "correctIndex": 0,
         "hint": "I was in Egypt with my family. We were on holiday: Mình đã ở Ai Cập cùng gia đình. Chúng mình đi nghỉ."
@@ -45818,7 +45818,7 @@
         ],
         "imageNames": [
           "Did you swim? – Yes, I did. I swam with my mum.",
-          "Did you swim? – Yes, I did. I swam with my marker.",
+          "Did you swim? – Yes, I did. I swam with my master.",
           "Did you swim? – Yes, I did. I swam with my mother."
         ],
         "correctIndex": 2,
@@ -45903,8 +45903,8 @@
         ],
         "imageNames": [
           "We can't go hiking on the mountain today because it's snowy.",
-          "We can't go hiking on the music today because it's snowy.",
-          "We can't go hiking on the house today because it's snowy."
+          "We can't go hiking on the motorway today because it's snowy.",
+          "We can't go hiking on the meadow today because it's snowy."
         ],
         "correctIndex": 0,
         "hint": "We can't go hiking on the mountain today because it's snowy: Hôm nay chúng ta không thể đi bộ đường dài trên núi vì trời có tuyết."
@@ -45921,7 +45921,7 @@
         "imageNames": [
           "My father is a photographer, too. He takes photos of animals.",
           "My family is a photographer, too. He takes photos of animals.",
-          "My farm is a photographer, too. He takes photos of animals."
+          "My friend is a photographer, too. He takes photos of animals."
         ],
         "correctIndex": 0,
         "hint": "My father is a photographer, too. He takes photos of animals: Bố mình cũng là thợ chụp ảnh. Bố chụp ảnh các con vật."
@@ -46934,7 +46934,7 @@
           "The girl is in front of the mirror."
         ],
         "correctIndex": 2,
-        "hint": "The girl is in front of the mirror: Cô bé đang đứng trước gương."
+        "hint": "The girl is in front of the mirror: Bé gái đang đứng trước gương."
       },
       {
         "id": 1408,
@@ -47095,12 +47095,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/igototheparkbycar.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/tonygoestothemarketbyship.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/huygoestoschoolbytrain.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/davidgoestothemarketbycyclo.png"
         ],
         "imageNames": [
           "I go to the park by car.",
-          "Tony goes to the market by ship.",
+          "Huy goes to school by train.",
           "David goes to the market by cyclo."
         ],
         "correctIndex": 2,
@@ -47248,12 +47248,12 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/icanlistentomusiconmycomputer.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/iusuallygototheschool.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/igotoschoolbybus.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/icanlearnenglishonlineonmycomputer.png"
         ],
         "imageNames": [
           "I can listen to music on my computer.",
-          "I usually go to the school.",
+          "I go to school by bus.",
           "I can learn English online on my computer."
         ],
         "correctIndex": 0,
@@ -47988,7 +47988,7 @@
           "The twins are reading a book in the library."
         ],
         "correctIndex": 1,
-        "hint": "The boy is having a picnic in the park: Cậu bé đang đi dã ngoại trong công viên."
+        "hint": "The boy is having a picnic in the park: Bé trai đang đi dã ngoại trong công viên."
       },
       {
         "id": 1470,
@@ -48005,7 +48005,7 @@
           "The twins are reading a book in the library."
         ],
         "correctIndex": 0,
-        "hint": "The girl is having a picnic in the park: Cô bé đang đi dã ngoại trong công viên."
+        "hint": "The girl is having a picnic in the park: Bé gái đang đi dã ngoại trong công viên."
       },
       {
         "id": 1471,
@@ -48158,7 +48158,7 @@
           "My father is playing football in the park."
         ],
         "correctIndex": 0,
-        "hint": "The boy is brushing his teeth in the bathroom: Cậu bé đang đánh răng trong phòng tắm."
+        "hint": "The boy is brushing his teeth in the bathroom: Bé trai đang đánh răng trong phòng tắm."
       },
       {
         "id": 1480,
@@ -48243,7 +48243,7 @@
           "The girl is playing the piano in the music room."
         ],
         "correctIndex": 2,
-        "hint": "The girl is playing the piano in the music room: Cô bé đang chơi đàn pi-a-nô trong phòng âm nhạc."
+        "hint": "The girl is playing the piano in the music room: Bé gái đang chơi đàn pi-a-nô trong phòng âm nhạc."
       },
       {
         "id": 1485,
@@ -49156,7 +49156,7 @@
           ""
         ],
         "imageNames": [
-          "I want to be a scarf because I want to do experiments.",
+          "I want to be a secretary because I want to do experiments.",
           "I want to be a scientist because I want to do experiments.",
           "I want to be a singer because I want to do experiments."
         ],
@@ -49175,7 +49175,7 @@
         "imageNames": [
           "We can go camping on the mountain, but we can't go swimming.",
           "We can go camping on the morning, but we can't go swimming.",
-          "We can go camping on the matter, but we can't go swimming."
+          "We can go camping on the motorway, but we can't go swimming."
         ],
         "correctIndex": 0,
         "hint": "We can go camping on the mountain, but we can't go swimming: Chúng mình có thể cắm trại trên núi, nhưng không thể đi bơi."
@@ -49226,7 +49226,7 @@
         "imageNames": [
           "I'm packing my suitcase. I have my passport and my ticket.",
           "I'm packing my schoolbag. I have my passport and my ticket.",
-          "I'm packing my smartphone. I have my passport and my ticket."
+          "I'm packing my satchel. I have my passport and my ticket."
         ],
         "correctIndex": 0,
         "hint": "I'm packing my suitcase. I have my passport and my ticket: Mình đang xếp vali. Mình có hộ chiếu và vé."
@@ -49276,7 +49276,7 @@
         ],
         "imageNames": [
           "Some dinosaurs were meat eaters. Some dinosaurs were plant eaters.",
-          "Some dinosaurs were mean. Some dinosaurs were plant eaters.",
+          "Some dinosaurs were meek. Some dinosaurs were plant eaters.",
           "Some dinosaurs were mammals. Some dinosaurs were plant eaters."
         ],
         "correctIndex": 0,
@@ -49328,7 +49328,7 @@
         "imageNames": [
           "Is the doll in the shelf? – No, it isn't. It's on the shelf.",
           "Is the doll in the shop? – No, it isn't. It's on the shelf.",
-          "Is the doll in the shoe? – No, it isn't. It's on the shelf."
+          "Is the doll in the shoebox? – No, it isn't. It's on the shelf."
         ],
         "correctIndex": 0,
         "hint": "Is the doll in the shelf? – No, it isn't. It's on the shelf: Con búp bê có ở trong kệ không? – Không. Nó ở trên kệ."
@@ -49343,7 +49343,7 @@
           ""
         ],
         "imageNames": [
-          "Did Bao go sightseeing yesterday? – No, he didn't. He set the tape.",
+          "Did Bao go sightseeing yesterday? – No, he didn't. He set the timer.",
           "Did Bao go sightseeing yesterday? – No, he didn't. He set the taxi.",
           "Did Bao go sightseeing yesterday? – No, he didn't. He set the table."
         ],
@@ -49394,9 +49394,9 @@
           ""
         ],
         "imageNames": [
-          "It is a sunny Sunday. My bed and I are at the zoo.",
+          "It is a sunny Sunday. My best friend and I are at the zoo.",
           "It is a sunny Sunday. My brother and I are at the zoo.",
-          "It is a sunny Sunday. My board and I are at the zoo."
+          "It is a sunny Sunday. My buddy and I are at the zoo."
         ],
         "correctIndex": 1,
         "hint": "It is a sunny Sunday. My brother and I are at the zoo: Hôm nay là một ngày Chủ nhật nắng. Anh mình và mình đang ở sở thú."
@@ -49667,7 +49667,7 @@
         ],
         "imageNames": [
           "Is the puppy in the bookcase? – No, it isn't. It's next to the bookcase.",
-          "Is the puppy in the book? – No, it isn't. It's next to the bookcase.",
+          "Is the puppy in the bookstore? – No, it isn't. It's next to the bookcase.",
           "Is the puppy in the bookshop? – No, it isn't. It's next to the bookcase."
         ],
         "correctIndex": 0,
@@ -49735,8 +49735,8 @@
         ],
         "imageNames": [
           "Did Rosy go sightseeing last night? – No, she didn't. She cleaned the floor.",
-          "Did Rosy go sightseeing last night? – No, she didn't. She climbed the floor.",
-          "Did Rosy go sightseeing last night? – No, she didn't. She played the floor."
+          "Did Rosy go sightseeing last night? – No, she didn't. She mopped the floor.",
+          "Did Rosy go sightseeing last night? – No, she didn't. She painted the floor."
         ],
         "correctIndex": 0,
         "hint": "Did Rosy go sightseeing last night? – No, she didn't. She cleaned the floor: Tối qua Rosy có đi tham quan không? – Không. Bạn ấy đã lau sàn nhà."
@@ -49889,7 +49889,7 @@
         "imageNames": [
           "Is your room neat? – Yes, it is. – Is your room messy? – No, it isn't.",
           "Is your room neat? – Yes, it is. – Is your room neat? – No, it isn't.",
-          "Is your room neat? – Yes, it is. – Is your room right? – No, it isn't."
+          "Is your room neat? – Yes, it is. – Is your room ready? – No, it isn't."
         ],
         "correctIndex": 0,
         "hint": "Is your room neat? – Yes, it is. – Is your room messy? – No, it isn't: Phòng bạn có gọn gàng không? – Có. – Phòng bạn có bừa bộn không? – Không."
@@ -49904,9 +49904,9 @@
           ""
         ],
         "imageNames": [
-          "What do you like doing when it's cold? – I like doing arts and crocodiles.",
+          "What do you like doing when it's cold? – I like doing arts and carpentry.",
           "What do you like doing when it's cold? – I like doing arts and crafts.",
-          "What do you like doing when it's cold? – I like doing arts and cakes."
+          "What do you like doing when it's cold? – I like doing arts and cooking."
         ],
         "correctIndex": 1,
         "hint": "What do you like doing when it's cold? – I like doing arts and crafts: Bạn thích làm gì khi trời lạnh? – Mình thích làm đồ thủ công."
@@ -49921,8 +49921,8 @@
           ""
         ],
         "imageNames": [
-          "There are two computer rooms at my school. We have maths in the clock.",
-          "There are two computer rooms at my school. We have maths in the closet.",
+          "There are two computer rooms at my school. We have maths in the club room.",
+          "There are two computer rooms at my school. We have maths in the clubhouse.",
           "There are two computer rooms at my school. We have maths in the classroom."
         ],
         "correctIndex": 2,
@@ -49939,8 +49939,8 @@
         ],
         "imageNames": [
           "Why would you like to be a gardener? – Because I'd like to grow flowers.",
-          "Why would you like to be a garage? – Because I'd like to grow flowers.",
-          "Why would you like to be a game? – Because I'd like to grow flowers."
+          "Why would you like to be a groundsman? – Because I'd like to grow flowers.",
+          "Why would you like to be a gamekeeper? – Because I'd like to grow flowers."
         ],
         "correctIndex": 0,
         "hint": "Why would you like to be a gardener? – Because I'd like to grow flowers: Tại sao bạn muốn trở thành người làm vườn? – Vì mình muốn trồng hoa."
@@ -49974,7 +49974,7 @@
         "imageNames": [
           "When will you go to your grandparents' room? – On the first day of Tet.",
           "When will you go to your grandparents' house? – On the first day of Tet.",
-          "When will you go to your grandparents' day? – On the first day of Tet."
+          "When will you go to your grandparents' hotel? – On the first day of Tet."
         ],
         "correctIndex": 1,
         "hint": "When will you go to your grandparents' house? – On the first day of Tet: Khi nào bạn sẽ đến nhà ông bà? – Vào mùng một Tết."
@@ -49989,8 +49989,8 @@
           ""
         ],
         "imageNames": [
-          "This is my robot. It's very tidy. There's a bookshelf next to my desk.",
-          "This is my ruler. It's very tidy. There's a bookshelf next to my desk.",
+          "This is my reading corner. It's very tidy. There's a bookshelf next to my desk.",
+          "This is my resting room. It's very tidy. There's a bookshelf next to my desk.",
           "This is my room. It's very tidy. There's a bookshelf next to my desk."
         ],
         "correctIndex": 2,
@@ -50006,8 +50006,8 @@
           ""
         ],
         "imageNames": [
-          "The ostrich is a lot of bird. It can run, but it can't fly.",
-          "The ostrich is a kilo of bird. It can run, but it can't fly.",
+          "The ostrich is a lot different kind of bird. It can run, but it can't fly.",
+          "The ostrich is a king of bird. It can run, but it can't fly.",
           "The ostrich is a kind of bird. It can run, but it can't fly."
         ],
         "correctIndex": 2,
@@ -50024,7 +50024,7 @@
         ],
         "imageNames": [
           "What time do you brush your teeth? – I brush my teeth at six ten.",
-          "What time do you bring your teeth? – I brush my teeth at six ten.",
+          "What time do you bleach your teeth? – I brush my teeth at six ten.",
           "What time do you wash your teeth? – I brush my teeth at six ten."
         ],
         "correctIndex": 0,
@@ -50108,8 +50108,8 @@
           ""
         ],
         "imageNames": [
-          "Mary is from America. She likes art because she wants to be a panda.",
-          "Mary is from America. She likes art because she wants to be a parrot.",
+          "Mary is from America. She likes art because she wants to be a pilot.",
+          "Mary is from America. She likes art because she wants to be a pianist.",
           "Mary is from America. She likes art because she wants to be a painter."
         ],
         "correctIndex": 2,
@@ -50246,7 +50246,7 @@
         "imageNames": [
           "My mum is a doctor. She goes to work at six forty-five in the morning.",
           "My mum is a doctor. She goes to work at six forty-five in the moment.",
-          "My mum is a doctor. She goes to work at six forty-five in the mountain."
+          "My mum is a doctor. She goes to work at six forty-five in the mountains."
         ],
         "correctIndex": 0,
         "hint": "My mum is a doctor. She goes to work at six forty-five in the morning: Mẹ mình là bác sĩ. Mẹ đi làm lúc sáu giờ bốn mươi lăm sáng."
@@ -50279,8 +50279,8 @@
         ],
         "imageNames": [
           "Are Liz and Lucy your sisters? – No, they aren't. They're my cousins. They're twins.",
-          "Are Liz and Lucy your scissors? – No, they aren't. They're my cousins. They're twins.",
-          "Are Liz and Lucy your shoes? – No, they aren't. They're my cousins. They're twins."
+          "Are Liz and Lucy your students? – No, they aren't. They're my cousins. They're twins.",
+          "Are Liz and Lucy your sons? – No, they aren't. They're my cousins. They're twins."
         ],
         "correctIndex": 0,
         "hint": "Are Liz and Lucy your sisters? – No, they aren't. They're my cousins. They're twins: Liz và Lucy có phải chị em của bạn không? – Không. Họ là chị em họ của mình. Họ là chị em sinh đôi."
@@ -50398,8 +50398,8 @@
         ],
         "imageNames": [
           "When it's rainy, I stay at home. I fold the clothes and sweep the floor.",
-          "When it's rainy, I stay at home. I fold the cows and sweep the floor.",
-          "When it's rainy, I stay at home. I fold the caves and sweep the floor."
+          "When it's rainy, I stay at home. I fold the coats and sweep the floor.",
+          "When it's rainy, I stay at home. I fold the cloths and sweep the floor."
         ],
         "correctIndex": 0,
         "hint": "When it's rainy, I stay at home. I fold the clothes and sweep the floor: Khi trời mưa, mình ở nhà. Mình gấp quần áo và quét nhà."
@@ -50415,8 +50415,8 @@
         ],
         "imageNames": [
           "Did you do the shopping yesterday? – Yes, I did. I did the shopping in the morning.",
-          "Did you do the stadium yesterday? – Yes, I did. I did the shopping in the morning.",
-          "Did you do the swing yesterday? – Yes, I did. I did the shopping in the morning."
+          "Did you do the sweeping yesterday? – Yes, I did. I did the shopping in the morning.",
+          "Did you do the sewing yesterday? – Yes, I did. I did the shopping in the morning."
         ],
         "correctIndex": 0,
         "hint": "Did you do the shopping yesterday? – Yes, I did. I did the shopping in the morning: Hôm qua bạn có đi mua sắm không? – Có. Mình đã đi mua sắm vào buổi sáng."
@@ -50431,9 +50431,9 @@
           ""
         ],
         "imageNames": [
-          "Here is the ship for today. It's sunny and hot in Ho Chi Minh City.",
+          "Here is the weather report for today. It's sunny and hot in Ho Chi Minh City.",
           "Here is the weather for today. It's sunny and hot in Ho Chi Minh City.",
-          "Here is the zoo for today. It's sunny and hot in Ho Chi Minh City."
+          "Here is the wind report for today. It's sunny and hot in Ho Chi Minh City."
         ],
         "correctIndex": 1,
         "hint": "Here is the weather for today. It's sunny and hot in Ho Chi Minh City: Đây là thời tiết hôm nay. Trời nắng và nóng ở Thành phố Hồ Chí Minh."
@@ -50517,7 +50517,7 @@
         ],
         "imageNames": [
           "At the week, I watch television in the morning and do my homework in the evening.",
-          "At the window, I watch television in the morning and do my homework in the evening.",
+          "At the weekday, I watch television in the morning and do my homework in the evening.",
           "At the weekend, I watch television in the morning and do my homework in the evening."
         ],
         "correctIndex": 2,
@@ -50567,7 +50567,7 @@
           ""
         ],
         "imageNames": [
-          "Did you jog in the monkey? – Yes, I did. I jogged in the morning last weekend.",
+          "Did you jog in the museum? – Yes, I did. I jogged in the morning last weekend.",
           "Did you jog in the morning? – Yes, I did. I jogged in the morning last weekend.",
           "Did you jog in the mountain? – Yes, I did. I jogged in the morning last weekend."
         ],
@@ -50601,8 +50601,8 @@
           ""
         ],
         "imageNames": [
-          "I'm going to go to Nha Trang this sweater. I'm going to swim in the sea.",
-          "I'm going to go to Nha Trang this street. I'm going to swim in the sea.",
+          "I'm going to go to Nha Trang this September. I'm going to swim in the sea.",
+          "I'm going to go to Nha Trang this Saturday. I'm going to swim in the sea.",
           "I'm going to go to Nha Trang this summer. I'm going to swim in the sea."
         ],
         "correctIndex": 2,
@@ -50619,7 +50619,7 @@
         ],
         "imageNames": [
           "Where can I buy fruit and vegetables? – You can buy fruit and vegetables at the mall.",
-          "Where can I buy fruit and vegetables? – You can buy fruit and vegetables at the mat.",
+          "Where can I buy fruit and vegetables? – You can buy fruit and vegetables at the mart.",
           "Where can I buy fruit and vegetables? – You can buy fruit and vegetables at the market."
         ],
         "correctIndex": 2,
@@ -50637,7 +50637,7 @@
         "imageNames": [
           "Was Lisa at the market yesterday? – No, she wasn't. She was at the museum last week.",
           "Was Lisa at the museum yesterday? – No, she wasn't. She was at the museum last week.",
-          "Was Lisa at the morning yesterday? – No, she wasn't. She was at the museum last week."
+          "Was Lisa at the mall yesterday? – No, she wasn't. She was at the museum last week."
         ],
         "correctIndex": 1,
         "hint": "Was Lisa at the museum yesterday? – No, she wasn't. She was at the museum last week: Hôm qua Lisa có ở bảo tàng không? – Không. Bạn ấy đã ở bảo tàng tuần trước."
@@ -50654,7 +50654,7 @@
         "imageNames": [
           "We were at the zoo last Sunday. The lions were big and the penguins were cute.",
           "We were at the zoo last Sunday. The lions were big and the peacocks were cute.",
-          "We were at the zoo last Sunday. The lions were big and the pens were cute."
+          "We were at the zoo last Sunday. The lions were big and the pelicans were cute."
         ],
         "correctIndex": 0,
         "hint": "We were at the zoo last Sunday. The lions were big and the penguins were cute: Chủ nhật tuần trước chúng mình đã ở sở thú. Những con sư tử thì to lớn còn những chú chim cánh cụt thì dễ thương."
@@ -50670,8 +50670,8 @@
         ],
         "imageNames": [
           "Who are the main characters in the fairy tale? – They're Snow White and seven dwarfs.",
-          "Who are the main characters in the fairy tale? – They're Snow White and seven dolls.",
-          "Who are the main characters in the fairy tale? – They're Snow White and seven days."
+          "Who are the main characters in the fairy tale? – They're Snow White and seven ducks.",
+          "Who are the main characters in the fairy tale? – They're Snow White and seven deer."
         ],
         "correctIndex": 0,
         "hint": "Who are the main characters in the fairy tale? – They're Snow White and seven dwarfs: Ai là nhân vật chính trong truyện cổ tích? – Đó là Bạch Tuyết và bảy chú lùn."
@@ -50754,9 +50754,9 @@
           ""
         ],
         "imageNames": [
-          "I'm going to go to Ha Noi this sweater. I'm going to visit Hoan Kiem Lake.",
+          "I'm going to go to Ha Noi this September. I'm going to visit Hoan Kiem Lake.",
           "I'm going to go to Ha Noi this summer. I'm going to visit Hoan Kiem Lake.",
-          "I'm going to go to Ha Noi this street. I'm going to visit Hoan Kiem Lake."
+          "I'm going to go to Ha Noi this Saturday. I'm going to visit Hoan Kiem Lake."
         ],
         "correctIndex": 1,
         "hint": "I'm going to go to Ha Noi this summer. I'm going to visit Hoan Kiem Lake: Mùa hè này mình sẽ đi Hà Nội. Mình sẽ tham quan Hồ Hoàn Kiếm."
@@ -50806,8 +50806,8 @@
         ],
         "imageNames": [
           "Would you like to be a gardener? – Yes, I would. I'd like to plant flowers and trees.",
-          "Would you like to be a garage? – Yes, I would. I'd like to plant flowers and trees.",
-          "Would you like to be a game? – Yes, I would. I'd like to plant flowers and trees."
+          "Would you like to be a groundsman? – Yes, I would. I'd like to plant flowers and trees.",
+          "Would you like to be a gamekeeper? – Yes, I would. I'd like to plant flowers and trees."
         ],
         "correctIndex": 0,
         "hint": "Would you like to be a gardener? – Yes, I would. I'd like to plant flowers and trees: Bạn có muốn trở thành người làm vườn không? – Có. Mình muốn trồng hoa và cây."
@@ -50839,9 +50839,9 @@
           ""
         ],
         "imageNames": [
-          "The week was lovely last Sunday. We were at the zoo. The lions were big and brave.",
+          "The water was lovely last Sunday. We were at the zoo. The lions were big and brave.",
           "The weather was lovely last Sunday. We were at the zoo. The lions were big and brave.",
-          "The wind was lovely last Sunday. We were at the zoo. The lions were big and brave."
+          "The waves was lovely last Sunday. We were at the zoo. The lions were big and brave."
         ],
         "correctIndex": 1,
         "hint": "The weather was lovely last Sunday. We were at the zoo. The lions were big and brave: Chủ nhật tuần trước thời tiết thật đẹp. Chúng mình đã ở sở thú. Những con sư tử to lớn và dũng mãnh."
@@ -50890,8 +50890,8 @@
           ""
         ],
         "imageNames": [
-          "Did you take out the race yesterday? – Yes, I did. I took out the rubbish in the morning.",
-          "Did you take out the swing yesterday? – Yes, I did. I took out the rubbish in the morning.",
+          "Did you take out the rest yesterday? – Yes, I did. I took out the rubbish in the morning.",
+          "Did you take out the sack yesterday? – Yes, I did. I took out the rubbish in the morning.",
           "Did you take out the rubbish yesterday? – Yes, I did. I took out the rubbish in the morning."
         ],
         "correctIndex": 2,
@@ -51061,7 +51061,7 @@
         ],
         "imageNames": [
           "What would you like to be in the festival? – I'd like to be a firefighter. – Why? – Because I'd like to put out fires.",
-          "What would you like to be in the floor? – I'd like to be a firefighter. – Why? – Because I'd like to put out fires.",
+          "What would you like to be in the farm? – I'd like to be a firefighter. – Why? – Because I'd like to put out fires.",
           "What would you like to be in the future? – I'd like to be a firefighter. – Why? – Because I'd like to put out fires."
         ],
         "correctIndex": 2,
@@ -52993,7 +52993,7 @@
           "My sister is riding a bike in the park."
         ],
         "correctIndex": 0,
-        "hint": "The girl is watering the flowers in the garden: Cô bé đang tưới hoa trong vườn."
+        "hint": "The girl is watering the flowers in the garden: Bé gái đang tưới hoa trong vườn."
       },
       {
         "id": 1614,
@@ -53133,20 +53133,20 @@
       },
       {
         "id": 1622,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/forbreakfastihavebutterandmilktea.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/forlunchihavephoandsoda.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe4/photos/forbreakfastihavebutterandmilktea.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/forbreakfastihavehoneyandwater.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/forbreakfastihavemooncakeandsmoothie.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/forlunchihavephoandsoda.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/forasnackihavecheeseandsoda.png",
+          "https://hoangminhtiendev.github.io/ioe4/photos/forasnackihavepopcornandwater.png"
         ],
         "imageNames": [
-          "For breakfast, I have butter and milk tea.",
-          "For breakfast, I have honey and water.",
-          "For breakfast, I have mooncake and smoothie."
+          "For lunch, I have pho and soda.",
+          "For a snack, I have cheese and soda.",
+          "For a snack, I have popcorn and water."
         ],
         "correctIndex": 0,
-        "hint": "For breakfast, I have butter and milk tea: Vào bữa sáng, mình ăn bơ và uống trà sữa."
+        "hint": "For lunch, I have pho and soda: Bữa trưa của mình là phở và nước ngọt."
       },
       {
         "id": 1623,
@@ -53214,7 +53214,7 @@
           "Lucy is flying a kite on the beach."
         ],
         "correctIndex": 0,
-        "hint": "The girl is walking the dog along the river: Cô bé đang dắt chó đi dạo dọc bờ sông."
+        "hint": "The girl is walking the dog along the river: Bé gái đang dắt chó đi dạo dọc bờ sông."
       },
       {
         "id": 1627,
@@ -53282,7 +53282,7 @@
           "The children are playing chess at the table."
         ],
         "correctIndex": 1,
-        "hint": "The girl is eating ice cream under the tree: Cô bé đang ăn kem dưới gốc cây."
+        "hint": "The girl is eating ice cream under the tree: Bé gái đang ăn kem dưới gốc cây."
       },
       {
         "id": 1631,
@@ -53418,7 +53418,7 @@
           "My sister is walking the dog along the river."
         ],
         "correctIndex": 0,
-        "hint": "The boy is looking at the fish at the aquarium: Cậu bé đang ngắm cá ở thủy cung."
+        "hint": "The boy is looking at the fish at the aquarium: Bé trai đang ngắm cá ở thủy cung."
       },
       {
         "id": 1639,
@@ -54094,8 +54094,8 @@
         ],
         "imageNames": [
           "tam and Cam",
-          "thanh and Cam",
-          "tom and Cam"
+          "Thanh and Cam",
+          "Tom and Cam"
         ],
         "correctIndex": 0,
         "hint": "tam and Cam: Tấm Cám"
@@ -54179,7 +54179,7 @@
         ],
         "imageNames": [
           "Did you go to the bench? – Yes, I did. It was wonderful.",
-          "Did you go to the bell? – Yes, I did. It was wonderful.",
+          "Did you go to the bay? – Yes, I did. It was wonderful.",
           "Did you go to the beach? – Yes, I did. It was wonderful."
         ],
         "correctIndex": 2,
@@ -54195,7 +54195,7 @@
           ""
         ],
         "imageNames": [
-          "I was at the park with my farm yesterday. How about you?",
+          "I was at the park with my father yesterday. How about you?",
           "I was at the park with my sister yesterday. How about you?",
           "I was at the park with my family yesterday. How about you?"
         ],
@@ -54212,9 +54212,9 @@
           ""
         ],
         "imageNames": [
-          "Minh likes studying maths because he wants to be a scooter.",
+          "Minh likes studying maths because he wants to be a sailor.",
           "Minh likes studying maths because he wants to be a scientist.",
-          "Minh likes studying maths because he wants to be a school."
+          "Minh likes studying maths because he wants to be a singer."
         ],
         "correctIndex": 1,
         "hint": "Minh likes studying maths because he wants to be a scientist: Minh thích học Toán vì cậu ấy muốn trở thành nhà khoa học."
@@ -54263,9 +54263,9 @@
           ""
         ],
         "imageNames": [
-          "I want to be a scooter. My father works in a lab.",
+          "I want to be a singer. My father works in a lab.",
           "I want to be a scientist. My father works in a lab.",
-          "I want to be a school. My father works in a lab."
+          "I want to be a sailor. My father works in a lab."
         ],
         "correctIndex": 1,
         "hint": "I want to be a scientist. My father works in a lab: Mình muốn trở thành nhà khoa học. Bố mình làm việc trong phòng thí nghiệm."
@@ -54297,7 +54297,7 @@
           ""
         ],
         "imageNames": [
-          "We were at the old basket. Then we were at the castle.",
+          "We were at the old bakery. Then we were at the castle.",
           "We were at the old bridge. Then we were at the castle.",
           "We were at the old building. Then we were at the castle."
         ],
@@ -54434,8 +54434,8 @@
         ],
         "imageNames": [
           "I like visiting an island, but I don't like rowing a boat.",
-          "I like visiting an idea, but I don't like rowing a boat.",
-          "I like visiting an ice, but I don't like rowing a boat."
+          "I like visiting an igloo, but I don't like rowing a boat.",
+          "I like visiting an inn, but I don't like rowing a boat."
         ],
         "correctIndex": 0,
         "hint": "I like visiting an island, but I don't like rowing a boat: Mình thích tham quan đảo, nhưng không thích chèo thuyền."
@@ -54503,7 +54503,7 @@
         "imageNames": [
           "We can use the speaker in class, but we can't use smartphones.",
           "We can use the shelf in class, but we can't use smartphones.",
-          "We can use the station in class, but we can't use smartphones."
+          "We can use the stapler in class, but we can't use smartphones."
         ],
         "correctIndex": 0,
         "hint": "We can use the speaker in class, but we can't use smartphones: Chúng mình có thể dùng loa trong lớp, nhưng không được dùng điện thoại thông minh."
@@ -54554,7 +54554,7 @@
         "imageNames": [
           "How does Hoa get to Da Nang? – She gets there by taxi.",
           "How does Hoa get to Da Nang? – She goes there by taxi.",
-          "How does Hoa get to Da Nang? – She is there by taxi."
+          "How does Hoa get to Da Nang? – She grows there by taxi."
         ],
         "correctIndex": 1,
         "hint": "How does Hoa get to Da Nang? – She goes there by taxi: Hoa đến Đà Nẵng bằng gì? – Bạn ấy đến đó bằng taxi."
@@ -54637,8 +54637,8 @@
           ""
         ],
         "imageNames": [
-          "What will you do on Children's Day? – We'll have a party at sunset.",
-          "What will you do on Children's Day? – We'll have a party at soccer.",
+          "What will you do on Children's Day? – We'll have a party at the seaside.",
+          "What will you do on Children's Day? – We'll have a party at the stadium.",
           "What will you do on Children's Day? – We'll have a party at school."
         ],
         "correctIndex": 2,
@@ -54689,8 +54689,8 @@
         ],
         "imageNames": [
           "Would you like to play basketball or chess? – I'd like to play chess.",
-          "Would you like to play basketball or chicken? – I'd like to play chess.",
-          "Would you like to play basketball or chocolate? – I'd like to play chess."
+          "Would you like to play basketball or cards? – I'd like to play chess.",
+          "Would you like to play basketball or checkers? – I'd like to play chess."
         ],
         "correctIndex": 0,
         "hint": "Would you like to play basketball or chess? – I'd like to play chess: Bạn muốn chơi bóng rổ hay cờ vua? – Mình muốn chơi cờ vua."
@@ -54858,9 +54858,9 @@
           ""
         ],
         "imageNames": [
-          "What will you do on Teachers' Day? – I'll sing songs for our things.",
+          "What will you do on Teachers' Day? – I'll sing songs for our tutors.",
           "What will you do on Teachers' Day? – I'll sing songs for our teachers.",
-          "What will you do on Teachers' Day? – I'll sing songs for our seats."
+          "What will you do on Teachers' Day? – I'll sing songs for our sisters."
         ],
         "correctIndex": 1,
         "hint": "What will you do on Teachers' Day? – I'll sing songs for our teachers: Bạn sẽ làm gì vào Ngày Nhà giáo? – Mình sẽ hát tặng thầy cô."
@@ -54910,8 +54910,8 @@
         ],
         "imageNames": [
           "Where are you going? – I'm going to the bakery. I want to buy bread.",
-          "Where are you going? – I'm going to the basket. I want to buy bread.",
-          "Where are you going? – I'm going to the bath. I want to buy bread."
+          "Where are you going? – I'm going to the bank. I want to buy bread.",
+          "Where are you going? – I'm going to the bazaar. I want to buy bread."
         ],
         "correctIndex": 0,
         "hint": "Where are you going? – I'm going to the bakery. I want to buy bread: Bạn đang đi đâu vậy? – Mình đang đến tiệm bánh. Mình muốn mua bánh mì."
@@ -54960,7 +54960,7 @@
           ""
         ],
         "imageNames": [
-          "Where are you doing? – I'm going to the beach. I want to build sandcastles.",
+          "Where are you driving? – I'm going to the beach. I want to build sandcastles.",
           "Where are you running? – I'm going to the beach. I want to build sandcastles.",
           "Where are you going? – I'm going to the beach. I want to build sandcastles."
         ],
@@ -55096,8 +55096,8 @@
           ""
         ],
         "imageNames": [
-          "Have you got a pet? – Yes, I have a hat. Its name is Lulu.",
-          "Have you got a pet? – Yes, I have a hand. Its name is Lulu.",
+          "Have you got a pet? – Yes, I have a hen. Its name is Lulu.",
+          "Have you got a pet? – Yes, I have a hare. Its name is Lulu.",
           "Have you got a pet? – Yes, I have a hamster. Its name is Lulu."
         ],
         "correctIndex": 2,
@@ -55130,7 +55130,7 @@
           ""
         ],
         "imageNames": [
-          "Did Tom go to Hai Phong? – Yes, he did. He went there last minute.",
+          "Did Tom go to Hai Phong? – Yes, he did. He went there last Monday.",
           "Did Tom go to Hai Phong? – Yes, he did. He went there last may.",
           "Did Tom go to Hai Phong? – Yes, he did. He went there last month."
         ],
@@ -55181,9 +55181,9 @@
           ""
         ],
         "imageNames": [
-          "Why would you like to be an email? – Because I'd like to build bridges.",
+          "Why would you like to be an editor? – Because I'd like to build bridges.",
           "Why would you like to be an engineer? – Because I'd like to build bridges.",
-          "Why would you like to be an eggplant? – Because I'd like to build bridges."
+          "Why would you like to be an explorer? – Because I'd like to build bridges."
         ],
         "correctIndex": 1,
         "hint": "Why would you like to be an engineer? – Because I'd like to build bridges: Tại sao bạn muốn trở thành kĩ sư? – Vì mình muốn xây cầu."
@@ -55216,8 +55216,8 @@
         ],
         "imageNames": [
           "Would you like some spaghetti? – No, thanks. I'd like a sandwich with an egg.",
-          "Would you like some spaghetti? – No, thanks. I'd like a snowman with an egg.",
-          "Would you like some spaghetti? – No, thanks. I'd like a show with an egg."
+          "Would you like some spaghetti? – No, thanks. I'd like a sausage with an egg.",
+          "Would you like some spaghetti? – No, thanks. I'd like a salad with an egg."
         ],
         "correctIndex": 0,
         "hint": "Would you like some spaghetti? – No, thanks. I'd like a sandwich with an egg: Bạn có muốn ăn mì Ý không? – Không, cảm ơn. Mình muốn một chiếc bánh mì kẹp trứng."
@@ -55267,7 +55267,7 @@
         ],
         "imageNames": [
           "Where are you going? – I'm going to the hospital. I want to see a doctor.",
-          "Where are you doing? – I'm going to the hospital. I want to see a doctor.",
+          "Where are you driving? – I'm going to the hospital. I want to see a doctor.",
           "Where are you running? – I'm going to the hospital. I want to see a doctor."
         ],
         "correctIndex": 0,
@@ -55317,8 +55317,8 @@
           ""
         ],
         "imageNames": [
-          "Would you like to be a school? – Yes, I would. I'd like to do experiments.",
-          "Would you like to be a sandcastle? – Yes, I would. I'd like to do experiments.",
+          "Would you like to be a sailor? – Yes, I would. I'd like to do experiments.",
+          "Would you like to be a salesman? – Yes, I would. I'd like to do experiments.",
           "Would you like to be a scientist? – Yes, I would. I'd like to do experiments."
         ],
         "correctIndex": 2,
@@ -55335,7 +55335,7 @@
         ],
         "imageNames": [
           "There is a big playground at my school. We can play football and badminton there.",
-          "There is a big playground at my school. We can play badminton and badminton there.",
+          "There is a big playground at my school. We can play basketball and badminton there.",
           "There is a big playground at my school. We can play chess and badminton there."
         ],
         "correctIndex": 0,
@@ -55353,7 +55353,7 @@
         "imageNames": [
           "Why do you go to the mall? – Because I want to eat street food.",
           "Why do you go to the night market? – Because I want to eat street food.",
-          "Why do you go to the museum? – Because I want to eat street food."
+          "Why do you go to the market? – Because I want to eat street food."
         ],
         "correctIndex": 1,
         "hint": "Why do you go to the night market? – Because I want to eat street food: Tại sao bạn đến chợ đêm? – Vì mình muốn ăn đồ ăn đường phố."
@@ -55420,8 +55420,8 @@
         ],
         "imageNames": [
           "My father works on a farm. In the morning, he gets up at five o'clock.",
-          "My father works on a farm. In the mountain, he gets up at five o'clock.",
-          "My father works on a farm. In the matter, he gets up at five o'clock."
+          "My father works on a farm. In the museum farm, he gets up at five o'clock.",
+          "My father works on a farm. In the meadow, he gets up at five o'clock."
         ],
         "correctIndex": 0,
         "hint": "My father works on a farm. In the morning, he gets up at five o'clock: Bố mình làm việc ở nông trại. Buổi sáng, bố dậy lúc năm giờ."
@@ -55436,7 +55436,7 @@
           ""
         ],
         "imageNames": [
-          "How do we get to the supermarket? Turn left. Go home at the traffic lights.",
+          "How do we get to the supermarket? Turn left. Go to at the traffic lights.",
           "How do we get to the supermarket? Turn left. Go there at the traffic lights.",
           "How do we get to the supermarket? Turn left. Go straight at the traffic lights."
         ],
@@ -55453,9 +55453,9 @@
           ""
         ],
         "imageNames": [
-          "I'm going to go to Hue this sweater. I'm going to visit the Imperial City.",
+          "I'm going to go to Hue this September. I'm going to visit the Imperial City.",
           "I'm going to go to Hue this summer. I'm going to visit the Imperial City.",
-          "I'm going to go to Hue this street. I'm going to visit the Imperial City."
+          "I'm going to go to Hue this Saturday. I'm going to visit the Imperial City."
         ],
         "correctIndex": 1,
         "hint": "I'm going to go to Hue this summer. I'm going to visit the Imperial City: Mùa hè này mình sẽ đi Huế. Mình sẽ tham quan Đại Nội."
@@ -55472,7 +55472,7 @@
         "imageNames": [
           "OK, would you like a sandwich? – Yes, please. I'd like a sandwich with an egg.",
           "OK, would you like a sausage? – Yes, please. I'd like a sandwich with an egg.",
-          "OK, would you like a sandcastle? – Yes, please. I'd like a sandwich with an egg."
+          "OK, would you like a salad? – Yes, please. I'd like a sandwich with an egg."
         ],
         "correctIndex": 0,
         "hint": "OK, would you like a sandwich? – Yes, please. I'd like a sandwich with an egg: Được rồi, bạn có muốn ăn bánh mì kẹp không? – Có. Mình muốn một chiếc bánh mì kẹp trứng."
@@ -55504,8 +55504,8 @@
           ""
         ],
         "imageNames": [
-          "In my free time, I am going to learn a new school with my friends.",
-          "In my free time, I am going to learn a new stadium with my friends.",
+          "In my free time, I am going to learn a new lesson with my friends.",
+          "In my free time, I am going to learn a new sport with my friends.",
           "In my free time, I am going to learn a new language with my friends."
         ],
         "correctIndex": 2,
@@ -55641,7 +55641,7 @@
         ],
         "imageNames": [
           "Would you like to make a movie? – Sorry, I can't. I have to do my homework.",
-          "Would you like to make a mosquito? – Sorry, I can't. I have to do my homework.",
+          "Would you like to make a mosaic? – Sorry, I can't. I have to do my homework.",
           "Would you like to make a model? – Sorry, I can't. I have to do my homework."
         ],
         "correctIndex": 2,
@@ -55742,9 +55742,9 @@
           ""
         ],
         "imageNames": [
-          "I go to bed at nine o'clock in the elephant. I don't like getting up early.",
+          "I go to bed at nine o'clock in the early evening. I don't like getting up early.",
           "I go to bed at nine o'clock in the evening. I don't like getting up early.",
-          "I go to bed at nine o'clock in the end. I don't like getting up early."
+          "I go to bed at nine o'clock in the east wing. I don't like getting up early."
         ],
         "correctIndex": 1,
         "hint": "I go to bed at nine o'clock in the evening. I don't like getting up early: Mình đi ngủ lúc chín giờ tối. Mình không thích dậy sớm."
@@ -55930,7 +55930,7 @@
         ],
         "imageNames": [
           "I ride my bike. Can you ride a bike? – No, I can't, but I can roller skate.",
-          "I ride my bike. Can you ride a bike? – No, I can't, but I can row.",
+          "I ride my bike. Can you ride a bike? – No, I can't, but I can rollerblade.",
           "I ride my bike. Can you ride a bike? – No, I can't, but I can run."
         ],
         "correctIndex": 0,
@@ -55948,7 +55948,7 @@
         "imageNames": [
           "Were you at his room last year? – Yes, I was. The party was fun. Everyone was happy.",
           "Were you at his party last year? – Yes, I was. The party was fun. Everyone was happy.",
-          "Were you at his mother last year? – Yes, I was. The party was fun. Everyone was happy."
+          "Were you at his mansion last year? – Yes, I was. The party was fun. Everyone was happy."
         ],
         "correctIndex": 1,
         "hint": "Were you at his party last year? – Yes, I was. The party was fun. Everyone was happy: Năm ngoái bạn có dự tiệc của cậu ấy không? – Có. Bữa tiệc rất vui. Mọi người đều vui vẻ."
@@ -55963,8 +55963,8 @@
           ""
         ],
         "imageNames": [
-          "Whose tent is it? – It's our tent. We can go camping, but we can't make a camel.",
           "Whose tent is it? – It's our tent. We can go camping, but we can't make a cake.",
+          "Whose tent is it? – It's our tent. We can go camping, but we can't make a canoe trip.",
           "Whose tent is it? – It's our tent. We can go camping, but we can't make a campfire."
         ],
         "correctIndex": 2,
@@ -55998,8 +55998,8 @@
         ],
         "imageNames": [
           "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the morning.",
-          "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the moment.",
-          "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the mountain."
+          "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the museum.",
+          "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the mall."
         ],
         "correctIndex": 0,
         "hint": "Did you put away the toys yesterday? – Yes, I did. I put away the toys in the morning: Hôm qua bạn có cất đồ chơi không? – Có. Mình đã cất đồ chơi vào buổi sáng."
@@ -56023,7 +56023,7 @@
       },
       {
         "id": 3442,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/idliketovisitcucphuongnationalparkwecanstudybutterfliesandgohikinginthemountain.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wecangohikingonthemountain.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -56031,12 +56031,12 @@
           ""
         ],
         "imageNames": [
-          "I'd like to visit Cuc Phuong National Park. We can study butterflies and go hiking in the mountain.",
-          "I'd like to visit Cuc Phuong National Park. We can study butterflies and go hiking in the mouse.",
-          "I'd like to visit Cuc Phuong National Park. We can study butterflies and go hiking in the moment."
+          "We can go hiking on the mountain.",
+          "We can go biking on the mountain.",
+          "We can go camping on the mountain."
         ],
         "correctIndex": 0,
-        "hint": "I'd like to visit Cuc Phuong National Park. We can study butterflies and go hiking in the mountain: Mình muốn tham quan Vườn quốc gia Cúc Phương. Chúng ta có thể tìm hiểu về bướm và đi bộ đường dài trên núi."
+        "hint": "We can go hiking on the mountain.: Chúng ta có thể đi bộ đường dài trên núi."
       },
       {
         "id": 3443,
@@ -56897,20 +56897,20 @@
       },
       {
         "id": 1693,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandfatherwantstobeapostman.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandfatherisapostmanheworksatapostoffice.mp3",
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/mybrotherwantstobeascientist.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/myunclewantstobeafarmer.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherwantstobeapostman.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherisapostmanheworksatapostoffice.png"
         ],
         "imageNames": [
           "My brother wants to be a scientist.",
           "My uncle wants to be a farmer.",
-          "My grandfather wants to be a postman."
+          "My grandfather is a postman. He works at a post office."
         ],
         "correctIndex": 2,
-        "hint": "My grandfather wants to be a postman: Ông mình muốn trở thành người đưa thư."
+        "hint": "My grandfather is a postman. He works at a post office: Ông mình là người đưa thư. Ông làm việc ở bưu điện."
       },
       {
         "id": 1694,
@@ -57148,7 +57148,7 @@
           "The girl is playing chess at the table."
         ],
         "correctIndex": 2,
-        "hint": "The girl is playing chess at the table: Cô bé đang chơi cờ vua bên bàn."
+        "hint": "The girl is playing chess at the table: Bé gái đang chơi cờ vua bên bàn."
       },
       {
         "id": 1708,
@@ -57420,7 +57420,7 @@
           "The boy is skating in the street."
         ],
         "correctIndex": 1,
-        "hint": "The boy is cooking dinner in the kitchen: Cậu bé đang nấu bữa tối trong bếp."
+        "hint": "The boy is cooking dinner in the kitchen: Bé trai đang nấu bữa tối trong bếp."
       },
       {
         "id": 1724,
@@ -57939,12 +57939,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe4/photos/forasnackihavepopcornandwater.png",
           "https://hoangminhtiendev.github.io/ioe4/photos/forasnackihavecheeseandsoda.png",
-          "https://hoangminhtiendev.github.io/ioe4/photos/forbreakfastihavehoneyandwater.png"
+          "https://hoangminhtiendev.github.io/ioe4/photos/forlunchihavephoandsoda.png"
         ],
         "imageNames": [
           "For a snack, I have popcorn and water.",
           "For a snack, I have cheese and soda.",
-          "For breakfast, I have honey and water."
+          "For lunch, I have pho and soda."
         ],
         "correctIndex": 0,
         "hint": "For a snack, I have popcorn and water: Bữa ăn nhẹ của mình là bỏng ngô và nước lọc."
@@ -58219,7 +58219,7 @@
           "The twins are playing football in the park."
         ],
         "correctIndex": 0,
-        "hint": "The girl is washing the dishes in the kitchen: Cô bé đang rửa bát trong bếp."
+        "hint": "The girl is washing the dishes in the kitchen: Bé gái đang rửa bát trong bếp."
       },
       {
         "id": 1771,
@@ -59031,8 +59031,8 @@
         ],
         "imageNames": [
           "talent show",
-          "puppet show",
-          "you show"
+          "puzzle show",
+          "yoyo show"
         ],
         "correctIndex": 0,
         "hint": "talent show: cuộc thi tài năng"
@@ -59321,7 +59321,7 @@
         "imageNames": [
           "There is a shower, a sink and a mirror in the bath.",
           "There is a shower, a sink and a mirror in the bathroom.",
-          "There is a shower, a sink and a mirror in the balcony."
+          "There is a shower, a sink and a mirror in the basement."
         ],
         "correctIndex": 1,
         "hint": "There is a shower, a sink and a mirror in the bathroom: Có một vòi hoa sen, một bồn rửa và một cái gương trong phòng tắm."
@@ -59404,7 +59404,7 @@
           ""
         ],
         "imageNames": [
-          "The monkeys are eating bananas. The pencils are swimming in the water.",
+          "The monkeys are eating bananas. The pelicans are swimming in the water.",
           "The monkeys are eating bananas. The penguins are swimming in the water.",
           "The monkeys are eating bananas. The people are swimming in the water."
         ],
@@ -59525,7 +59525,7 @@
         "imageNames": [
           "I'd like to visit Ha Long Bay. I like riding a boat.",
           "I'd like to visit Ha Long Bay. I like rowing a boat.",
-          "I'd like to visit Ha Long Bay. I like reading a boat."
+          "I'd like to visit Ha Long Bay. I like repairing a boat."
         ],
         "correctIndex": 1,
         "hint": "I'd like to visit Ha Long Bay. I like rowing a boat: Mình muốn tham quan Vịnh Hạ Long. Mình thích chèo thuyền."
@@ -59659,7 +59659,7 @@
           ""
         ],
         "imageNames": [
-          "A kangaroo has a long tail, but it doesn't have big parks.",
+          "A kangaroo has a long tail, but it doesn't have big teeth.",
           "A kangaroo has a long tail, but it doesn't have big wings.",
           "A kangaroo has a long tail, but it doesn't have big tusks."
         ],
@@ -59830,8 +59830,8 @@
         ],
         "imageNames": [
           "Is the rabbit next to the sofa? – No, it isn't. It's on the sofa.",
-          "Is the restaurant next to the sofa? – No, it isn't. It's on the sofa.",
-          "Is the river next to the sofa? – No, it isn't. It's on the sofa."
+          "Is the rabbit hutch next to the sofa? – No, it isn't. It's on the sofa.",
+          "Is the rug next to the sofa? – No, it isn't. It's on the sofa."
         ],
         "correctIndex": 0,
         "hint": "Is the rabbit next to the sofa? – No, it isn't. It's on the sofa: Con thỏ có ở bên cạnh ghế sô-pha không? – Không. Nó ở trên ghế sô-pha."
@@ -59863,9 +59863,9 @@
           ""
         ],
         "imageNames": [
-          "We were at the zoo yesterday. There were many grapes. We were excited.",
+          "We were at the zoo yesterday. There were many gorillas. We were excited.",
           "We were at the zoo yesterday. There were many giraffes. We were excited.",
-          "We were at the zoo yesterday. There were many glasses. We were excited."
+          "We were at the zoo yesterday. There were many goats. We were excited."
         ],
         "correctIndex": 1,
         "hint": "We were at the zoo yesterday. There were many giraffes. We were excited: Hôm qua chúng mình đã ở sở thú. Có nhiều hươu cao cổ. Chúng mình rất hào hứng."
@@ -59881,8 +59881,8 @@
         ],
         "imageNames": [
           "Here is the weather at dinnertime. Put on your raincoat because it's rainy.",
-          "Here is the cooking at dinnertime. Put on your raincoat because it's rainy.",
-          "Here is the day at dinnertime. Put on your raincoat because it's rainy."
+          "Here is the chef at dinnertime. Put on your raincoat because it's rainy.",
+          "Here is the dog at dinnertime. Put on your raincoat because it's rainy."
         ],
         "correctIndex": 0,
         "hint": "Here is the weather at dinnertime. Put on your raincoat because it's rainy: Đây là thời tiết vào giờ ăn tối. Hãy mặc áo mưa vì trời mưa."
@@ -59948,9 +59948,9 @@
           ""
         ],
         "imageNames": [
-          "What's the mat? – I have a sore eye. – You should wash your face.",
+          "What's the manager? – I have a sore eye. – You should wash your face.",
           "What's the matter? – I have a sore eye. – You should wash your face.",
-          "What's the market? – I have a sore eye. – You should wash your face."
+          "What's the mum? – I have a sore eye. – You should wash your face."
         ],
         "correctIndex": 1,
         "hint": "What's the matter? – I have a sore eye. – You should wash your face: Bạn bị sao vậy? – Mình bị đau mắt. – Bạn nên rửa mặt."
@@ -59982,9 +59982,9 @@
           ""
         ],
         "imageNames": [
-          "What's the mat? – I have a runny nose. – You should use a tissue.",
+          "What's the manager? – I have a runny nose. – You should use a tissue.",
           "What's the matter? – I have a runny nose. – You should use a tissue.",
-          "What's the market? – I have a runny nose. – You should use a tissue."
+          "What's the mum? – I have a runny nose. – You should use a tissue."
         ],
         "correctIndex": 1,
         "hint": "What's the matter? – I have a runny nose. – You should use a tissue: Bạn bị sao vậy? – Mình bị sổ mũi. – Bạn nên dùng khăn giấy."
@@ -60085,8 +60085,8 @@
         ],
         "imageNames": [
           "This is a monkey. That's a snake. These are hippos. Those are camels.",
-          "This is a mountain. That's a snake. These are hippos. Those are camels.",
-          "This is a month. That's a snake. These are hippos. Those are camels."
+          "This is a mule. That's a snake. These are hippos. Those are camels.",
+          "This is a mouse. That's a snake. These are hippos. Those are camels."
         ],
         "correctIndex": 0,
         "hint": "This is a monkey. That's a snake. These are hippos. Those are camels: Đây là con khỉ. Kia là con rắn. Đây là những con hà mã. Kia là những con lạc đà."
@@ -60101,8 +60101,8 @@
           ""
         ],
         "imageNames": [
-          "Did you climb a tree? – Yes, I did. I carried a tree last weekend.",
-          "Did you climb a tree? – Yes, I did. I caught a tree last weekend.",
+          "Did you climb a tree? – Yes, I did. I cut a tree last weekend.",
+          "Did you climb a tree? – Yes, I did. I chopped a tree last weekend.",
           "Did you climb a tree? – Yes, I did. I climbed a tree last weekend."
         ],
         "correctIndex": 2,
@@ -60204,8 +60204,8 @@
         ],
         "imageNames": [
           "Are there any cakes in the fridge? – No, there aren't. Let's buy some cakes.",
-          "Are there any cakes in the frog? – No, there aren't. Let's buy some cakes.",
-          "Are there any cakes in the fish? – No, there aren't. Let's buy some cakes."
+          "Are there any cakes in the food box? – No, there aren't. Let's buy some cakes.",
+          "Are there any cakes in the freezer? – No, there aren't. Let's buy some cakes."
         ],
         "correctIndex": 0,
         "hint": "Are there any cakes in the fridge? – No, there aren't. Let's buy some cakes: Trong tủ lạnh có bánh ngọt không? – Không có. Chúng ta đi mua bánh nhé."
@@ -60222,7 +60222,7 @@
         "imageNames": [
           "I want to be a cashier because I want to make tables and chairs.",
           "I want to be a carpenter because I want to make tables and chairs.",
-          "I want to be a campfire because I want to make tables and chairs."
+          "I want to be a chef because I want to make tables and chairs."
         ],
         "correctIndex": 1,
         "hint": "I want to be a carpenter because I want to make tables and chairs: Mình muốn trở thành thợ mộc vì mình muốn làm bàn ghế."
@@ -60272,7 +60272,7 @@
         ],
         "imageNames": [
           "Did Thu paint a picture last week? – No, she didn't. She washed the dog.",
-          "Did Thu paint a picture last week? – No, she didn't. She was the dog.",
+          "Did Thu paint a picture last week? – No, she didn't. She walked past the dog.",
           "Did Thu paint a picture last week? – No, she didn't. She walked the dog."
         ],
         "correctIndex": 2,
@@ -60288,9 +60288,9 @@
           ""
         ],
         "imageNames": [
-          "Did Trang sing a song last summer? – No, she didn't. She climbed the floor.",
+          "Did Trang sing a song last summer? – No, she didn't. She mopped the floor.",
           "Did Trang sing a song last summer? – No, she didn't. She cleaned the floor.",
-          "Did Trang sing a song last summer? – No, she didn't. She played the floor."
+          "Did Trang sing a song last summer? – No, she didn't. She painted the floor."
         ],
         "correctIndex": 1,
         "hint": "Did Trang sing a song last summer? – No, she didn't. She cleaned the floor: Mùa hè năm ngoái Trang có hát không? – Không. Bạn ấy đã lau sàn nhà."
@@ -60307,7 +60307,7 @@
         "imageNames": [
           "My father is a policeman. Now he's putting up a tent at the campsite.",
           "My father is a postman. Now he's putting up a tent at the campsite.",
-          "My father is a pond. Now he's putting up a tent at the campsite."
+          "My father is a painter. Now he's putting up a tent at the campsite."
         ],
         "correctIndex": 0,
         "hint": "My father is a policeman. Now he's putting up a tent at the campsite: Bố mình là cảnh sát. Bây giờ bố đang dựng lều ở khu cắm trại."
@@ -60459,7 +60459,7 @@
         ],
         "imageNames": [
           "We go swimming at the supermarket. On Sunday, we often go to the shopping centre.",
-          "We go skiing at the supermarket. On Sunday, we often go to the shopping centre.",
+          "We go skating at the supermarket. On Sunday, we often go to the shopping centre.",
           "We go shopping at the supermarket. On Sunday, we often go to the shopping centre."
         ],
         "correctIndex": 2,
@@ -60518,7 +60518,7 @@
       },
       {
         "id": 3556,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandparentsliveinavillagemygrandfatherisbigmygrandmotherisbigtoo.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandfatherisamechanicheworksinagarage.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -60526,12 +60526,12 @@
           ""
         ],
         "imageNames": [
-          "My grandparents live in a village. My grandmother is big. My grandmother is big, too.",
-          "My grandparents live in a village. My grandfather is big. My grandmother is big, too.",
-          "My grandparents live in a village. My grandma is big. My grandmother is big, too."
+          "My grandfather is a librarian. He works in a library.",
+          "My grandfather is a mechanic. He works in a garage.",
+          "My grandfather is a postman. He works at a post office."
         ],
         "correctIndex": 1,
-        "hint": "My grandparents live in a village. My grandfather is big. My grandmother is big, too: Ông bà mình sống ở một ngôi làng. Ông mình to lớn. Bà mình cũng to lớn."
+        "hint": "My grandfather is a mechanic. He works in a garage: Ông mình là thợ máy. Ông làm việc ở xưởng sửa xe."
       },
       {
         "id": 3557,
@@ -60560,7 +60560,7 @@
           ""
         ],
         "imageNames": [
-          "Where's the calculator? – It's next to the newspaper and in front of the flash cards.",
+          "Where's the calculator? – It's next to the notebook and in front of the flash cards.",
           "Where's the calculator? – It's next to the sofa and in front of the flash cards.",
           "Where's the calculator? – It's next to the eraser and in front of the flash cards."
         ],
@@ -60595,8 +60595,8 @@
         ],
         "imageNames": [
           "What's the matter? – I have a toothache. – You should brush your teeth twice a day.",
-          "What's the mat? – I have a toothache. – You should brush your teeth twice a day.",
-          "What's the market? – I have a toothache. – You should brush your teeth twice a day."
+          "What's the manager? – I have a toothache. – You should brush your teeth twice a day.",
+          "What's the mum? – I have a toothache. – You should brush your teeth twice a day."
         ],
         "correctIndex": 0,
         "hint": "What's the matter? – I have a toothache. – You should brush your teeth twice a day: Bạn bị sao vậy? – Mình bị đau răng. – Bạn nên đánh răng hai lần một ngày."
@@ -60612,7 +60612,7 @@
         ],
         "imageNames": [
           "Oh, sure. I was at the mall with my mum. Where was your birthday party?",
-          "Oh, sunny. I was at the mall with my mum. Where was your birthday party?",
+          "Oh, yes. I was at the mall with my mum. Where was your birthday party?",
           "Oh, sorry. I was at the mall with my mum. Where was your birthday party?"
         ],
         "correctIndex": 2,
@@ -60629,7 +60629,7 @@
         ],
         "imageNames": [
           "Where are you going to visit this season? – I'm going to visit Dam Sen Aquarium.",
-          "Where are you going to visit this story? – I'm going to visit Dam Sen Aquarium.",
+          "Where are you going to visit this spring? – I'm going to visit Dam Sen Aquarium.",
           "Where are you going to visit this summer? – I'm going to visit Dam Sen Aquarium."
         ],
         "correctIndex": 2,
@@ -60645,9 +60645,9 @@
           ""
         ],
         "imageNames": [
-          "Hi, Mai. It's a thank you didn't come to Ban Gioc Waterfall with us.",
+          "Hi, Mai. It's a shame that you didn't come to Ban Gioc Waterfall with us.",
           "Hi, Mai. It's a pity you didn't come to Ban Gioc Waterfall with us.",
-          "Hi, Mai. It's a wish you didn't come to Ban Gioc Waterfall with us."
+          "Hi, Mai. It's a surprise you didn't come to Ban Gioc Waterfall with us."
         ],
         "correctIndex": 1,
         "hint": "Hi, Mai. It's a pity you didn't come to Ban Gioc Waterfall with us: Chào Mai. Tiếc là bạn đã không đến Thác Bản Giốc cùng chúng mình."
@@ -60697,8 +60697,8 @@
         ],
         "imageNames": [
           "Is the apple next to the big drawer? – No, it isn't. It's in the big drawer.",
-          "Is the apple next to the big dinner? – No, it isn't. It's in the big drawer.",
-          "Is the apple next to the big dinosaur? – No, it isn't. It's in the big drawer."
+          "Is the apple next to the big desk? – No, it isn't. It's in the big drawer.",
+          "Is the apple next to the big dresser? – No, it isn't. It's in the big drawer."
         ],
         "correctIndex": 0,
         "hint": "Is the apple next to the big drawer? – No, it isn't. It's in the big drawer: Quả táo có ở bên cạnh ngăn kéo lớn không? – Không. Nó ở trong ngăn kéo lớn."
@@ -60713,9 +60713,9 @@
           ""
         ],
         "imageNames": [
-          "Did you wash the car yesterday? – Yes, I did. I washed the car in the moment.",
+          "Did you wash the car yesterday? – Yes, I did. I washed the car in the motel.",
           "Did you wash the car yesterday? – Yes, I did. I washed the car in the morning.",
-          "Did you wash the car yesterday? – Yes, I did. I washed the car in the mountain."
+          "Did you wash the car yesterday? – Yes, I did. I washed the car in the mobile wash."
         ],
         "correctIndex": 1,
         "hint": "Did you wash the car yesterday? – Yes, I did. I washed the car in the morning: Hôm qua bạn có rửa xe không? – Có. Mình đã rửa xe vào buổi sáng."
@@ -60749,7 +60749,7 @@
         "imageNames": [
           "Where are you going? – I'm going to the market. I want to buy fruit and vegetables.",
           "Where are you going? – I'm going to the mall. I want to buy fruit and vegetables.",
-          "Where are you going? – I'm going to the mat. I want to buy fruit and vegetables."
+          "Where are you going? – I'm going to the mart. I want to buy fruit and vegetables."
         ],
         "correctIndex": 0,
         "hint": "Where are you going? – I'm going to the market. I want to buy fruit and vegetables: Bạn đang đi đâu vậy? – Mình đang đi chợ. Mình muốn mua hoa quả và rau."
@@ -60798,7 +60798,7 @@
           ""
         ],
         "imageNames": [
-          "Excuse me. How can I get to the book? – Cross the road. It's behind the zoo.",
+          "Excuse me. How can I get to the bookstore? – Cross the road. It's behind the zoo.",
           "Excuse me. How can I get to the bookshop? – Cross the road. It's behind the zoo.",
           "Excuse me. How can I get to the bookcase? – Cross the road. It's behind the zoo."
         ],
@@ -61189,9 +61189,9 @@
           ""
         ],
         "imageNames": [
-          "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I cleared the cave.",
+          "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I climbed to the cave.",
           "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I explored the cave.",
-          "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I cleaned the cave."
+          "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I cleaned up the cave."
         ],
         "correctIndex": 1,
         "hint": "Where did you go last summer? – I went to Phong Nha Cave. – What did you do there? – I explored the cave: Mùa hè năm ngoái bạn đã đi đâu? – Mình đã đến Động Phong Nha. – Bạn đã làm gì ở đó? – Mình đã khám phá hang động."
@@ -61207,8 +61207,8 @@
         ],
         "imageNames": [
           "What would you like to be in the future? – I'd like to be a scientist. – Why? – Because I'd like to do experiments.",
-          "What would you like to be in the future? – I'd like to be a scooter. – Why? – Because I'd like to do experiments.",
-          "What would you like to be in the future? – I'd like to be a school. – Why? – Because I'd like to do experiments."
+          "What would you like to be in the future? – I'd like to be a singer. – Why? – Because I'd like to do experiments.",
+          "What would you like to be in the future? – I'd like to be a sailor. – Why? – Because I'd like to do experiments."
         ],
         "correctIndex": 0,
         "hint": "What would you like to be in the future? – I'd like to be a scientist. – Why? – Because I'd like to do experiments: Bạn muốn làm nghề gì trong tương lai? – Mình muốn trở thành nhà khoa học. – Tại sao? – Vì mình muốn làm thí nghiệm."
@@ -61224,7 +61224,7 @@
         ],
         "imageNames": [
           "What would you like to be in the future? – I'd like to be a dentist. – Why? – Because I'd like to design clothes.",
-          "What would you like to be in the future? – I'd like to be a deer. – Why? – Because I'd like to design clothes.",
+          "What would you like to be in the future? – I'd like to be a driver. – Why? – Because I'd like to design clothes.",
           "What would you like to be in the future? – I'd like to be a designer. – Why? – Because I'd like to design clothes."
         ],
         "correctIndex": 2,
@@ -61240,9 +61240,9 @@
           ""
         ],
         "imageNames": [
-          "What would you like to be in the future? – I'd like to be a postcard. – Why? – Because I'd like to deliver letters.",
+          "What would you like to be in the future? – I'd like to be a pilot. – Why? – Because I'd like to deliver letters.",
           "What would you like to be in the future? – I'd like to be a postman. – Why? – Because I'd like to deliver letters.",
-          "What would you like to be in the future? – I'd like to be a poster. – Why? – Because I'd like to deliver letters."
+          "What would you like to be in the future? – I'd like to be a porter. – Why? – Because I'd like to deliver letters."
         ],
         "correctIndex": 1,
         "hint": "What would you like to be in the future? – I'd like to be a postman. – Why? – Because I'd like to deliver letters: Bạn muốn làm nghề gì trong tương lai? – Mình muốn trở thành người đưa thư. – Tại sao? – Vì mình muốn chuyển thư."
@@ -61275,7 +61275,7 @@
         ],
         "imageNames": [
           "Where are you going to go this summer? – I'm going to go to Vung Tau. – What are you going to do there? – I'm going to eat something.",
-          "Where are you going to go this summer? – I'm going to go to Vung Tau. – What are you going to do there? – I'm going to eat street.",
+          "Where are you going to go this summer? – I'm going to go to Vung Tau. – What are you going to do there? – I'm going to eat sausages.",
           "Where are you going to go this summer? – I'm going to go to Vung Tau. – What are you going to do there? – I'm going to eat seafood."
         ],
         "correctIndex": 2,

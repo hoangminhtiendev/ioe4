@@ -79,7 +79,7 @@
       {
         "id": 10,
         "sentence": "_ushion",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cushion.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "cushion: gối tựa"
@@ -95,18 +95,18 @@
       {
         "id": 12,
         "sentence": "wi_dy",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/windy.png",
         "audioUrl": "",
         "answer": "n",
         "hint": "windy: trời có gió"
       },
       {
         "id": 13,
-        "sentence": "My _ _ _ _ climbs trees every morning.",
+        "sentence": "Amy _ _ _ _ _ a bike every morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myauntclimbstreeseverymorning.mp3",
-        "answer": "aunt",
-        "hint": "My aunt climbs trees every morning: Cô mình trèo cây mỗi sáng."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/amyridesabikeeverymorning.mp3",
+        "answer": "rides",
+        "hint": "Amy rides a bike every morning: Amy đạp xe mỗi sáng."
       },
       {
         "id": 14,
@@ -167,7 +167,7 @@
       {
         "id": 21,
         "sentence": "mushr_om",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mushroom.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "mushroom: nấm"
@@ -255,7 +255,7 @@
       {
         "id": 32,
         "sentence": "_useum",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/museum.png",
         "audioUrl": "",
         "answer": "m",
         "hint": "museum: bảo tàng"
@@ -367,7 +367,7 @@
       {
         "id": 46,
         "sentence": "p_zza",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/pizza.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "pizza: bánh pi-da"
@@ -384,7 +384,7 @@
         "id": 48,
         "sentence": "ups_t",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/upset.mp3",
         "answer": "e",
         "hint": "upset: buồn bực"
       },
@@ -431,7 +431,7 @@
       {
         "id": 54,
         "sentence": "spina_h",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/spinach.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "spinach: rau chân vịt"
@@ -440,14 +440,14 @@
         "id": 55,
         "sentence": "g_nerous",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/generous.mp3",
         "answer": "e",
         "hint": "generous: hào phóng"
       },
       {
         "id": 56,
         "sentence": "b_okshop",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bookshop.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "bookshop: hiệu sách"
@@ -479,7 +479,7 @@
       {
         "id": 60,
         "sentence": "pl_nt",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/plant.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "plant: trồng"
@@ -520,7 +520,7 @@
         "id": 65,
         "sentence": "wo_ried",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/worried.mp3",
         "answer": "r",
         "hint": "worried: lo lắng"
       },
@@ -607,31 +607,31 @@
       {
         "id": 76,
         "sentence": "_lobe",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/globe.png",
         "audioUrl": "",
         "answer": "g",
         "hint": "globe: quả địa cầu"
       },
       {
         "id": 77,
-        "sentence": "My parents want to be _ _ _ _ _ _ _.",
-        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/myparentswanttobedoctors.png",
+        "sentence": "My mother is a doctor. She works in a _ _ _ _ _ _ _ _.",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mymotherisadoctorsheworksinahospital.png",
         "audioUrl": "",
-        "answer": "doctors",
-        "hint": "My parents want to be doctors: Bố mẹ mình muốn trở thành bác sĩ."
+        "answer": "hospital",
+        "hint": "My mother is a doctor. She works in a hospital: Mẹ mình là bác sĩ. Mẹ làm việc ở bệnh viện."
       },
       {
         "id": 78,
         "sentence": "_ttic",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/attic.mp3",
         "answer": "a",
         "hint": "attic: gác mái"
       },
       {
         "id": 79,
         "sentence": "b_occoli",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/broccoli.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "broccoli: súp lơ xanh"
@@ -639,7 +639,7 @@
       {
         "id": 80,
         "sentence": "ka_ate",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/karate.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "karate: võ ka-ra-tê"
@@ -736,14 +736,14 @@
         "id": 92,
         "sentence": "c_eative",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/creative.mp3",
         "answer": "r",
         "hint": "creative: sáng tạo"
       },
       {
         "id": 93,
         "sentence": "boa_d",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/board.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "board: cái bảng"
@@ -775,7 +775,7 @@
       {
         "id": 97,
         "sentence": "u_cle",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/uncle.png",
         "audioUrl": "",
         "answer": "n",
         "hint": "uncle: chú/bác/cậu"
@@ -799,7 +799,7 @@
       {
         "id": 100,
         "sentence": "broth_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/brother.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "brother: anh/em trai"
@@ -855,7 +855,7 @@
       {
         "id": 107,
         "sentence": "cook_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cooker.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "cooker: bếp"
@@ -895,7 +895,7 @@
       {
         "id": 112,
         "sentence": "_urger",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/burger.png",
         "audioUrl": "",
         "answer": "b",
         "hint": "burger: bánh hăm-bơ-gơ"
@@ -903,7 +903,7 @@
       {
         "id": 113,
         "sentence": "fr_ezing",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/freezing.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "freezing: trời lạnh cóng"
@@ -944,7 +944,7 @@
         "id": 118,
         "sentence": "nau_hty",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/naughty.mp3",
         "answer": "g",
         "hint": "naughty: nghịch ngợm"
       },
@@ -1032,7 +1032,7 @@
         "id": 129,
         "sentence": "_elaxed",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/relaxed.mp3",
         "answer": "r",
         "hint": "relaxed: thư giãn"
       },
@@ -1055,7 +1055,7 @@
       {
         "id": 132,
         "sentence": "j_dge",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/judge.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "judge: thẩm phán"
@@ -1079,7 +1079,7 @@
       {
         "id": 135,
         "sentence": "tom_to",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/tomato.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "tomato: quả cà chua"
@@ -1159,7 +1159,7 @@
       {
         "id": 145,
         "sentence": "r_ler",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/ruler.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "ruler: cái thước kẻ"
@@ -1231,7 +1231,7 @@
       {
         "id": 154,
         "sentence": "octo_us",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/octopus.png",
         "audioUrl": "",
         "answer": "p",
         "hint": "octopus: bạch tuộc"
@@ -1239,7 +1239,7 @@
       {
         "id": 155,
         "sentence": "_urtain",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/curtain.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "curtain: rèm cửa"
@@ -1247,7 +1247,7 @@
       {
         "id": 156,
         "sentence": "c_eetah",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cheetah.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "cheetah: con báo săn"
@@ -1270,11 +1270,11 @@
       },
       {
         "id": 159,
-        "sentence": "Sam and Rosy want to be _ _ _ _ _ _ _ _.",
+        "sentence": "My brother wants to be a _ _ _ _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/samandrosywanttobepostmans.mp3",
-        "answer": "postmans",
-        "hint": "Sam and Rosy want to be postmans: Sam và Rosy muốn trở thành người đưa thư."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mybrotherwantstobealibrarian.mp3",
+        "answer": "librarian",
+        "hint": "My brother wants to be a librarian: Anh trai mình muốn trở thành thủ thư."
       },
       {
         "id": 160,
@@ -1312,7 +1312,7 @@
         "id": 164,
         "sentence": "frie_dly",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/friendly.mp3",
         "answer": "n",
         "hint": "friendly: thân thiện"
       },
@@ -1375,7 +1375,7 @@
       {
         "id": 172,
         "sentence": "ba_htub",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bathtub.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "bathtub: bồn tắm"
@@ -1472,7 +1472,7 @@
         "id": 184,
         "sentence": "gol_fish",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/goldfish.mp3",
         "answer": "d",
         "hint": "goldfish: cá vàng"
       },
@@ -1519,7 +1519,7 @@
       {
         "id": 190,
         "sentence": "wr_ter",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/writer.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "writer: nhà văn"
@@ -1614,7 +1614,7 @@
       {
         "id": 201,
         "sentence": "_agoda",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/pagoda.png",
         "audioUrl": "",
         "answer": "p",
         "hint": "pagoda: chùa"
@@ -1623,7 +1623,7 @@
         "id": 202,
         "sentence": "b_ave",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/brave.mp3",
         "answer": "r",
         "hint": "brave: dũng cảm"
       },
@@ -1638,7 +1638,7 @@
       {
         "id": 204,
         "sentence": "_chool",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/school.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "school: trường học"
@@ -1726,7 +1726,7 @@
       {
         "id": 215,
         "sentence": "_ubber",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/rubber.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "rubber: cục tẩy"
@@ -1758,7 +1758,7 @@
       {
         "id": 219,
         "sentence": "_athroom",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bathroom.png",
         "audioUrl": "",
         "answer": "b",
         "hint": "bathroom: phòng tắm"
@@ -1782,7 +1782,7 @@
       {
         "id": 222,
         "sentence": "_halk",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/chalk.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "chalk: phấn"
@@ -1806,7 +1806,7 @@
       {
         "id": 225,
         "sentence": "bu_ld",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/build.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "build: xây"
@@ -1814,7 +1814,7 @@
       {
         "id": 226,
         "sentence": "cou_in",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cousin.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "cousin: anh/chị/em họ"
@@ -1854,7 +1854,7 @@
       {
         "id": 231,
         "sentence": "wa_ch",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/watch.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "watch: xem"
@@ -1910,7 +1910,7 @@
       {
         "id": 238,
         "sentence": "_ablet",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/tablet.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "tablet: máy tính bảng"
@@ -1950,7 +1950,7 @@
       {
         "id": 243,
         "sentence": "be_room",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bedroom.png",
         "audioUrl": "",
         "answer": "d",
         "hint": "bedroom: phòng ngủ"
@@ -1959,7 +1959,7 @@
         "id": 244,
         "sentence": "pati_nt",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/patient.mp3",
         "answer": "e",
         "hint": "patient: kiên nhẫn"
       },
@@ -2006,7 +2006,7 @@
       {
         "id": 250,
         "sentence": "gor_lla",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/gorilla.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "gorilla: con khỉ đột"
@@ -2030,7 +2030,7 @@
       {
         "id": 253,
         "sentence": "_hark",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/shark.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "shark: cá mập"
@@ -2039,7 +2039,7 @@
         "id": 254,
         "sentence": "hone_t",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/honest.mp3",
         "answer": "s",
         "hint": "honest: trung thực"
       },
@@ -2054,7 +2054,7 @@
       {
         "id": 256,
         "sentence": "nep_ew",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/nephew.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "nephew: cháu trai"
@@ -2134,7 +2134,7 @@
       {
         "id": 266,
         "sentence": "av_cado",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/avocado.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "avocado: quả bơ"
@@ -2166,7 +2166,7 @@
       {
         "id": 270,
         "sentence": "draw_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/drawer.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "drawer: ngăn kéo"
@@ -2182,7 +2182,7 @@
       {
         "id": 272,
         "sentence": "or_nge",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/orange.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "orange: quả cam"
@@ -2230,7 +2230,7 @@
       {
         "id": 278,
         "sentence": "moun_ain",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mountain.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "mountain: núi"
@@ -2246,7 +2246,7 @@
       {
         "id": 280,
         "sentence": "ca_endar",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/calendar.png",
         "audioUrl": "",
         "answer": "l",
         "hint": "calendar: tờ lịch"
@@ -2278,7 +2278,7 @@
       {
         "id": 284,
         "sentence": "v_olin",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/violin.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "violin: đàn vi-ô-lông"
@@ -2302,7 +2302,7 @@
       {
         "id": 287,
         "sentence": "st_ol",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/stool.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "stool: ghế đẩu"
@@ -2350,7 +2350,7 @@
       {
         "id": 293,
         "sentence": "s_apler",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/stapler.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "stapler: cái dập ghim"
@@ -2391,7 +2391,7 @@
         "id": 298,
         "sentence": "_njoy",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/enjoy.mp3",
         "answer": "e",
         "hint": "enjoy: thích thú"
       },
@@ -2399,14 +2399,14 @@
         "id": 299,
         "sentence": "acti_e",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/active.mp3",
         "answer": "v",
         "hint": "active: năng động"
       },
       {
         "id": 300,
         "sentence": "_yclo",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cyclo.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "cyclo: xích lô"
@@ -2447,7 +2447,7 @@
         "id": 305,
         "sentence": "_onely",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/lonely.mp3",
         "answer": "l",
         "hint": "lonely: cô đơn"
       },
@@ -2462,7 +2462,7 @@
       {
         "id": 307,
         "sentence": "d_ctor",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/doctor.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "doctor: bác sĩ"
@@ -2478,7 +2478,7 @@
       {
         "id": 309,
         "sentence": "mon_ey",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/monkey.png",
         "audioUrl": "",
         "answer": "k",
         "hint": "monkey: con khỉ"
@@ -2574,7 +2574,7 @@
       {
         "id": 321,
         "sentence": "_usband",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/husband.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "husband: chồng"
@@ -2607,14 +2607,14 @@
         "id": 325,
         "sentence": "_xcited",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/excited.mp3",
         "answer": "e",
         "hint": "excited: hào hứng"
       },
       {
         "id": 326,
         "sentence": "jum_er",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/jumper.png",
         "audioUrl": "",
         "answer": "p",
         "hint": "jumper: áo len chui đầu"
@@ -2622,7 +2622,7 @@
       {
         "id": 327,
         "sentence": "_echanic",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mechanic.png",
         "audioUrl": "",
         "answer": "m",
         "hint": "mechanic: thợ sửa máy"
@@ -2702,7 +2702,7 @@
       {
         "id": 337,
         "sentence": "riv_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/river.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "river: sông"
@@ -2710,7 +2710,7 @@
       {
         "id": 338,
         "sentence": "d_nkey",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/donkey.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "donkey: con lừa"
@@ -2718,7 +2718,7 @@
       {
         "id": 339,
         "sentence": "_carf",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/scarf.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "scarf: khăn quàng cổ"
@@ -2742,7 +2742,7 @@
       {
         "id": 342,
         "sentence": "e_bow",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/elbow.png",
         "audioUrl": "",
         "answer": "l",
         "hint": "elbow: khuỷu tay"
@@ -2823,7 +2823,7 @@
         "id": 352,
         "sentence": "scar_d",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/scared.mp3",
         "answer": "e",
         "hint": "scared: sợ hãi"
       },
@@ -2894,7 +2894,7 @@
       {
         "id": 361,
         "sentence": "papa_a",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/papaya.png",
         "audioUrl": "",
         "answer": "y",
         "hint": "papaya: quả đu đủ"
@@ -2926,7 +2926,7 @@
       {
         "id": 365,
         "sentence": "_ookcase",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bookcase.png",
         "audioUrl": "",
         "answer": "b",
         "hint": "bookcase: giá sách"
@@ -2935,7 +2935,7 @@
         "id": 366,
         "sentence": "_tarfish",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/starfish.mp3",
         "answer": "s",
         "hint": "starfish: sao biển"
       },
@@ -2966,7 +2966,7 @@
       {
         "id": 370,
         "sentence": "g_rden",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/garden.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "garden: khu vườn"
@@ -2983,7 +2983,7 @@
         "id": 372,
         "sentence": "bri_g",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/bring.mp3",
         "answer": "n",
         "hint": "bring: mang đến"
       },
@@ -2999,7 +2999,7 @@
         "id": 374,
         "sentence": "_olite",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/polite.mp3",
         "answer": "p",
         "hint": "polite: lễ phép"
       },
@@ -3078,7 +3078,7 @@
       {
         "id": 384,
         "sentence": "_ainy",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/rainy.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "rainy: trời mưa"
@@ -3086,7 +3086,7 @@
       {
         "id": 385,
         "sentence": "f_otball",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/football.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "football: bóng đá"
@@ -3102,7 +3102,7 @@
       {
         "id": 387,
         "sentence": "_tomach",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/stomach.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "stomach: bụng"
@@ -3118,7 +3118,7 @@
       {
         "id": 389,
         "sentence": "_oilet",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/toilet.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "toilet: nhà vệ sinh"
@@ -3182,7 +3182,7 @@
       {
         "id": 397,
         "sentence": "pi_no",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/piano.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "piano: đàn pi-a-nô"
@@ -3190,7 +3190,7 @@
       {
         "id": 398,
         "sentence": "report_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/reporter.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "reporter: phóng viên"
@@ -3237,7 +3237,7 @@
       {
         "id": 403,
         "sentence": "ca_hier",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cashier.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "cashier: thu ngân"
@@ -3269,7 +3269,7 @@
       {
         "id": 407,
         "sentence": "par_ot",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/parrot.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "parrot: con vẹt"
@@ -3293,7 +3293,7 @@
       {
         "id": 410,
         "sentence": "_entist",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/dentist.png",
         "audioUrl": "",
         "answer": "d",
         "hint": "dentist: nha sĩ"
@@ -3309,7 +3309,7 @@
       {
         "id": 412,
         "sentence": "c_erry",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cherry.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "cherry: quả anh đào"
@@ -3333,7 +3333,7 @@
       {
         "id": 415,
         "sentence": "de_ert",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/desert.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "desert: sa mạc"
@@ -3341,7 +3341,7 @@
       {
         "id": 416,
         "sentence": "_pider",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/spider.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "spider: con nhện"
@@ -3357,7 +3357,7 @@
       {
         "id": 418,
         "sentence": "_nail",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/snail.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "snail: con ốc sên"
@@ -3365,7 +3365,7 @@
       {
         "id": 419,
         "sentence": "buf_alo",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/buffalo.png",
         "audioUrl": "",
         "answer": "f",
         "hint": "buffalo: con trâu"
@@ -3405,7 +3405,7 @@
       {
         "id": 424,
         "sentence": "_ucumber",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cucumber.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "cucumber: quả dưa chuột"
@@ -3445,7 +3445,7 @@
       {
         "id": 429,
         "sentence": "moth_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mother.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "mother: mẹ"
@@ -3461,7 +3461,7 @@
       {
         "id": 431,
         "sentence": "ru_by",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/rugby.png",
         "audioUrl": "",
         "answer": "g",
         "hint": "rugby: bóng bầu dục"
@@ -3477,7 +3477,7 @@
       {
         "id": 433,
         "sentence": "farm_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/farmer.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "farmer: nông dân"
@@ -3501,7 +3501,7 @@
       {
         "id": 436,
         "sentence": "g_ape",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/grape.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "grape: quả nho"
@@ -3566,7 +3566,7 @@
         "id": 444,
         "sentence": "nerv_us",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/nervous.mp3",
         "answer": "o",
         "hint": "nervous: hồi hộp"
       },
@@ -3589,7 +3589,7 @@
       {
         "id": 447,
         "sentence": "_pple",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/apple.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "apple: quả táo"
@@ -3621,7 +3621,7 @@
       {
         "id": 451,
         "sentence": "daught_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/daughter.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "daughter: con gái"
@@ -3646,14 +3646,14 @@
         "id": 454,
         "sentence": "q_iet",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quiet.mp3",
         "answer": "u",
         "hint": "quiet: trầm lặng"
       },
       {
         "id": 455,
         "sentence": "ban_na",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/banana.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "banana: quả chuối"
@@ -3677,7 +3677,7 @@
       {
         "id": 458,
         "sentence": "_wins",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/twins.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "twins: cặp song sinh"
@@ -3685,7 +3685,7 @@
       {
         "id": 459,
         "sentence": "_eafood",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/seafood.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "seafood: hải sản"
@@ -3701,7 +3701,7 @@
       {
         "id": 461,
         "sentence": "_rums",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/drums.png",
         "audioUrl": "",
         "answer": "d",
         "hint": "drums: trống"
@@ -3709,7 +3709,7 @@
       {
         "id": 462,
         "sentence": "cr_yon",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/crayon.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "crayon: bút sáp màu"
@@ -3773,7 +3773,7 @@
       {
         "id": 470,
         "sentence": "th_mb",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/thumb.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "thumb: ngón tay cái"
@@ -3868,11 +3868,11 @@
       },
       {
         "id": 482,
-        "sentence": "My father cooks dinner after _ _ _ _ _ _.",
+        "sentence": "My father is _ _ _ _ _ _ _ _ TV in the living room.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myfathercooksdinnerafterschool.mp3",
-        "answer": "school",
-        "hint": "My father cooks dinner after school: Bố mình nấu bữa tối sau giờ học."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myfatheriswatchingtvinthelivingroom.mp3",
+        "answer": "watching",
+        "hint": "My father is watching TV in the living room: Bố mình đang xem ti vi trong phòng khách."
       },
       {
         "id": 483,
@@ -3893,7 +3893,7 @@
       {
         "id": 485,
         "sentence": "_horts",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/shorts.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "shorts: quần soóc"
@@ -3973,7 +3973,7 @@
       {
         "id": 495,
         "sentence": "_houlder",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/shoulder.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "shoulder: vai"
@@ -3982,7 +3982,7 @@
         "id": 496,
         "sentence": "v_sit",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/visit.mp3",
         "answer": "i",
         "hint": "visit: thăm"
       },
@@ -4077,7 +4077,7 @@
       {
         "id": 508,
         "sentence": "driv_r",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/driver.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "driver: tài xế"
@@ -4108,11 +4108,11 @@
       },
       {
         "id": 512,
-        "sentence": "My aunt climbs trees _ _ _ _ _ evening.",
+        "sentence": "Mary plays volleyball _ _ _ _ _ evening.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myauntclimbstreeseveryevening.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/maryplaysvolleyballeveryevening.mp3",
         "answer": "every",
-        "hint": "My aunt climbs trees every evening: Cô mình trèo cây mỗi tối."
+        "hint": "Mary plays volleyball every evening: Mary chơi bóng chuyền mỗi tối."
       },
       {
         "id": 513,
@@ -4125,7 +4125,7 @@
       {
         "id": 514,
         "sentence": "ae_obics",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/aerobics.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "aerobics: thể dục nhịp điệu"
@@ -4133,7 +4133,7 @@
       {
         "id": 515,
         "sentence": "s_iing",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/skiing.png",
         "audioUrl": "",
         "answer": "k",
         "hint": "skiing: trượt tuyết"
@@ -4157,7 +4157,7 @@
       {
         "id": 518,
         "sentence": "_ettuce",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/lettuce.png",
         "audioUrl": "",
         "answer": "l",
         "hint": "lettuce: rau xà lách"
@@ -4166,7 +4166,7 @@
         "id": 519,
         "sentence": "je_ns",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/jeans.mp3",
         "answer": "a",
         "hint": "jeans: quần bò"
       },
@@ -4189,7 +4189,7 @@
       {
         "id": 522,
         "sentence": "y_ghurt",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/yoghurt.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "yoghurt: sữa chua"
@@ -4197,7 +4197,7 @@
       {
         "id": 523,
         "sentence": "_uava",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/guava.png",
         "audioUrl": "",
         "answer": "g",
         "hint": "guava: quả ổi"
@@ -4214,14 +4214,14 @@
         "id": 525,
         "sentence": "_ungry",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hungry.mp3",
         "answer": "h",
         "hint": "hungry: đói"
       },
       {
         "id": 526,
         "sentence": "trump_t",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/trumpet.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "trumpet: kèn trompet"
@@ -4229,7 +4229,7 @@
       {
         "id": 527,
         "sentence": "_ampsite",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/campsite.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "campsite: khu cắm trại"
@@ -4237,7 +4237,7 @@
       {
         "id": 528,
         "sentence": "r_nning",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/running.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "running: chạy bộ"
@@ -4262,7 +4262,7 @@
         "id": 531,
         "sentence": "le_rn",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/learn.mp3",
         "answer": "a",
         "hint": "learn: học"
       },
@@ -4301,7 +4301,7 @@
       {
         "id": 536,
         "sentence": "s_arrow",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/sparrow.png",
         "audioUrl": "",
         "answer": "p",
         "hint": "sparrow: chim sẻ"
@@ -4365,7 +4365,7 @@
       {
         "id": 544,
         "sentence": "c_conut",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/coconut.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "coconut: quả dừa"
@@ -4421,7 +4421,7 @@
       {
         "id": 551,
         "sentence": "pe_cock",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/peacock.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "peacock: con công"
@@ -4453,7 +4453,7 @@
       {
         "id": 555,
         "sentence": "rh_no",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/rhino.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "rhino: con tê giác"
@@ -4469,7 +4469,7 @@
       {
         "id": 557,
         "sentence": "nie_e",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/niece.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "niece: cháu gái"
@@ -4493,7 +4493,7 @@
       {
         "id": 560,
         "sentence": "jung_e",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/jungle.png",
         "audioUrl": "",
         "answer": "l",
         "hint": "jungle: rừng rậm"
@@ -4501,7 +4501,7 @@
       {
         "id": 561,
         "sentence": "tong_e",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/tongue.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "tongue: lưỡi"
@@ -4573,7 +4573,7 @@
       {
         "id": 570,
         "sentence": "too_h",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/tooth.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "tooth: răng"
@@ -4638,7 +4638,7 @@
         "id": 578,
         "sentence": "lon_an",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/longan.mp3",
         "answer": "g",
         "hint": "longan: quả nhãn"
       },
@@ -4717,7 +4717,7 @@
       {
         "id": 588,
         "sentence": "_loudy",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cloudy.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "cloudy: trời nhiều mây"
@@ -4805,7 +4805,7 @@
       {
         "id": 599,
         "sentence": "_lephant",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/elephant.png",
         "audioUrl": "",
         "answer": "e",
         "hint": "elephant: con voi"
@@ -4813,7 +4813,7 @@
       {
         "id": 600,
         "sentence": "bi_cuit",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/biscuit.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "biscuit: bánh quy"
@@ -5588,18 +5588,18 @@
       {
         "id": 696,
         "sentence": "grandfat_er",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/grandfather.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "grandfather: ông"
       },
       {
         "id": 697,
-        "sentence": "My grandfather wants to be a _ _ _ _ _ _ _.",
-        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherwantstobeapostman.png",
+        "sentence": "My grandfather is a _ _ _ _ _ _ _. He works at a post office.",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherisapostmanheworksatapostoffice.png",
         "audioUrl": "",
         "answer": "postman",
-        "hint": "My grandfather wants to be a postman: Ông mình muốn trở thành người đưa thư."
+        "hint": "My grandfather is a postman. He works at a post office: Ông mình là người đưa thư. Ông làm việc ở bưu điện."
       },
       {
         "id": 698,
@@ -5644,7 +5644,7 @@
       {
         "id": 703,
         "sentence": "high_ighter",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/highlighter.png",
         "audioUrl": "",
         "answer": "l",
         "hint": "highlighter: bút dạ quang"
@@ -5660,7 +5660,7 @@
       {
         "id": 705,
         "sentence": "bas_etball",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/basketball.png",
         "audioUrl": "",
         "answer": "k",
         "hint": "basketball: bóng rổ"
@@ -5828,7 +5828,7 @@
       {
         "id": 726,
         "sentence": "proje_tor",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/projector.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "projector: máy chiếu"
@@ -5844,7 +5844,7 @@
       {
         "id": 728,
         "sentence": "shar_ener",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/sharpener.png",
         "audioUrl": "",
         "answer": "p",
         "hint": "sharpener: cái gọt bút chì"
@@ -6004,7 +6004,7 @@
       {
         "id": 748,
         "sentence": "fisher_an",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/fisherman.png",
         "audioUrl": "",
         "answer": "m",
         "hint": "fisherman: ngư dân"
@@ -6028,7 +6028,7 @@
       {
         "id": 751,
         "sentence": "harm_nica",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/harmonica.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "harmonica: kèn ác-mô-ni-ca"
@@ -6164,7 +6164,7 @@
       {
         "id": 768,
         "sentence": "skateboar_ing",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/skateboarding.png",
         "audioUrl": "",
         "answer": "d",
         "hint": "skateboarding: trượt ván"
@@ -6180,7 +6180,7 @@
       {
         "id": 770,
         "sentence": "s_nglasses",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/sunglasses.png",
         "audioUrl": "",
         "answer": "u",
         "hint": "sunglasses: kính râm"
@@ -6275,11 +6275,11 @@
       },
       {
         "id": 782,
-        "sentence": "My _ _ _ _ _ _ _ _ _ _ _ has breakfast on Mondays.",
+        "sentence": "Hung has breakfast every _ _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandfatherhasbreakfastonmondays.mp3",
-        "answer": "grandfather",
-        "hint": "My grandfather has breakfast on Mondays: Ông mình ăn sáng vào các ngày thứ Hai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hunghasbreakfasteverymorning.mp3",
+        "answer": "morning",
+        "hint": "Hung has breakfast every morning: Hung ăn sáng mỗi sáng."
       },
       {
         "id": 783,
@@ -6434,11 +6434,11 @@
     "scenes": [
       {
         "id": 801,
-        "sentence": "My grandparents want to be _ _ _ _ _ _ officers.",
-        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mygrandparentswanttobepoliceofficers.png",
+        "sentence": "My cousin wants to be a _ _ _ _ _ _ _.",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mycousinwantstobeacashier.png",
         "audioUrl": "",
-        "answer": "police",
-        "hint": "My grandparents want to be police officers: Ông bà mình muốn trở thành cảnh sát."
+        "answer": "cashier",
+        "hint": "My cousin wants to be a cashier: Em họ mình muốn trở thành thu ngân."
       },
       {
         "id": 802,
@@ -6476,17 +6476,17 @@
         "id": 806,
         "sentence": "und_rground",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/underground.mp3",
         "answer": "e",
         "hint": "underground: tàu điện ngầm"
       },
       {
         "id": 807,
-        "sentence": "My mother _ _ _ _ _ _ _ cartoons after school.",
+        "sentence": "My mother is _ _ _ _ _ _ _ _ TV in the living room.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mymotherwatchescartoonsafterschool.mp3",
-        "answer": "watches",
-        "hint": "My mother watches cartoons after school: Mẹ mình xem phim hoạt hình sau giờ học."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mymotheriswatchingtvinthelivingroom.mp3",
+        "answer": "watching",
+        "hint": "My mother is watching TV in the living room: Mẹ mình đang xem ti vi trong phòng khách."
       },
       {
         "id": 808,
@@ -6539,7 +6539,7 @@
       {
         "id": 814,
         "sentence": "taekwon_o",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/taekwondo.png",
         "audioUrl": "",
         "answer": "d",
         "hint": "taekwondo: võ tae-kwon-do"
@@ -6682,11 +6682,11 @@
       },
       {
         "id": 832,
-        "sentence": "My _ _ _ _ _ _ _ _ _ _ _ wants to be a police officer.",
-        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherwantstobeapoliceofficer.png",
+        "sentence": "My _ _ _ _ _ _ _ _ _ _ _ is a police officer.",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mygrandfatherisapoliceofficer.png",
         "audioUrl": "",
         "answer": "grandfather",
-        "hint": "My grandfather wants to be a police officer: Ông mình muốn trở thành cảnh sát."
+        "hint": "My grandfather is a police officer: Ông mình là cảnh sát."
       },
       {
         "id": 833,
@@ -6810,11 +6810,11 @@
       },
       {
         "id": 848,
-        "sentence": "Tom and Hoa have _ _ _ _ _ _ _ _ _ on Mondays.",
+        "sentence": "Hung has _ _ _ _ _ _ _ _ _ every morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/tomandhoahavebreakfastonmondays.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hunghasbreakfasteverymorning.mp3",
         "answer": "breakfast",
-        "hint": "Tom and Hoa have breakfast on Mondays: Tom và Hoa ăn sáng vào các ngày thứ Hai."
+        "hint": "Hung has breakfast every morning: Hung ăn sáng mỗi sáng."
       },
       {
         "id": 849,
@@ -6947,7 +6947,7 @@
       {
         "id": 865,
         "sentence": "p_otographer",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/photographer.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "photographer: nhiếp ảnh gia"
@@ -7203,7 +7203,7 @@
       {
         "id": 897,
         "sentence": "m_torbike",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/motorbike.png",
         "audioUrl": "",
         "answer": "o",
         "hint": "motorbike: xe máy"
@@ -7380,7 +7380,7 @@
         "id": 919,
         "sentence": "talka_ive",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/talkative.mp3",
         "answer": "t",
         "hint": "talkative: nói nhiều"
       },
@@ -7498,11 +7498,11 @@
       },
       {
         "id": 934,
-        "sentence": "What's the matter? - I have _ _ _ _ _.",
+        "sentence": "I have a _ _ _ _ _ _ _ _. I should take a rest.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/whatsthematter-ihavefever.mp3",
-        "answer": "fever",
-        "hint": "What's the matter? - I have fever: Bạn bị làm sao vậy? - Mình bị sốt."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ihaveaheadacheishouldtakearest.mp3",
+        "answer": "headache",
+        "hint": "I have a headache. I should take a rest: Mình bị đau đầu. Mình nên nghỉ ngơi."
       },
       {
         "id": 935,
@@ -7763,7 +7763,7 @@
       {
         "id": 967,
         "sentence": "gymnas_ics",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/gymnastics.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "gymnastics: thể dục dụng cụ"
@@ -7915,7 +7915,7 @@
       {
         "id": 986,
         "sentence": "chocola_e",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/chocolate.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "chocolate: sô-cô-la"
@@ -8107,7 +8107,7 @@
         "id": 1009,
         "sentence": "par_nts",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/parents.mp3",
         "answer": "e",
         "hint": "parents: bố mẹ"
       },
@@ -8226,7 +8226,7 @@
       {
         "id": 1024,
         "sentence": "fi_efighter",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/firefighter.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "firefighter: lính cứu hỏa"
@@ -8346,7 +8346,7 @@
       {
         "id": 1039,
         "sentence": "libra_ian",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/librarian.png",
         "audioUrl": "",
         "answer": "r",
         "hint": "librarian: thủ thư"
@@ -8418,7 +8418,7 @@
       {
         "id": 1048,
         "sentence": "c_icken",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/chicken.png",
         "audioUrl": "",
         "answer": "h",
         "hint": "chicken: con gà"
@@ -8795,7 +8795,7 @@
         "id": 1095,
         "sentence": "sur_rised",
         "imageUrl": "",
-        "audioUrl": "",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/surprised.mp3",
         "answer": "p",
         "hint": "surprised: ngạc nhiên"
       },
@@ -8946,7 +8946,7 @@
       {
         "id": 1114,
         "sentence": "scienti_t",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/scientist.png",
         "audioUrl": "",
         "answer": "s",
         "hint": "scientist: nhà khoa học"
@@ -9106,7 +9106,7 @@
       {
         "id": 1134,
         "sentence": "pharma_ist",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/pharmacist.png",
         "audioUrl": "",
         "answer": "c",
         "hint": "pharmacist: dược sĩ"
@@ -9234,7 +9234,7 @@
       {
         "id": 1150,
         "sentence": "pa_ntbrush",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/paintbrush.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "paintbrush: cọ vẽ"
@@ -9274,7 +9274,7 @@
       {
         "id": 1155,
         "sentence": "wa_ermelon",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/watermelon.png",
         "audioUrl": "",
         "answer": "t",
         "hint": "watermelon: quả dưa hấu"
@@ -9346,7 +9346,7 @@
       {
         "id": 1164,
         "sentence": "dumpl_ngs",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/dumplings.png",
         "audioUrl": "",
         "answer": "i",
         "hint": "dumplings: bánh bao / sủi cảo"
@@ -9402,7 +9402,7 @@
       {
         "id": 1171,
         "sentence": "xylopho_e",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/xylophone.png",
         "audioUrl": "",
         "answer": "n",
         "hint": "xylophone: đàn mộc cầm"
@@ -9618,7 +9618,7 @@
       {
         "id": 1198,
         "sentence": "waterf_ll",
-        "imageUrl": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/waterfall.png",
         "audioUrl": "",
         "answer": "a",
         "hint": "waterfall: thác nước"
@@ -12407,11 +12407,11 @@
       },
       {
         "id": 1545,
-        "sentence": "We _ _ _ up yesterday.",
+        "sentence": "We _ _ _ _ _ _ _ TV yesterday morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wegotupyesterday.mp3",
-        "answer": "got",
-        "hint": "We got up yesterday: Chúng mình thức dậy hôm qua."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wewatchedtvyesterdaymorning.mp3",
+        "answer": "watched",
+        "hint": "We watched TV yesterday morning: Chúng mình xem ti vi sáng hôm qua."
       },
       {
         "id": 1546,
@@ -12567,11 +12567,11 @@
       },
       {
         "id": 1565,
-        "sentence": "Jenny _ _ _ _  _ _ bed yesterday.",
+        "sentence": "Jenny _ _ _ _ _ _ _ Maths yesterday morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/jennywenttobedyesterday.mp3",
-        "answer": "went, to",
-        "hint": "Jenny went to bed yesterday: Jenny đi ngủ hôm qua."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/jennystudiedmathsyesterdaymorning.mp3",
+        "answer": "studied",
+        "hint": "Jenny studied Maths yesterday morning: Jenny học Toán sáng hôm qua."
       },
       {
         "id": 1566,
@@ -12783,11 +12783,11 @@
       },
       {
         "id": 1592,
-        "sentence": "David will go to _ _ _  _ _ _ _ _ _ _ _.",
+        "sentence": "David will do morning _ _ _ _ _ _ _ _ tomorrow.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/davidwillgotobedtomorrow.mp3",
-        "answer": "bed, tomorrow",
-        "hint": "David will go to bed tomorrow: David sẽ đi ngủ ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/davidwilldomorningexercisetomorrow.mp3",
+        "answer": "exercise",
+        "hint": "David will do morning exercise tomorrow: David sẽ tập thể dục buổi sáng ngày mai."
       },
       {
         "id": 1593,
@@ -12918,19 +12918,19 @@
       },
       {
         "id": 1608,
-        "sentence": "We will _ _ _ some bread next summer.",
+        "sentence": "He will _ _ _ some bread tonight.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/wewillbuysomebreadnextsummer.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/hewillbuysomebreadtonight.mp3",
         "answer": "buy",
-        "hint": "We will buy some bread next summer: Chúng mình sẽ mua bánh mì mùa hè năm sau."
+        "hint": "He will buy some bread tonight: Cậu ấy sẽ mua bánh mì tối nay."
       },
       {
         "id": 1609,
-        "sentence": "Quan got up _ _ _ _ _ _ _ _ _.",
+        "sentence": "Quan read books last _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quangotupyesterday.mp3",
-        "answer": "yesterday",
-        "hint": "Quan got up yesterday: Quan thức dậy hôm qua."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quanreadbookslastsunday.mp3",
+        "answer": "Sunday",
+        "hint": "Quan read books last Sunday: Quan đọc sách Chủ nhật tuần trước."
       },
       {
         "id": 1610,
@@ -13182,11 +13182,11 @@
       },
       {
         "id": 1641,
-        "sentence": "Nick will _ _ _  _ _ tomorrow.",
+        "sentence": "Nick and Hung will _ _ _ _ _ _ by plane next Sunday.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/nickwillgetuptomorrow.mp3",
-        "answer": "get, up",
-        "hint": "Nick will get up tomorrow: Nick sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/nickandhungwilltravelbyplanenextsunday.mp3",
+        "answer": "travel",
+        "hint": "Nick and Hung will travel by plane next Sunday: Nick và Hung sẽ đi du lịch bằng máy bay Chủ nhật tuần sau."
       },
       {
         "id": 1642,
@@ -14677,11 +14677,11 @@
       },
       {
         "id": 1827,
-        "sentence": "My grandmother _ _ _  _ _ _ _ _ _ _ _ last Sunday.",
+        "sentence": "My grandmother played _ _ _ _ _ _ _ _ _ _ last Sunday.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherdidhomeworklastsunday.mp3",
-        "answer": "did, homework",
-        "hint": "My grandmother did homework last Sunday: Bà mình làm bài tập về nhà Chủ nhật tuần trước."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherplayedvolleyballlastsunday.mp3",
+        "answer": "volleyball",
+        "hint": "My grandmother played volleyball last Sunday: Bà mình chơi bóng chuyền Chủ nhật tuần trước."
       },
       {
         "id": 1828,
@@ -15109,11 +15109,11 @@
       },
       {
         "id": 1881,
-        "sentence": "She will _ _ _  _ _  _ _ _ _ _ _ _ _.",
+        "sentence": "She will learn _ _ _ _ _ _ _ tomorrow morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewillgetuptomorrow.mp3",
-        "answer": "get, up, tomorrow",
-        "hint": "She will get up tomorrow: Cô ấy sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/shewilllearnenglishtomorrowmorning.mp3",
+        "answer": "English",
+        "hint": "She will learn English tomorrow morning: Cô ấy sẽ học tiếng Anh sáng mai."
       },
       {
         "id": 1882,
@@ -15141,11 +15141,11 @@
       },
       {
         "id": 1885,
-        "sentence": "Quan will go _ _  _ _ _ tomorrow.",
+        "sentence": "Quan will travel by plane tomorrow _ _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quanwillgotobedtomorrow.mp3",
-        "answer": "to, bed",
-        "hint": "Quan will go to bed tomorrow: Quan sẽ đi ngủ ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quanwilltravelbyplanetomorrowmorning.mp3",
+        "answer": "morning",
+        "hint": "Quan will travel by plane tomorrow morning: Quan sẽ đi du lịch bằng máy bay sáng mai."
       },
       {
         "id": 1886,
@@ -15165,11 +15165,11 @@
       },
       {
         "id": 1888,
-        "sentence": "My grandmother will do _ _ _ _ _ _ _ _  _ _ _ _ _ _ _ _ morning.",
+        "sentence": "My grandmother will play table _ _ _ _ _ _ tomorrow morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherwilldohomeworktomorrowmorning.mp3",
-        "answer": "homework, tomorrow",
-        "hint": "My grandmother will do homework tomorrow morning: Bà mình sẽ làm bài tập về nhà sáng mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandmotherwillplaytabletennistomorrowmorning.mp3",
+        "answer": "tennis",
+        "hint": "My grandmother will play table tennis tomorrow morning: Bà mình sẽ chơi bóng bàn sáng mai."
       },
       {
         "id": 1889,
@@ -15933,11 +15933,11 @@
       },
       {
         "id": 1984,
-        "sentence": "My father _ _ _ _  _ _ to bed tomorrow.",
+        "sentence": "My father will watch _ _ _ _ _ _ _ _ tomorrow morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myfatherwillgotobedtomorrow.mp3",
-        "answer": "will, go",
-        "hint": "My father will go to bed tomorrow: Bố mình sẽ đi ngủ ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myfatherwillwatchcartoonstomorrowmorning.mp3",
+        "answer": "cartoons",
+        "hint": "My father will watch cartoons tomorrow morning: Bố mình sẽ xem phim hoạt hình sáng mai."
       },
       {
         "id": 1985,
@@ -15965,11 +15965,11 @@
       },
       {
         "id": 1988,
-        "sentence": "Quan will get _ _  _ _ _ _ _ _ _ _.",
+        "sentence": "Quan will travel by plane tomorrow _ _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quanwillgetuptomorrow.mp3",
-        "answer": "up, tomorrow",
-        "hint": "Quan will get up tomorrow: Quan sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/quanwilltravelbyplanetomorrowmorning.mp3",
+        "answer": "morning",
+        "hint": "Quan will travel by plane tomorrow morning: Quan sẽ đi du lịch bằng máy bay sáng mai."
       },
       {
         "id": 1989,
@@ -16164,11 +16164,11 @@
       },
       {
         "id": 2012,
-        "sentence": "Rosy and Minh _ _ _ _  _ _ _ up tomorrow.",
+        "sentence": "Minh will skip rope next _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/rosyandminhwillgetuptomorrow.mp3",
-        "answer": "will, get",
-        "hint": "Rosy and Minh will get up tomorrow: Rosy và Minh sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/minhwillskipropenextsunday.mp3",
+        "answer": "Sunday",
+        "hint": "Minh will skip rope next Sunday: Minh sẽ nhảy dây Chủ nhật tuần sau."
       },
       {
         "id": 2013,
@@ -16300,11 +16300,11 @@
       },
       {
         "id": 2029,
-        "sentence": "My sister will _ _ _  _ _ tomorrow.",
+        "sentence": "My _ _ _ _ _ _ _ will dance next week.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mysisterwillgetuptomorrow.mp3",
-        "answer": "get, up",
-        "hint": "My sister will get up tomorrow: Chị gái mình sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mybrotherwilldancenextweek.mp3",
+        "answer": "brother",
+        "hint": "My brother will dance next week: Anh trai mình sẽ nhảy múa tuần sau."
       },
       {
         "id": 2030,
@@ -16604,11 +16604,11 @@
       },
       {
         "id": 2067,
-        "sentence": "My mother _ _ _ _ go to bed tomorrow.",
+        "sentence": "My mother _ _ _ _ clean the floor tomorrow morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mymotherwillgotobedtomorrow.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mymotherwillcleanthefloortomorrowmorning.mp3",
         "answer": "will",
-        "hint": "My mother will go to bed tomorrow: Mẹ mình sẽ đi ngủ ngày mai."
+        "hint": "My mother will clean the floor tomorrow morning: Mẹ mình sẽ lau nhà sáng mai."
       },
       {
         "id": 2068,
@@ -17084,11 +17084,11 @@
       },
       {
         "id": 2127,
-        "sentence": "Long got _ _  _ _ _ _ _ _ _ _ _.",
+        "sentence": "Long and Bill _ _ _ _ _ _ chess last night.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/longgotupyesterday.mp3",
-        "answer": "up, yesterday",
-        "hint": "Long got up yesterday: Long thức dậy hôm qua."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/longandbillplayedchesslastnight.mp3",
+        "answer": "played",
+        "hint": "Long and Bill played chess last night: Long và Bill chơi cờ vua tối qua."
       },
       {
         "id": 2128,
@@ -17388,11 +17388,11 @@
       },
       {
         "id": 2165,
-        "sentence": "Anna bought _ _ _ _  _ _ _ _ _ last summer.",
+        "sentence": "My grandfather bought _ _ _ _  _ _ _ _ _ last Sunday.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/annaboughtsomebreadlastsummer.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/mygrandfatherboughtsomebreadlastsunday.mp3",
         "answer": "some, bread",
-        "hint": "Anna bought some bread last summer: Anna mua bánh mì mùa hè năm ngoái."
+        "hint": "My grandfather bought some bread last Sunday: Ông mình mua bánh mì Chủ nhật tuần trước."
       },
       {
         "id": 2166,
@@ -17452,11 +17452,11 @@
       },
       {
         "id": 2173,
-        "sentence": "I _ _ _ _  _ _  _ _ _ yesterday.",
+        "sentence": "I _ _ _ _ _ _ table tennis last night.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/iwenttobedyesterday.mp3",
-        "answer": "went, to, bed",
-        "hint": "I went to bed yesterday: Mình đi ngủ hôm qua."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/iplayedtabletennislastnight.mp3",
+        "answer": "played",
+        "hint": "I played table tennis last night: Mình chơi bóng bàn tối qua."
       },
       {
         "id": 2174,
@@ -17660,11 +17660,11 @@
       },
       {
         "id": 2199,
-        "sentence": "Jenny will _ _  _ _  _ _ _ tomorrow.",
+        "sentence": "Jenny and Tim will have _ _ _ _ _ _ _ _ _ tomorrow morning.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/jennywillgotobedtomorrow.mp3",
-        "answer": "go, to, bed",
-        "hint": "Jenny will go to bed tomorrow: Jenny sẽ đi ngủ ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/jennyandtimwillhavebreakfasttomorrowmorning.mp3",
+        "answer": "breakfast",
+        "hint": "Jenny and Tim will have breakfast tomorrow morning: Jenny và Tim sẽ ăn sáng sáng mai."
       },
       {
         "id": 2200,
@@ -18219,11 +18219,11 @@
       },
       {
         "id": 2268,
-        "sentence": "Sue will _ _ _  _ _ tomorrow.",
+        "sentence": "Sue and Nick will catch fish _ _ _ _ _ _ _.",
         "imageUrl": "",
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/suewillgetuptomorrow.mp3",
-        "answer": "get, up",
-        "hint": "Sue will get up tomorrow: Sue sẽ thức dậy ngày mai."
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/sueandnickwillcatchfishtonight.mp3",
+        "answer": "tonight",
+        "hint": "Sue and Nick will catch fish tonight: Sue và Nick sẽ bắt cá tối nay."
       },
       {
         "id": 2269,

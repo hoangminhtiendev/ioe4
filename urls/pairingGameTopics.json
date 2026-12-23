@@ -632,15 +632,15 @@
             "vi": "nước"
           },
           {
-            "en": "cola",
-            "vi": "nước cô-la"
+            "en": "doctor",
+            "vi": "bác sĩ"
           },
           {
-            "en": "lemonade",
-            "vi": "nước chanh"
+            "en": "supermarket",
+            "vi": "siêu thị"
           }
         ],
-        "hint": "chips - khoai tây chiên\nwater - nước\ncola - nước cô-la\nlemonade - nước chanh"
+        "hint": "chips - khoai tây chiên\nwater - nước\ndoctor - bác sĩ\nsupermarket - siêu thị"
       },
       {
         "id": 30,
@@ -1002,8 +1002,8 @@
             "vi": "hạt đậu"
           },
           {
-            "en": "pea",
-            "vi": "hạt đậu Hà Lan"
+            "en": "clever",
+            "vi": "thông minh"
           },
           {
             "en": "longan",
@@ -1014,7 +1014,7 @@
             "vi": "tỏi"
           }
         ],
-        "hint": "bean - hạt đậu\npea - hạt đậu Hà Lan\nlongan - quả nhãn\ngarlic - tỏi"
+        "hint": "bean - hạt đậu\nclever - thông minh\nlongan - quả nhãn\ngarlic - tỏi"
       },
       {
         "id": 47,
@@ -1186,11 +1186,11 @@
             "vi": "răng"
           },
           {
-            "en": "thumb",
-            "vi": "ngón tay cái"
+            "en": "egg",
+            "vi": "trứng"
           }
         ],
-        "hint": "finger - ngón tay\nback - lưng\ntooth - răng\nthumb - ngón tay cái"
+        "hint": "finger - ngón tay\nback - lưng\ntooth - răng\negg - trứng"
       },
       {
         "id": 55,
@@ -1868,11 +1868,11 @@
             "vi": "áo len"
           },
           {
-            "en": "T-shirt",
-            "vi": "áo phông"
+            "en": "jump",
+            "vi": "nhảy"
           }
         ],
-        "hint": "sneakers - giày thể thao\nshirt - áo sơ mi\nsweater - áo len\nT-shirt - áo phông"
+        "hint": "sneakers - giày thể thao\nshirt - áo sơ mi\nsweater - áo len\njump - nhảy"
       },
       {
         "id": 86,
@@ -1978,11 +1978,11 @@
             "vi": "hạt đậu"
           },
           {
-            "en": "pea",
-            "vi": "hạt đậu Hà Lan"
+            "en": "chips",
+            "vi": "khoai tây chiên"
           }
         ],
-        "hint": "pear - quả lê\npapaya - quả đu đủ\nbean - hạt đậu\npea - hạt đậu Hà Lan"
+        "hint": "pear - quả lê\npapaya - quả đu đủ\nbean - hạt đậu\nchips - khoai tây chiên"
       },
       {
         "id": 91,
@@ -2916,8 +2916,8 @@
             "vi": "buồn"
           },
           {
-            "en": "upset",
-            "vi": "buồn bực"
+            "en": "chicken",
+            "vi": "thịt gà"
           },
           {
             "en": "angry",
@@ -2928,7 +2928,7 @@
             "vi": "tự hào"
           }
         ],
-        "hint": "sad - buồn\nupset - buồn bực\nangry - tức giận\nproud - tự hào"
+        "hint": "sad - buồn\nchicken - thịt gà\nangry - tức giận\nproud - tự hào"
       },
       {
         "id": 134,
@@ -3206,15 +3206,15 @@
             "vi": "sữa chua"
           },
           {
-            "en": "milk",
-            "vi": "sữa"
+            "en": "penguin",
+            "vi": "chim cánh cụt"
           },
           {
             "en": "tofu",
             "vi": "đậu phụ"
           }
         ],
-        "hint": "popcorn - bỏng ngô\nyoghurt - sữa chua\nmilk - sữa\ntofu - đậu phụ"
+        "hint": "popcorn - bỏng ngô\nyoghurt - sữa chua\npenguin - chim cánh cụt\ntofu - đậu phụ"
       },
       {
         "id": 147,
@@ -3360,15 +3360,15 @@
             "vi": "áo khoác"
           },
           {
-            "en": "hat",
-            "vi": "mũ"
+            "en": "sandwich",
+            "vi": "bánh mì kẹp"
           },
           {
             "en": "trousers",
             "vi": "quần dài"
           }
         ],
-        "hint": "cap - mũ lưỡi trai\njacket - áo khoác\nhat - mũ\ntrousers - quần dài"
+        "hint": "cap - mũ lưỡi trai\njacket - áo khoác\nsandwich - bánh mì kẹp\ntrousers - quần dài"
       },
       {
         "id": 154,
@@ -3885,7 +3885,7 @@
           },
           {
             "en": "cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "stop",
@@ -3896,7 +3896,7 @@
             "vi": "bút dạ"
           }
         ],
-        "hint": "rubber - cục tẩy\ncinderella - Cô bé Lọ Lem\nstop - dừng\nmarker - bút dạ"
+        "hint": "rubber - cục tẩy\ncinderella - Bé gái Lọ Lem\nstop - dừng\nmarker - bút dạ"
       },
       {
         "id": 178,
@@ -6403,15 +6403,15 @@
             "vi": "sáo dọc"
           },
           {
-            "en": "flute",
-            "vi": "sáo"
+            "en": "bored",
+            "vi": "chán"
           },
           {
             "en": "saxophone",
             "vi": "kèn sắc-xô-phôn"
           }
         ],
-        "hint": "drums - trống\nrecorder - sáo dọc\nflute - sáo\nsaxophone - kèn sắc-xô-phôn"
+        "hint": "drums - trống\nrecorder - sáo dọc\nbored - chán\nsaxophone - kèn sắc-xô-phôn"
       },
       {
         "id": 292,
@@ -6561,11 +6561,11 @@
             "vi": "khuôn mặt"
           },
           {
-            "en": "finger",
-            "vi": "ngón tay"
+            "en": "sailing",
+            "vi": "đua thuyền buồm"
           }
         ],
-        "hint": "thumb - ngón tay cái\nelbow - khuỷu tay\nface - khuôn mặt\nfinger - ngón tay"
+        "hint": "thumb - ngón tay cái\nelbow - khuỷu tay\nface - khuôn mặt\nsailing - đua thuyền buồm"
       },
       {
         "id": 299,
@@ -6649,11 +6649,11 @@
             "vi": "kính râm"
           },
           {
-            "en": "sweater",
-            "vi": "áo len"
+            "en": "hippos",
+            "vi": "những con hà mã"
           }
         ],
-        "hint": "hoodie - áo có mũ trùm\njumper - áo len chui đầu\nsunglasses - kính râm\nsweater - áo len"
+        "hint": "hoodie - áo có mũ trùm\njumper - áo len chui đầu\nsunglasses - kính râm\nhippos - những con hà mã"
       },
       {
         "id": 303,
@@ -6949,8 +6949,8 @@
             "vi": "buồn ngủ"
           },
           {
-            "en": "sad",
-            "vi": "buồn"
+            "en": "running",
+            "vi": "chạy bộ"
           },
           {
             "en": "worried",
@@ -6961,7 +6961,7 @@
             "vi": "đói"
           }
         ],
-        "hint": "sleepy - buồn ngủ\nsad - buồn\nworried - lo lắng\nhungry - đói"
+        "hint": "sleepy - buồn ngủ\nrunning - chạy bộ\nworried - lo lắng\nhungry - đói"
       },
       {
         "id": 317,
@@ -8365,11 +8365,11 @@
             "vi": "bánh mì"
           },
           {
-            "en": "sandwich",
-            "vi": "bánh mì kẹp"
+            "en": "fifth",
+            "vi": "thứ năm"
           }
         ],
-        "hint": "pork - thịt lợn\nmilkshake - sữa lắc\nbread - bánh mì\nsandwich - bánh mì kẹp"
+        "hint": "pork - thịt lợn\nmilkshake - sữa lắc\nbread - bánh mì\nfifth - thứ năm"
       },
       {
         "id": 381,
@@ -8673,11 +8673,11 @@
             "vi": "quả chanh"
           },
           {
-            "en": "lime",
-            "vi": "quả chanh xanh"
+            "en": "Maths",
+            "vi": "môn Toán"
           }
         ],
-        "hint": "cherry - quả anh đào\ncarrot - củ cà rốt\nlemon - quả chanh\nlime - quả chanh xanh"
+        "hint": "cherry - quả anh đào\ncarrot - củ cà rốt\nlemon - quả chanh\nMaths - môn Toán"
       },
       {
         "id": 395,
@@ -9868,11 +9868,11 @@
             "vi": "tim"
           },
           {
-            "en": "knee",
-            "vi": "đầu gối"
+            "en": "ship",
+            "vi": "tàu thủy"
           }
         ],
-        "hint": "head - đầu\neyebrow - lông mày\nheart - tim\nknee - đầu gối"
+        "hint": "head - đầu\neyebrow - lông mày\nheart - tim\nship - tàu thủy"
       },
       {
         "id": 449,
@@ -9970,19 +9970,19 @@
             "vi": "mì"
           },
           {
-            "en": "bread",
-            "vi": "bánh mì"
+            "en": "ear",
+            "vi": "tai"
           },
           {
             "en": "tofu",
             "vi": "đậu phụ"
           },
           {
-            "en": "sandwich",
-            "vi": "bánh mì kẹp"
+            "en": "starfish",
+            "vi": "sao biển"
           }
         ],
-        "hint": "noodles - mì\nbread - bánh mì\ntofu - đậu phụ\nsandwich - bánh mì kẹp"
+        "hint": "noodles - mì\near - tai\ntofu - đậu phụ\nstarfish - sao biển"
       },
       {
         "id": 454,
@@ -10591,14 +10591,14 @@
           },
           {
             "en": "cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "balcony",
             "vi": "ban công"
           }
         ],
-        "hint": "paintbrush - cọ vẽ\nruler - cái thước kẻ\ncinderella - Cô bé Lọ Lem\nbalcony - ban công"
+        "hint": "paintbrush - cọ vẽ\nruler - cái thước kẻ\ncinderella - Bé gái Lọ Lem\nbalcony - ban công"
       },
       {
         "id": 482,
@@ -11584,11 +11584,11 @@
             "vi": "lướt sóng"
           },
           {
-            "en": "tennis",
-            "vi": "quần vợt"
+            "en": "hippo",
+            "vi": "con hà mã"
           }
         ],
-        "hint": "table tennis - bóng bàn\nbasketball - bóng rổ\nsurfing - lướt sóng\ntennis - quần vợt"
+        "hint": "table tennis - bóng bàn\nbasketball - bóng rổ\nsurfing - lướt sóng\nhippo - con hà mã"
       },
       {
         "id": 527,
@@ -11606,11 +11606,11 @@
             "vi": "ngón chân"
           },
           {
-            "en": "leg",
-            "vi": "chân"
+            "en": "generous",
+            "vi": "hào phóng"
           }
         ],
-        "hint": "back - lưng\nhead - đầu\ntoe - ngón chân\nleg - chân"
+        "hint": "back - lưng\nhead - đầu\ntoe - ngón chân\ngenerous - hào phóng"
       },
       {
         "id": 528,
@@ -12328,15 +12328,15 @@
             "vi": "bác sĩ thú y"
           },
           {
-            "en": "doctor",
-            "vi": "bác sĩ"
+            "en": "rice",
+            "vi": "cơm"
           },
           {
             "en": "zookeeper",
             "vi": "người trông coi sở thú"
           }
         ],
-        "hint": "postman - người đưa thư\nvet - bác sĩ thú y\ndoctor - bác sĩ\nzookeeper - người trông coi sở thú"
+        "hint": "postman - người đưa thư\nvet - bác sĩ thú y\nrice - cơm\nzookeeper - người trông coi sở thú"
       },
       {
         "id": 561,
@@ -12684,11 +12684,11 @@
             "vi": "áo mưa"
           },
           {
-            "en": "hat",
-            "vi": "mũ"
+            "en": "theatre",
+            "vi": "nhà hát"
           }
         ],
-        "hint": "cap - mũ lưỡi trai\nshirt - áo sơ mi\nraincoat - áo mưa\nhat - mũ"
+        "hint": "cap - mũ lưỡi trai\nshirt - áo sơ mi\nraincoat - áo mưa\ntheatre - nhà hát"
       },
       {
         "id": 577,
@@ -12790,15 +12790,15 @@
             "vi": "đồ bơi"
           },
           {
-            "en": "cap",
-            "vi": "mũ lưỡi trai"
+            "en": "nose",
+            "vi": "mũi"
           },
           {
             "en": "trousers",
             "vi": "quần dài"
           }
         ],
-        "hint": "hat - mũ\nswimsuit - đồ bơi\ncap - mũ lưỡi trai\ntrousers - quần dài"
+        "hint": "hat - mũ\nswimsuit - đồ bơi\nnose - mũi\ntrousers - quần dài"
       },
       {
         "id": 582,
@@ -12940,8 +12940,8 @@
             "vi": "mì"
           },
           {
-            "en": "sandwich",
-            "vi": "bánh mì kẹp"
+            "en": "watches",
+            "vi": "những chiếc đồng hồ đeo tay"
           },
           {
             "en": "cake",
@@ -12952,7 +12952,7 @@
             "vi": "mật ong"
           }
         ],
-        "hint": "noodles - mì\nsandwich - bánh mì kẹp\ncake - bánh ngọt\nhoney - mật ong"
+        "hint": "noodles - mì\nwatches - những chiếc đồng hồ đeo tay\ncake - bánh ngọt\nhoney - mật ong"
       },
       {
         "id": 589,
@@ -13959,8 +13959,8 @@
             "vi": "thứ ba mươi mốt"
           },
           {
-            "en": "third",
-            "vi": "thứ ba"
+            "en": "toothache",
+            "vi": "đau răng"
           },
           {
             "en": "eighth",
@@ -13971,7 +13971,7 @@
             "vi": "thứ hai mươi bảy"
           }
         ],
-        "hint": "thirty-first - thứ ba mươi mốt\nthird - thứ ba\neighth - thứ tám\ntwenty-seventh - thứ hai mươi bảy"
+        "hint": "thirty-first - thứ ba mươi mốt\ntoothache - đau răng\neighth - thứ tám\ntwenty-seventh - thứ hai mươi bảy"
       },
       {
         "id": 635,
@@ -15129,15 +15129,15 @@
             "vi": "thứ mười hai"
           },
           {
-            "en": "second",
-            "vi": "thứ hai"
+            "en": "October",
+            "vi": "tháng 10"
           },
           {
             "en": "twenty-ninth",
             "vi": "thứ hai mươi chín"
           }
         ],
-        "hint": "twenty-first - thứ hai mươi mốt\ntwelfth - thứ mười hai\nsecond - thứ hai\ntwenty-ninth - thứ hai mươi chín"
+        "hint": "twenty-first - thứ hai mươi mốt\ntwelfth - thứ mười hai\nOctober - tháng 10\ntwenty-ninth - thứ hai mươi chín"
       },
       {
         "id": 688,
@@ -15772,10 +15772,10 @@
           },
           {
             "en": "Little Red Riding Hood",
-            "vi": "Cô bé quàng khăn đỏ"
+            "vi": "Bé gái quàng khăn đỏ"
           }
         ],
-        "hint": "a bag of rice - một túi gạo\nseafood restaurant - nhà hàng hải sản\na round face - một khuôn mặt tròn\nLittle Red Riding Hood - Cô bé quàng khăn đỏ"
+        "hint": "a bag of rice - một túi gạo\nseafood restaurant - nhà hàng hải sản\na round face - một khuôn mặt tròn\nLittle Red Riding Hood - Bé gái quàng khăn đỏ"
       },
       {
         "id": 717,
@@ -15947,11 +15947,11 @@
             "vi": "thứ sáu"
           },
           {
-            "en": "twenty-sixth",
-            "vi": "thứ hai mươi sáu"
+            "en": "German",
+            "vi": "người Đức"
           }
         ],
-        "hint": "twenty-second - thứ hai mươi hai\nthirteenth - thứ mười ba\nsixth - thứ sáu\ntwenty-sixth - thứ hai mươi sáu"
+        "hint": "twenty-second - thứ hai mươi hai\nthirteenth - thứ mười ba\nsixth - thứ sáu\nGerman - người Đức"
       },
       {
         "id": 725,
@@ -16673,11 +16673,11 @@
             "vi": "phòng máy tính"
           },
           {
-            "en": "Our Computer Room",
-            "vi": "Phòng máy tính của chúng mình"
+            "en": "Jack is honest.",
+            "vi": "Jack trung thực."
           }
         ],
-        "hint": "a yellow school uniform - một bộ đồng phục màu vàng\nan old school - một ngôi trường cũ\ncomputer lab - phòng máy tính\nOur Computer Room - Phòng máy tính của chúng mình"
+        "hint": "a yellow school uniform - một bộ đồng phục màu vàng\nan old school - một ngôi trường cũ\ncomputer lab - phòng máy tính\nJack is honest. - Jack trung thực."
       },
       {
         "id": 758,
@@ -16709,8 +16709,8 @@
             "vi": "thứ ba mươi mốt"
           },
           {
-            "en": "first",
-            "vi": "thứ nhất"
+            "en": "Vietnamese",
+            "vi": "người Việt Nam"
           },
           {
             "en": "fourth",
@@ -16721,7 +16721,7 @@
             "vi": "thứ mười tám"
           }
         ],
-        "hint": "thirty-first - thứ ba mươi mốt\nfirst - thứ nhất\nfourth - thứ bốn\neighteenth - thứ mười tám"
+        "hint": "thirty-first - thứ ba mươi mốt\nVietnamese - người Việt Nam\nfourth - thứ bốn\neighteenth - thứ mười tám"
       },
       {
         "id": 760,
@@ -16904,7 +16904,7 @@
         "title": [
           {
             "en": "a tall boy",
-            "vi": "một cậu bé cao"
+            "vi": "một bé trai cao"
           },
           {
             "en": "a cup of hot chocolate",
@@ -16919,7 +16919,7 @@
             "vi": "một cái đầu nhỏ"
           }
         ],
-        "hint": "a tall boy - một cậu bé cao\na cup of hot chocolate - một cốc sô-cô-la nóng\na brown skirt - một chiếc chân váy màu nâu\na small head - một cái đầu nhỏ"
+        "hint": "a tall boy - một bé trai cao\na cup of hot chocolate - một cốc sô-cô-la nóng\na brown skirt - một chiếc chân váy màu nâu\na small head - một cái đầu nhỏ"
       },
       {
         "id": 769,
@@ -19202,8 +19202,8 @@
             "vi": "Chị gái mình không biết chơi bóng chuyền."
           },
           {
-            "en": "My aunt can climb trees.",
-            "vi": "Cô mình có thể trèo cây."
+            "en": "My aunt can play the drums.",
+            "vi": "Cô mình biết chơi trống."
           },
           {
             "en": "Anna and Mai can't play table tennis.",
@@ -19214,7 +19214,7 @@
             "vi": "Mình có thể nhảy múa."
           }
         ],
-        "hint": "My sister can't play volleyball. - Chị gái mình không biết chơi bóng chuyền.\nMy aunt can climb trees. - Cô mình có thể trèo cây.\nAnna and Mai can't play table tennis. - Anna và Mai không biết chơi bóng bàn.\nI can dance. - Mình có thể nhảy múa."
+        "hint": "My sister can't play volleyball. - Chị gái mình không biết chơi bóng chuyền.\nMy aunt can play the drums. - Cô mình biết chơi trống.\nAnna and Mai can't play table tennis. - Anna và Mai không biết chơi bóng bàn.\nI can dance. - Mình có thể nhảy múa."
       },
       {
         "id": 873,
@@ -19646,15 +19646,15 @@
             "vi": "Nga và Peter thích xem phim hoạt hình."
           },
           {
-            "en": "I like doing origami.",
-            "vi": "Mình thích gấp giấy origami."
+            "en": "You can't play volleyball.",
+            "vi": "Bạn không biết chơi bóng chuyền."
           },
           {
             "en": "I like fishing.",
             "vi": "Mình thích câu cá."
           }
         ],
-        "hint": "My grandmother likes doing origami. - Bà mình thích gấp giấy origami.\nNga and Peter like watching cartoons. - Nga và Peter thích xem phim hoạt hình.\nI like doing origami. - Mình thích gấp giấy origami.\nI like fishing. - Mình thích câu cá."
+        "hint": "My grandmother likes doing origami. - Bà mình thích gấp giấy origami.\nNga and Peter like watching cartoons. - Nga và Peter thích xem phim hoạt hình.\nYou can't play volleyball. - Bạn không biết chơi bóng chuyền.\nI like fishing. - Mình thích câu cá."
       },
       {
         "id": 893,
@@ -20372,15 +20372,15 @@
             "vi": "thứ mười một"
           },
           {
-            "en": "twentieth",
-            "vi": "thứ hai mươi"
+            "en": "seventeenth",
+            "vi": "thứ mười bảy"
           },
           {
             "en": "twenty-third",
             "vi": "thứ hai mươi ba"
           }
         ],
-        "hint": "twenty-fifth - thứ hai mươi lăm\neleventh - thứ mười một\ntwentieth - thứ hai mươi\ntwenty-third - thứ hai mươi ba"
+        "hint": "twenty-fifth - thứ hai mươi lăm\neleventh - thứ mười một\nseventeenth - thứ mười bảy\ntwenty-third - thứ hai mươi ba"
       },
       {
         "id": 926,
@@ -20574,11 +20574,11 @@
             "vi": "Lily có thể chơi đàn pi-a-nô."
           },
           {
-            "en": "My aunt can climb trees.",
-            "vi": "Cô mình có thể trèo cây."
+            "en": "My aunt can play the drums.",
+            "vi": "Cô mình biết chơi trống."
           }
         ],
-        "hint": "My sister can't play badminton. - Chị gái mình không biết chơi cầu lông.\nTrang can make a cake. - Trang có thể làm bánh.\nLily can play the piano. - Lily có thể chơi đàn pi-a-nô.\nMy aunt can climb trees. - Cô mình có thể trèo cây."
+        "hint": "My sister can't play badminton. - Chị gái mình không biết chơi cầu lông.\nTrang can make a cake. - Trang có thể làm bánh.\nLily can play the piano. - Lily có thể chơi đàn pi-a-nô.\nMy aunt can play the drums. - Cô mình biết chơi trống."
       },
       {
         "id": 935,
@@ -21362,15 +21362,15 @@
             "vi": "thứ hai"
           },
           {
-            "en": "twenty-third",
-            "vi": "thứ hai mươi ba"
+            "en": "Spain",
+            "vi": "Tây Ban Nha"
           },
           {
             "en": "eighth",
             "vi": "thứ tám"
           }
         ],
-        "hint": "nineteenth - thứ mười chín\nsecond - thứ hai\ntwenty-third - thứ hai mươi ba\neighth - thứ tám"
+        "hint": "nineteenth - thứ mười chín\nsecond - thứ hai\nSpain - Tây Ban Nha\neighth - thứ tám"
       },
       {
         "id": 971,
@@ -21784,11 +21784,11 @@
             "vi": "thứ mười hai"
           },
           {
-            "en": "second",
-            "vi": "thứ hai"
+            "en": "Malaysia",
+            "vi": "Ma-lai-xi-a"
           }
         ],
-        "hint": "twenty-seventh - thứ hai mươi bảy\nfifteenth - thứ mười lăm\ntwelfth - thứ mười hai\nsecond - thứ hai"
+        "hint": "twenty-seventh - thứ hai mươi bảy\nfifteenth - thứ mười lăm\ntwelfth - thứ mười hai\nMalaysia - Ma-lai-xi-a"
       },
       {
         "id": 990,
@@ -21890,15 +21890,15 @@
             "vi": "thứ hai mươi"
           },
           {
-            "en": "twenty-fourth",
-            "vi": "thứ hai mươi tư"
+            "en": "Spain",
+            "vi": "Tây Ban Nha"
           },
           {
             "en": "thirteenth",
             "vi": "thứ mười ba"
           }
         ],
-        "hint": "seventh - thứ bảy\ntwentieth - thứ hai mươi\ntwenty-fourth - thứ hai mươi tư\nthirteenth - thứ mười ba"
+        "hint": "seventh - thứ bảy\ntwentieth - thứ hai mươi\nSpain - Tây Ban Nha\nthirteenth - thứ mười ba"
       },
       {
         "id": 995,
@@ -22708,7 +22708,7 @@
           },
           {
             "en": "a tall boy",
-            "vi": "một cậu bé cao"
+            "vi": "một bé trai cao"
           },
           {
             "en": "Cat Ba Island",
@@ -22719,7 +22719,7 @@
             "vi": "hộp bút"
           }
         ],
-        "hint": "pink dress - chiếc váy màu hồng\na tall boy - một cậu bé cao\nCat Ba Island - Đảo Cát Bà\npencil case - hộp bút"
+        "hint": "pink dress - chiếc váy màu hồng\na tall boy - một bé trai cao\nCat Ba Island - Đảo Cát Bà\npencil case - hộp bút"
       },
       {
         "id": 1032,
@@ -23133,11 +23133,11 @@
             "vi": "thứ mười ba"
           },
           {
-            "en": "tenth",
-            "vi": "thứ mười"
+            "en": "Cambodian",
+            "vi": "người Cam-pu-chia"
           }
         ],
-        "hint": "sixth - thứ sáu\ntwentieth - thứ hai mươi\nthirteenth - thứ mười ba\ntenth - thứ mười"
+        "hint": "sixth - thứ sáu\ntwentieth - thứ hai mươi\nthirteenth - thứ mười ba\nCambodian - người Cam-pu-chia"
       },
       {
         "id": 1051,
@@ -23749,11 +23749,11 @@
             "vi": "thứ hai mươi mốt"
           },
           {
-            "en": "tenth",
-            "vi": "thứ mười"
+            "en": "English",
+            "vi": "người Anh"
           }
         ],
-        "hint": "twenty-ninth - thứ hai mươi chín\nfourteenth - thứ mười bốn\ntwenty-first - thứ hai mươi mốt\ntenth - thứ mười"
+        "hint": "twenty-ninth - thứ hai mươi chín\nfourteenth - thứ mười bốn\ntwenty-first - thứ hai mươi mốt\nEnglish - người Anh"
       },
       {
         "id": 1079,
@@ -26015,11 +26015,11 @@
             "vi": "thứ ba mươi"
           },
           {
-            "en": "third",
-            "vi": "thứ ba"
+            "en": "fishing",
+            "vi": "câu cá"
           }
         ],
-        "hint": "twelfth - thứ mười hai\nseventh - thứ bảy\nthirtieth - thứ ba mươi\nthird - thứ ba"
+        "hint": "twelfth - thứ mười hai\nseventh - thứ bảy\nthirtieth - thứ ba mươi\nfishing - câu cá"
       },
       {
         "id": 1182,
@@ -26323,11 +26323,11 @@
             "vi": "thứ sáu"
           },
           {
-            "en": "thirty-first",
-            "vi": "thứ ba mươi mốt"
+            "en": "third",
+            "vi": "thứ ba"
           }
         ],
-        "hint": "fourth - thứ bốn\nfirst - thứ nhất\nsixth - thứ sáu\nthirty-first - thứ ba mươi mốt"
+        "hint": "fourth - thứ bốn\nfirst - thứ nhất\nsixth - thứ sáu\nthird - thứ ba"
       },
       {
         "id": 1196,
@@ -26814,11 +26814,11 @@
             "vi": "Mình có môn Khoa học, Toán và Tiếng Việt."
           },
           {
-            "en": "They often get off the taxi.",
+            "en": "They often get out of the taxi.",
             "vi": "Họ thường xuống taxi."
           }
         ],
-        "hint": "The frog is on the box. - Con ếch ở trên cái hộp.\nPhong is slim and has black eyes. - Phong mảnh khảnh và có đôi mắt đen.\nI have science, maths and Vietnamese. - Mình có môn Khoa học, Toán và Tiếng Việt.\nThey often get off the taxi. - Họ thường xuống taxi."
+        "hint": "The frog is on the box. - Con ếch ở trên cái hộp.\nPhong is slim and has black eyes. - Phong mảnh khảnh và có đôi mắt đen.\nI have science, maths and Vietnamese. - Mình có môn Khoa học, Toán và Tiếng Việt.\nThey often get out of the taxi. - Họ thường xuống taxi."
       },
       {
         "id": 1218,
@@ -26978,8 +26978,8 @@
         "id": 1225,
         "title": [
           {
-            "en": "Peter will get up tomorrow.",
-            "vi": "Peter sẽ thức dậy ngày mai."
+            "en": "Peter will get up early tomorrow.",
+            "vi": "Peter sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "Amy will go to school tomorrow.",
@@ -26994,7 +26994,7 @@
             "vi": "Các bạn của mình sẽ đi du lịch bằng máy bay tối nay."
           }
         ],
-        "hint": "Peter will get up tomorrow. - Peter sẽ thức dậy ngày mai.\nAmy will go to school tomorrow. - Amy sẽ đi học ngày mai.\nThey will collect stamps tomorrow morning. - Họ sẽ sưu tầm tem sáng mai.\nMy friends will travel by plane tonight. - Các bạn của mình sẽ đi du lịch bằng máy bay tối nay."
+        "hint": "Peter will get up early tomorrow. - Peter sẽ dậy sớm vào ngày mai.\nAmy will go to school tomorrow. - Amy sẽ đi học ngày mai.\nThey will collect stamps tomorrow morning. - Họ sẽ sưu tầm tem sáng mai.\nMy friends will travel by plane tonight. - Các bạn của mình sẽ đi du lịch bằng máy bay tối nay."
       },
       {
         "id": 1226,
@@ -27268,8 +27268,8 @@
             "vi": "Lan sẽ làm bánh tối nay."
           },
           {
-            "en": "You will buy some bread next summer.",
-            "vi": "Bạn sẽ mua bánh mì mùa hè năm sau."
+            "en": "You will buy some bread next Sunday.",
+            "vi": "Bạn sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "They will water the flowers next Sunday.",
@@ -27280,7 +27280,7 @@
             "vi": "Phong sẽ chơi cầu lông tuần sau."
           }
         ],
-        "hint": "Lan will make a cake tonight. - Lan sẽ làm bánh tối nay.\nYou will buy some bread next summer. - Bạn sẽ mua bánh mì mùa hè năm sau.\nThey will water the flowers next Sunday. - Họ sẽ tưới hoa Chủ nhật tuần sau.\nPhong will play badminton next week. - Phong sẽ chơi cầu lông tuần sau."
+        "hint": "Lan will make a cake tonight. - Lan sẽ làm bánh tối nay.\nYou will buy some bread next Sunday. - Bạn sẽ mua bánh mì Chủ nhật tuần sau.\nThey will water the flowers next Sunday. - Họ sẽ tưới hoa Chủ nhật tuần sau.\nPhong will play badminton next week. - Phong sẽ chơi cầu lông tuần sau."
       },
       {
         "id": 1239,
@@ -27471,14 +27471,14 @@
           },
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "The Mountain God and the Water God",
             "vi": "Sơn Tinh, Thủy Tinh"
           }
         ],
-        "hint": "The Tortoise and the Hare - Rùa và Thỏ\nThe Ugly Duckling - Vịt con xấu xí\nPinocchio - Cậu bé người gỗ Pinocchio\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh"
+        "hint": "The Tortoise and the Hare - Rùa và Thỏ\nThe Ugly Duckling - Vịt con xấu xí\nPinocchio - Bé trai người gỗ Pinocchio\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh"
       },
       {
         "id": 1248,
@@ -27625,14 +27625,14 @@
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           },
           {
             "en": "The Legend of Hoan Kiem Lake",
             "vi": "Sự tích Hồ Gươm"
           }
         ],
-        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Star Fruit Tree - Cây khế\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm"
+        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Star Fruit Tree - Cây khế\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm"
       },
       {
         "id": 1255,
@@ -27840,8 +27840,8 @@
             "vi": "Cái thước này của ai? - Nó là của Daisy."
           },
           {
-            "en": "What's the matter? - I have fever.",
-            "vi": "Bạn bị làm sao vậy? - Mình bị sốt."
+            "en": "I have a headache. I should take a rest.",
+            "vi": "Mình bị đau đầu. Mình nên nghỉ ngơi."
           },
           {
             "en": "Whose bike is this? - It's Tony's.",
@@ -27852,7 +27852,7 @@
             "vi": "Bây giờ là mấy giờ? - Bây giờ là 11 giờ."
           }
         ],
-        "hint": "Whose ruler is this? - It's Daisy's. - Cái thước này của ai? - Nó là của Daisy.\nWhat's the matter? - I have fever. - Bạn bị làm sao vậy? - Mình bị sốt.\nWhose bike is this? - It's Tony's. - Xe đạp này của ai? - Nó là của Tony.\nWhat time is it? - It's eleven o'clock. - Bây giờ là mấy giờ? - Bây giờ là 11 giờ."
+        "hint": "Whose ruler is this? - It's Daisy's. - Cái thước này của ai? - Nó là của Daisy.\nI have a headache. I should take a rest. - Mình bị đau đầu. Mình nên nghỉ ngơi.\nWhose bike is this? - It's Tony's. - Xe đạp này của ai? - Nó là của Tony.\nWhat time is it? - It's eleven o'clock. - Bây giờ là mấy giờ? - Bây giờ là 11 giờ."
       },
       {
         "id": 1265,
@@ -28764,8 +28764,8 @@
             "vi": "Phong trèo cây sáng hôm qua."
           },
           {
-            "en": "Daisy went to bed yesterday.",
-            "vi": "Daisy đi ngủ hôm qua."
+            "en": "Daisy went to bed late last night.",
+            "vi": "Daisy đi ngủ muộn tối qua."
           },
           {
             "en": "You played chess last Sunday.",
@@ -28776,7 +28776,7 @@
             "vi": "Họ đánh răng vào sáng hôm qua."
           }
         ],
-        "hint": "Phong climbed trees yesterday morning. - Phong trèo cây sáng hôm qua.\nDaisy went to bed yesterday. - Daisy đi ngủ hôm qua.\nYou played chess last Sunday. - Bạn chơi cờ vua Chủ nhật tuần trước.\nThey brushed their teeth yesterday morning. - Họ đánh răng vào sáng hôm qua."
+        "hint": "Phong climbed trees yesterday morning. - Phong trèo cây sáng hôm qua.\nDaisy went to bed late last night. - Daisy đi ngủ muộn tối qua.\nYou played chess last Sunday. - Bạn chơi cờ vua Chủ nhật tuần trước.\nThey brushed their teeth yesterday morning. - Họ đánh răng vào sáng hôm qua."
       },
       {
         "id": 1307,
@@ -29055,14 +29055,14 @@
           },
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "Little Red Riding Hood",
-            "vi": "Cô bé quàng khăn đỏ"
+            "vi": "Bé gái quàng khăn đỏ"
           }
         ],
-        "hint": "The Ugly Duckling - Vịt con xấu xí\nThe Star Fruit Tree - Cây khế\nPinocchio - Cậu bé người gỗ Pinocchio\nLittle Red Riding Hood - Cô bé quàng khăn đỏ"
+        "hint": "The Ugly Duckling - Vịt con xấu xí\nThe Star Fruit Tree - Cây khế\nPinocchio - Bé trai người gỗ Pinocchio\nLittle Red Riding Hood - Bé gái quàng khăn đỏ"
       },
       {
         "id": 1320,
@@ -29072,8 +29072,8 @@
             "vi": "Cậu ấy sẽ chơi bóng đá sáng mai."
           },
           {
-            "en": "Tim and Jenny will get up tomorrow.",
-            "vi": "Tim và Jenny sẽ thức dậy ngày mai."
+            "en": "Tim and Jenny will get up early tomorrow.",
+            "vi": "Tim và Jenny sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "He will take photos next week.",
@@ -29084,7 +29084,7 @@
             "vi": "Mẹ mình sẽ lau nhà tối nay."
           }
         ],
-        "hint": "He will play football tomorrow morning. - Cậu ấy sẽ chơi bóng đá sáng mai.\nTim and Jenny will get up tomorrow. - Tim và Jenny sẽ thức dậy ngày mai.\nHe will take photos next week. - Cậu ấy sẽ chụp ảnh tuần sau.\nMy mother will clean the floor tonight. - Mẹ mình sẽ lau nhà tối nay."
+        "hint": "He will play football tomorrow morning. - Cậu ấy sẽ chơi bóng đá sáng mai.\nTim and Jenny will get up early tomorrow. - Tim và Jenny sẽ dậy sớm vào ngày mai.\nHe will take photos next week. - Cậu ấy sẽ chụp ảnh tuần sau.\nMy mother will clean the floor tonight. - Mẹ mình sẽ lau nhà tối nay."
       },
       {
         "id": 1321,
@@ -29476,11 +29476,11 @@
             "vi": "Tony và Sue sẽ dọn phòng tuần sau."
           },
           {
-            "en": "We will go to bed tomorrow.",
-            "vi": "Chúng mình sẽ đi ngủ ngày mai."
+            "en": "We will go to bed early tonight.",
+            "vi": "Chúng mình sẽ đi ngủ sớm tối nay."
           }
         ],
-        "hint": "Peter will collect stamps tomorrow morning. - Peter sẽ sưu tầm tem sáng mai.\nThey will swim next Sunday. - Họ sẽ bơi Chủ nhật tuần sau.\nTony and Sue will tidy their room next week. - Tony và Sue sẽ dọn phòng tuần sau.\nWe will go to bed tomorrow. - Chúng mình sẽ đi ngủ ngày mai."
+        "hint": "Peter will collect stamps tomorrow morning. - Peter sẽ sưu tầm tem sáng mai.\nThey will swim next Sunday. - Họ sẽ bơi Chủ nhật tuần sau.\nTony and Sue will tidy their room next week. - Tony và Sue sẽ dọn phòng tuần sau.\nWe will go to bed early tonight. - Chúng mình sẽ đi ngủ sớm tối nay."
       },
       {
         "id": 1339,
@@ -29714,15 +29714,15 @@
             "vi": "Minh sẽ nhảy dây Chủ nhật tuần sau."
           },
           {
-            "en": "He will go to bed tomorrow.",
-            "vi": "Cậu ấy sẽ đi ngủ ngày mai."
+            "en": "He will go to bed early tonight.",
+            "vi": "Cậu ấy sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "Rosy will cook dinner tonight.",
             "vi": "Rosy sẽ nấu bữa tối tối nay."
           }
         ],
-        "hint": "Long and Vy will swim next Sunday. - Long và Vy sẽ bơi Chủ nhật tuần sau.\nMinh will skip rope next Sunday. - Minh sẽ nhảy dây Chủ nhật tuần sau.\nHe will go to bed tomorrow. - Cậu ấy sẽ đi ngủ ngày mai.\nRosy will cook dinner tonight. - Rosy sẽ nấu bữa tối tối nay."
+        "hint": "Long and Vy will swim next Sunday. - Long và Vy sẽ bơi Chủ nhật tuần sau.\nMinh will skip rope next Sunday. - Minh sẽ nhảy dây Chủ nhật tuần sau.\nHe will go to bed early tonight. - Cậu ấy sẽ đi ngủ sớm tối nay.\nRosy will cook dinner tonight. - Rosy sẽ nấu bữa tối tối nay."
       },
       {
         "id": 1350,
@@ -30110,15 +30110,15 @@
             "vi": "Tom sẽ đánh răng sáng mai."
           },
           {
-            "en": "My grandfather will climb trees tomorrow.",
-            "vi": "Ông mình sẽ trèo cây ngày mai."
+            "en": "My grandfather will water the plants tomorrow.",
+            "vi": "Ông mình sẽ tưới cây vào ngày mai."
           },
           {
             "en": "Jenny will fly a kite tomorrow morning.",
             "vi": "Jenny sẽ thả diều sáng mai."
           }
         ],
-        "hint": "Lucy will fly a kite tonight. - Lucy sẽ thả diều tối nay.\nTom will brush his teeth tomorrow morning. - Tom sẽ đánh răng sáng mai.\nMy grandfather will climb trees tomorrow. - Ông mình sẽ trèo cây ngày mai.\nJenny will fly a kite tomorrow morning. - Jenny sẽ thả diều sáng mai."
+        "hint": "Lucy will fly a kite tonight. - Lucy sẽ thả diều tối nay.\nTom will brush his teeth tomorrow morning. - Tom sẽ đánh răng sáng mai.\nMy grandfather will water the plants tomorrow. - Ông mình sẽ tưới cây vào ngày mai.\nJenny will fly a kite tomorrow morning. - Jenny sẽ thả diều sáng mai."
       },
       {
         "id": 1368,
@@ -30147,7 +30147,7 @@
         "title": [
           {
             "en": "Little Red Riding Hood",
-            "vi": "Cô bé quàng khăn đỏ"
+            "vi": "Bé gái quàng khăn đỏ"
           },
           {
             "en": "The Star Fruit Tree",
@@ -30162,7 +30162,7 @@
             "vi": "Sự tích dưa hấu"
           }
         ],
-        "hint": "Little Red Riding Hood - Cô bé quàng khăn đỏ\nThe Star Fruit Tree - Cây khế\nSnow White - Nàng Bạch Tuyết\nThe Legend of the Watermelon - Sự tích dưa hấu"
+        "hint": "Little Red Riding Hood - Bé gái quàng khăn đỏ\nThe Star Fruit Tree - Cây khế\nSnow White - Nàng Bạch Tuyết\nThe Legend of the Watermelon - Sự tích dưa hấu"
       },
       {
         "id": 1370,
@@ -30414,8 +30414,8 @@
             "vi": "có / ăn (quá khứ)"
           },
           {
-            "en": "eat – ate",
-            "vi": "ăn (quá khứ)"
+            "en": "happy – sad",
+            "vi": "vui – buồn"
           },
           {
             "en": "drink – drank",
@@ -30426,7 +30426,7 @@
             "vi": "trồng / lớn lên (quá khứ)"
           }
         ],
-        "hint": "have – had - có / ăn (quá khứ)\neat – ate - ăn (quá khứ)\ndrink – drank - uống (quá khứ)\ngrow – grew - trồng / lớn lên (quá khứ)"
+        "hint": "have – had - có / ăn (quá khứ)\nhappy – sad - vui – buồn\ndrink – drank - uống (quá khứ)\ngrow – grew - trồng / lớn lên (quá khứ)"
       },
       {
         "id": 1382,
@@ -31235,8 +31235,8 @@
             "vi": "Ha sẽ tập thể dục buổi sáng ngày mai."
           },
           {
-            "en": "She will go to bed tomorrow.",
-            "vi": "Cô ấy sẽ đi ngủ ngày mai."
+            "en": "She will go to bed early tonight.",
+            "vi": "Cô ấy sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "Vy will walk the dog tonight.",
@@ -31247,7 +31247,7 @@
             "vi": "Ben và Vy sẽ vẽ tranh sáng mai."
           }
         ],
-        "hint": "Ha will do morning exercise tomorrow. - Ha sẽ tập thể dục buổi sáng ngày mai.\nShe will go to bed tomorrow. - Cô ấy sẽ đi ngủ ngày mai.\nVy will walk the dog tonight. - Vy sẽ dắt chó đi dạo tối nay.\nBen and Vy will draw pictures tomorrow morning. - Ben và Vy sẽ vẽ tranh sáng mai."
+        "hint": "Ha will do morning exercise tomorrow. - Ha sẽ tập thể dục buổi sáng ngày mai.\nShe will go to bed early tonight. - Cô ấy sẽ đi ngủ sớm tối nay.\nVy will walk the dog tonight. - Vy sẽ dắt chó đi dạo tối nay.\nBen and Vy will draw pictures tomorrow morning. - Ben và Vy sẽ vẽ tranh sáng mai."
       },
       {
         "id": 1419,
@@ -32035,11 +32035,11 @@
             "vi": "Chúng mình sẽ nói tiếng Anh Chủ nhật tuần sau."
           },
           {
-            "en": "Long and Max will get up tomorrow.",
-            "vi": "Long và Max sẽ thức dậy ngày mai."
+            "en": "Long and Max will get up early tomorrow.",
+            "vi": "Long và Max sẽ dậy sớm vào ngày mai."
           }
         ],
-        "hint": "I will play chess next Sunday. - Mình sẽ chơi cờ vua Chủ nhật tuần sau.\nMai will speak English next week. - Mai sẽ nói tiếng Anh tuần sau.\nWe will speak English next Sunday. - Chúng mình sẽ nói tiếng Anh Chủ nhật tuần sau.\nLong and Max will get up tomorrow. - Long và Max sẽ thức dậy ngày mai."
+        "hint": "I will play chess next Sunday. - Mình sẽ chơi cờ vua Chủ nhật tuần sau.\nMai will speak English next week. - Mai sẽ nói tiếng Anh tuần sau.\nWe will speak English next Sunday. - Chúng mình sẽ nói tiếng Anh Chủ nhật tuần sau.\nLong and Max will get up early tomorrow. - Long và Max sẽ dậy sớm vào ngày mai."
       },
       {
         "id": 1455,
@@ -32199,8 +32199,8 @@
         "id": 1462,
         "title": [
           {
-            "en": "My brother went to bed yesterday.",
-            "vi": "Anh trai mình đi ngủ hôm qua."
+            "en": "My brother went to bed late last night.",
+            "vi": "Anh trai mình đi ngủ muộn tối qua."
           },
           {
             "en": "They played volleyball yesterday.",
@@ -32215,7 +32215,7 @@
             "vi": "Sue tưới hoa Chủ nhật tuần trước."
           }
         ],
-        "hint": "My brother went to bed yesterday. - Anh trai mình đi ngủ hôm qua.\nThey played volleyball yesterday. - Họ chơi bóng chuyền hôm qua.\nHe brushed his teeth yesterday morning. - Cậu ấy đánh răng vào sáng hôm qua.\nSue watered the flowers last Sunday. - Sue tưới hoa Chủ nhật tuần trước."
+        "hint": "My brother went to bed late last night. - Anh trai mình đi ngủ muộn tối qua.\nThey played volleyball yesterday. - Họ chơi bóng chuyền hôm qua.\nHe brushed his teeth yesterday morning. - Cậu ấy đánh răng vào sáng hôm qua.\nSue watered the flowers last Sunday. - Sue tưới hoa Chủ nhật tuần trước."
       },
       {
         "id": 1463,
@@ -32771,8 +32771,8 @@
         "id": 1488,
         "title": [
           {
-            "en": "We will buy some bread next summer.",
-            "vi": "Chúng mình sẽ mua bánh mì mùa hè năm sau."
+            "en": "We will buy some bread next Sunday.",
+            "vi": "Chúng mình sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "Duc will make a cake next month.",
@@ -32787,18 +32787,18 @@
             "vi": "Các bạn của mình sẽ rửa bát Chủ nhật tuần sau."
           }
         ],
-        "hint": "We will buy some bread next summer. - Chúng mình sẽ mua bánh mì mùa hè năm sau.\nDuc will make a cake next month. - Duc sẽ làm bánh tháng sau.\nKhang will walk the dog next week. - Khang sẽ dắt chó đi dạo tuần sau.\nMy friends will wash the dishes next Sunday. - Các bạn của mình sẽ rửa bát Chủ nhật tuần sau."
+        "hint": "We will buy some bread next Sunday. - Chúng mình sẽ mua bánh mì Chủ nhật tuần sau.\nDuc will make a cake next month. - Duc sẽ làm bánh tháng sau.\nKhang will walk the dog next week. - Khang sẽ dắt chó đi dạo tuần sau.\nMy friends will wash the dishes next Sunday. - Các bạn của mình sẽ rửa bát Chủ nhật tuần sau."
       },
       {
         "id": 1489,
         "title": [
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           },
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "The Tortoise and the Hare",
@@ -32809,7 +32809,7 @@
             "vi": "Sự tích dưa hấu"
           }
         ],
-        "hint": "Goldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu\nCinderella - Cô bé Lọ Lem\nThe Tortoise and the Hare - Rùa và Thỏ\nThe Legend of the Watermelon - Sự tích dưa hấu"
+        "hint": "Goldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu\nCinderella - Bé gái Lọ Lem\nThe Tortoise and the Hare - Rùa và Thỏ\nThe Legend of the Watermelon - Sự tích dưa hấu"
       },
       {
         "id": 1490,
@@ -32903,8 +32903,8 @@
         "id": 1494,
         "title": [
           {
-            "en": "You will buy some bread next summer.",
-            "vi": "Bạn sẽ mua bánh mì mùa hè năm sau."
+            "en": "You will buy some bread next Sunday.",
+            "vi": "Bạn sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "You will make a cake next week.",
@@ -32919,7 +32919,7 @@
             "vi": "Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
           }
         ],
-        "hint": "You will buy some bread next summer. - Bạn sẽ mua bánh mì mùa hè năm sau.\nYou will make a cake next week. - Bạn sẽ làm bánh tuần sau.\nEmma and Minh will play the piano tomorrow morning. - Emma và Minh sẽ chơi đàn pi-a-nô sáng mai.\nMy sister will do morning exercise tomorrow. - Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
+        "hint": "You will buy some bread next Sunday. - Bạn sẽ mua bánh mì Chủ nhật tuần sau.\nYou will make a cake next week. - Bạn sẽ làm bánh tuần sau.\nEmma and Minh will play the piano tomorrow morning. - Emma và Minh sẽ chơi đàn pi-a-nô sáng mai.\nMy sister will do morning exercise tomorrow. - Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
       },
       {
         "id": 1495,
@@ -32991,8 +32991,8 @@
         "id": 1498,
         "title": [
           {
-            "en": "She will go to bed tomorrow.",
-            "vi": "Cô ấy sẽ đi ngủ ngày mai."
+            "en": "She will go to bed early tonight.",
+            "vi": "Cô ấy sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "Ben and Ha will paint a picture next week.",
@@ -33007,7 +33007,7 @@
             "vi": "Cậu ấy sẽ chụp ảnh tuần sau."
           }
         ],
-        "hint": "She will go to bed tomorrow. - Cô ấy sẽ đi ngủ ngày mai.\nBen and Ha will paint a picture next week. - Ben và Ha sẽ vẽ một bức tranh tuần sau.\nBill and Emma will have lunch tomorrow. - Bill và Emma sẽ ăn trưa ngày mai.\nHe will take photos next week. - Cậu ấy sẽ chụp ảnh tuần sau."
+        "hint": "She will go to bed early tonight. - Cô ấy sẽ đi ngủ sớm tối nay.\nBen and Ha will paint a picture next week. - Ben và Ha sẽ vẽ một bức tranh tuần sau.\nBill and Emma will have lunch tomorrow. - Bill và Emma sẽ ăn trưa ngày mai.\nHe will take photos next week. - Cậu ấy sẽ chụp ảnh tuần sau."
       },
       {
         "id": 1499,
@@ -33065,15 +33065,15 @@
             "vi": "Ben viết thư điện tử sáng hôm qua."
           },
           {
-            "en": "My brother went to bed yesterday.",
-            "vi": "Anh trai mình đi ngủ hôm qua."
+            "en": "My brother went to bed late last night.",
+            "vi": "Anh trai mình đi ngủ muộn tối qua."
           },
           {
             "en": "Jack wrote an email last month.",
             "vi": "Jack viết thư điện tử tháng trước."
           }
         ],
-        "hint": "I built a sandcastle yesterday. - Mình xây lâu đài cát hôm qua.\nBen wrote an email yesterday morning. - Ben viết thư điện tử sáng hôm qua.\nMy brother went to bed yesterday. - Anh trai mình đi ngủ hôm qua.\nJack wrote an email last month. - Jack viết thư điện tử tháng trước."
+        "hint": "I built a sandcastle yesterday. - Mình xây lâu đài cát hôm qua.\nBen wrote an email yesterday morning. - Ben viết thư điện tử sáng hôm qua.\nMy brother went to bed late last night. - Anh trai mình đi ngủ muộn tối qua.\nJack wrote an email last month. - Jack viết thư điện tử tháng trước."
       },
       {
         "id": 1502,
@@ -33146,11 +33146,11 @@
         "title": [
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           },
           {
             "en": "The Legend of Hoan Kiem Lake",
@@ -33161,7 +33161,7 @@
             "vi": "Thánh Gióng"
           }
         ],
-        "hint": "Cinderella - Cô bé Lọ Lem\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nSaint Giong - Thánh Gióng"
+        "hint": "Cinderella - Bé gái Lọ Lem\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nSaint Giong - Thánh Gióng"
       },
       {
         "id": 1506,
@@ -33553,11 +33553,11 @@
             "vi": "Cậu ấy sưu tầm tem sáng hôm qua."
           },
           {
-            "en": "Lucy and Peter bought some bread last summer.",
-            "vi": "Lucy và Peter mua bánh mì mùa hè năm ngoái."
+            "en": "Lucy and Peter bought some bread last Sunday.",
+            "vi": "Lucy và Peter mua bánh mì Chủ nhật tuần trước."
           }
         ],
-        "hint": "Sue got up yesterday morning. - Sue thức dậy vào sáng hôm qua.\nThey studied Maths yesterday morning. - Họ học Toán sáng hôm qua.\nHe collected stamps yesterday morning. - Cậu ấy sưu tầm tem sáng hôm qua.\nLucy and Peter bought some bread last summer. - Lucy và Peter mua bánh mì mùa hè năm ngoái."
+        "hint": "Sue got up yesterday morning. - Sue thức dậy vào sáng hôm qua.\nThey studied Maths yesterday morning. - Họ học Toán sáng hôm qua.\nHe collected stamps yesterday morning. - Cậu ấy sưu tầm tem sáng hôm qua.\nLucy and Peter bought some bread last Sunday. - Lucy và Peter mua bánh mì Chủ nhật tuần trước."
       },
       {
         "id": 1524,
@@ -34429,15 +34429,15 @@
             "vi": "Họ sẽ đọc sách tối nay."
           },
           {
-            "en": "Long and Max will get up tomorrow.",
-            "vi": "Long và Max sẽ thức dậy ngày mai."
+            "en": "Long and Max will get up early tomorrow.",
+            "vi": "Long và Max sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "Emma will travel by plane tomorrow.",
             "vi": "Emma sẽ đi du lịch bằng máy bay ngày mai."
           }
         ],
-        "hint": "I will feed the chickens next week. - Mình sẽ cho gà ăn tuần sau.\nThey will read books tonight. - Họ sẽ đọc sách tối nay.\nLong and Max will get up tomorrow. - Long và Max sẽ thức dậy ngày mai.\nEmma will travel by plane tomorrow. - Emma sẽ đi du lịch bằng máy bay ngày mai."
+        "hint": "I will feed the chickens next week. - Mình sẽ cho gà ăn tuần sau.\nThey will read books tonight. - Họ sẽ đọc sách tối nay.\nLong and Max will get up early tomorrow. - Long và Max sẽ dậy sớm vào ngày mai.\nEmma will travel by plane tomorrow. - Emma sẽ đi du lịch bằng máy bay ngày mai."
       },
       {
         "id": 1564,
@@ -34499,11 +34499,11 @@
             "vi": "Bạn bắt cá hai ngày trước."
           },
           {
-            "en": "Daisy went to bed yesterday.",
-            "vi": "Daisy đi ngủ hôm qua."
+            "en": "Daisy went to bed late last night.",
+            "vi": "Daisy đi ngủ muộn tối qua."
           }
         ],
-        "hint": "She planted trees yesterday morning. - Cô ấy trồng cây sáng hôm qua.\nLong watered the flowers yesterday morning. - Long tưới hoa sáng hôm qua.\nYou caught fish two days ago. - Bạn bắt cá hai ngày trước.\nDaisy went to bed yesterday. - Daisy đi ngủ hôm qua."
+        "hint": "She planted trees yesterday morning. - Cô ấy trồng cây sáng hôm qua.\nLong watered the flowers yesterday morning. - Long tưới hoa sáng hôm qua.\nYou caught fish two days ago. - Bạn bắt cá hai ngày trước.\nDaisy went to bed late last night. - Daisy đi ngủ muộn tối qua."
       },
       {
         "id": 1567,
@@ -34690,7 +34690,7 @@
           },
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "The Mountain God and the Water God",
@@ -34701,7 +34701,7 @@
             "vi": "Cây khế"
           }
         ],
-        "hint": "The Lion and the Mouse - Sư tử và Chuột\nCinderella - Cô bé Lọ Lem\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nThe Star Fruit Tree - Cây khế"
+        "hint": "The Lion and the Mouse - Sư tử và Chuột\nCinderella - Bé gái Lọ Lem\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nThe Star Fruit Tree - Cây khế"
       },
       {
         "id": 1576,
@@ -34840,11 +34840,11 @@
         "title": [
           {
             "en": "Little Red Riding Hood",
-            "vi": "Cô bé quàng khăn đỏ"
+            "vi": "Bé gái quàng khăn đỏ"
           },
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "The Tortoise and the Hare",
@@ -34855,7 +34855,7 @@
             "vi": "Sơn Tinh, Thủy Tinh"
           }
         ],
-        "hint": "Little Red Riding Hood - Cô bé quàng khăn đỏ\nPinocchio - Cậu bé người gỗ Pinocchio\nThe Tortoise and the Hare - Rùa và Thỏ\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh"
+        "hint": "Little Red Riding Hood - Bé gái quàng khăn đỏ\nPinocchio - Bé trai người gỗ Pinocchio\nThe Tortoise and the Hare - Rùa và Thỏ\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh"
       },
       {
         "id": 1583,
@@ -35264,7 +35264,7 @@
         "id": 1601,
         "title": [
           {
-            "en": "I sometimes catch the taxi.",
+            "en": "I sometimes catch a taxi.",
             "vi": "Thỉnh thoảng mình đi taxi."
           },
           {
@@ -35280,7 +35280,7 @@
             "vi": "Hôm qua chúng mình đã đi bộ đường dài."
           }
         ],
-        "hint": "I sometimes catch the taxi. - Thỉnh thoảng mình đi taxi.\nWe're going downstairs to the art room. - Chúng mình đang đi xuống phòng mĩ thuật ở tầng dưới.\nThey like plums and apples. - Họ thích mận và táo.\nYesterday we went hiking. - Hôm qua chúng mình đã đi bộ đường dài."
+        "hint": "I sometimes catch a taxi. - Thỉnh thoảng mình đi taxi.\nWe're going downstairs to the art room. - Chúng mình đang đi xuống phòng mĩ thuật ở tầng dưới.\nThey like plums and apples. - Họ thích mận và táo.\nYesterday we went hiking. - Hôm qua chúng mình đã đi bộ đường dài."
       },
       {
         "id": 1602,
@@ -35356,8 +35356,8 @@
             "vi": "Mary sẽ dắt chó đi dạo tuần sau."
           },
           {
-            "en": "He will go to bed tomorrow.",
-            "vi": "Cậu ấy sẽ đi ngủ ngày mai."
+            "en": "He will go to bed early tonight.",
+            "vi": "Cậu ấy sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "Nga will watch TV next Sunday.",
@@ -35368,7 +35368,7 @@
             "vi": "Anh trai mình sẽ lau nhà tuần sau."
           }
         ],
-        "hint": "Mary will walk the dog next week. - Mary sẽ dắt chó đi dạo tuần sau.\nHe will go to bed tomorrow. - Cậu ấy sẽ đi ngủ ngày mai.\nNga will watch TV next Sunday. - Nga sẽ xem ti vi Chủ nhật tuần sau.\nMy brother will clean the floor next week. - Anh trai mình sẽ lau nhà tuần sau."
+        "hint": "Mary will walk the dog next week. - Mary sẽ dắt chó đi dạo tuần sau.\nHe will go to bed early tonight. - Cậu ấy sẽ đi ngủ sớm tối nay.\nNga will watch TV next Sunday. - Nga sẽ xem ti vi Chủ nhật tuần sau.\nMy brother will clean the floor next week. - Anh trai mình sẽ lau nhà tuần sau."
       },
       {
         "id": 1606,
@@ -35584,11 +35584,11 @@
             "vi": "Emma và Tim sẽ uống sữa tuần sau."
           },
           {
-            "en": "Linh will get up tomorrow.",
-            "vi": "Linh sẽ thức dậy ngày mai."
+            "en": "Linh will get up early tomorrow.",
+            "vi": "Linh sẽ dậy sớm vào ngày mai."
           }
         ],
-        "hint": "She will study tomorrow. - Cô ấy sẽ học bài ngày mai.\nI will skip rope tonight. - Mình sẽ nhảy dây tối nay.\nEmma and Tim will drink milk next week. - Emma và Tim sẽ uống sữa tuần sau.\nLinh will get up tomorrow. - Linh sẽ thức dậy ngày mai."
+        "hint": "She will study tomorrow. - Cô ấy sẽ học bài ngày mai.\nI will skip rope tonight. - Mình sẽ nhảy dây tối nay.\nEmma and Tim will drink milk next week. - Emma và Tim sẽ uống sữa tuần sau.\nLinh will get up early tomorrow. - Linh sẽ dậy sớm vào ngày mai."
       },
       {
         "id": 1616,
@@ -36068,11 +36068,11 @@
             "vi": "Bạn sẽ chạy trong công viên Chủ nhật tuần sau."
           },
           {
-            "en": "Linh will get up tomorrow.",
-            "vi": "Linh sẽ thức dậy ngày mai."
+            "en": "Linh will get up early tomorrow.",
+            "vi": "Linh sẽ dậy sớm vào ngày mai."
           }
         ],
-        "hint": "I will brush my teeth tomorrow. - Mình sẽ đánh răng ngày mai.\nJack will feed the chickens tonight. - Jack sẽ cho gà ăn tối nay.\nYou will run in the park next Sunday. - Bạn sẽ chạy trong công viên Chủ nhật tuần sau.\nLinh will get up tomorrow. - Linh sẽ thức dậy ngày mai."
+        "hint": "I will brush my teeth tomorrow. - Mình sẽ đánh răng ngày mai.\nJack will feed the chickens tonight. - Jack sẽ cho gà ăn tối nay.\nYou will run in the park next Sunday. - Bạn sẽ chạy trong công viên Chủ nhật tuần sau.\nLinh will get up early tomorrow. - Linh sẽ dậy sớm vào ngày mai."
       },
       {
         "id": 1638,
@@ -37050,8 +37050,8 @@
             "vi": "Chúng mình học Toán vào các ngày thứ Năm."
           },
           {
-            "en": "My grandpa is brave and naughty.",
-            "vi": "Ông mình dũng cảm và nghịch ngợm."
+            "en": "My grandpa is brave and kind.",
+            "vi": "Ông mình dũng cảm và tốt bụng."
           },
           {
             "en": "Emma is wearing a purple necklace.",
@@ -37062,7 +37062,7 @@
             "vi": "Con chim ở phía sau cái đèn."
           }
         ],
-        "hint": "We have Maths on Thursdays. - Chúng mình học Toán vào các ngày thứ Năm.\nMy grandpa is brave and naughty. - Ông mình dũng cảm và nghịch ngợm.\nEmma is wearing a purple necklace. - Emma đang đeo một chiếc vòng cổ màu tím.\nThe bird is behind the lamp. - Con chim ở phía sau cái đèn."
+        "hint": "We have Maths on Thursdays. - Chúng mình học Toán vào các ngày thứ Năm.\nMy grandpa is brave and kind. - Ông mình dũng cảm và tốt bụng.\nEmma is wearing a purple necklace. - Emma đang đeo một chiếc vòng cổ màu tím.\nThe bird is behind the lamp. - Con chim ở phía sau cái đèn."
       },
       {
         "id": 1683,
@@ -37842,8 +37842,8 @@
             "vi": "Mẹ mình sẽ bắt cá sáng mai."
           },
           {
-            "en": "Minh will go to bed tomorrow.",
-            "vi": "Minh sẽ đi ngủ ngày mai."
+            "en": "Minh will go to bed early tonight.",
+            "vi": "Minh sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "You will visit your grandparents tonight.",
@@ -37854,7 +37854,7 @@
             "vi": "Mẹ mình sẽ chơi đàn pi-a-nô ngày mai."
           }
         ],
-        "hint": "My mother will catch fish tomorrow morning. - Mẹ mình sẽ bắt cá sáng mai.\nMinh will go to bed tomorrow. - Minh sẽ đi ngủ ngày mai.\nYou will visit your grandparents tonight. - Bạn sẽ thăm ông bà tối nay.\nMy mother will play the piano tomorrow. - Mẹ mình sẽ chơi đàn pi-a-nô ngày mai."
+        "hint": "My mother will catch fish tomorrow morning. - Mẹ mình sẽ bắt cá sáng mai.\nMinh will go to bed early tonight. - Minh sẽ đi ngủ sớm tối nay.\nYou will visit your grandparents tonight. - Bạn sẽ thăm ông bà tối nay.\nMy mother will play the piano tomorrow. - Mẹ mình sẽ chơi đàn pi-a-nô ngày mai."
       },
       {
         "id": 1719,
@@ -38221,14 +38221,14 @@
           },
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "Tam and Cam",
             "vi": "Tấm Cám"
           }
         ],
-        "hint": "The Three Little Pigs - Ba chú heo con\nSaint Giong - Thánh Gióng\nPinocchio - Cậu bé người gỗ Pinocchio\nTam and Cam - Tấm Cám"
+        "hint": "The Three Little Pigs - Ba chú heo con\nSaint Giong - Thánh Gióng\nPinocchio - Bé trai người gỗ Pinocchio\nTam and Cam - Tấm Cám"
       },
       {
         "id": 1736,
@@ -38832,8 +38832,8 @@
             "vi": "Chúng mình sẽ bơi tuần sau."
           },
           {
-            "en": "We will buy some bread next summer.",
-            "vi": "Chúng mình sẽ mua bánh mì mùa hè năm sau."
+            "en": "We will buy some bread next Sunday.",
+            "vi": "Chúng mình sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "Anna and David will clean the floor tomorrow.",
@@ -38844,7 +38844,7 @@
             "vi": "Amy sẽ đọc truyện tranh tối nay."
           }
         ],
-        "hint": "We will swim next week. - Chúng mình sẽ bơi tuần sau.\nWe will buy some bread next summer. - Chúng mình sẽ mua bánh mì mùa hè năm sau.\nAnna and David will clean the floor tomorrow. - Anna và David sẽ lau nhà ngày mai.\nAmy will read comics tonight. - Amy sẽ đọc truyện tranh tối nay."
+        "hint": "We will swim next week. - Chúng mình sẽ bơi tuần sau.\nWe will buy some bread next Sunday. - Chúng mình sẽ mua bánh mì Chủ nhật tuần sau.\nAnna and David will clean the floor tomorrow. - Anna và David sẽ lau nhà ngày mai.\nAmy will read comics tonight. - Amy sẽ đọc truyện tranh tối nay."
       },
       {
         "id": 1764,
@@ -39048,8 +39048,8 @@
         "id": 1773,
         "title": [
           {
-            "en": "We will go to bed tomorrow.",
-            "vi": "Chúng mình sẽ đi ngủ ngày mai."
+            "en": "We will go to bed early tonight.",
+            "vi": "Chúng mình sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "We will water the flowers tomorrow morning.",
@@ -39064,7 +39064,7 @@
             "vi": "Cậu ấy sẽ ăn tối tối nay."
           }
         ],
-        "hint": "We will go to bed tomorrow. - Chúng mình sẽ đi ngủ ngày mai.\nWe will water the flowers tomorrow morning. - Chúng mình sẽ tưới hoa sáng mai.\nMy father will go to school tomorrow morning. - Bố mình sẽ đi học sáng mai.\nHe will have dinner tonight. - Cậu ấy sẽ ăn tối tối nay."
+        "hint": "We will go to bed early tonight. - Chúng mình sẽ đi ngủ sớm tối nay.\nWe will water the flowers tomorrow morning. - Chúng mình sẽ tưới hoa sáng mai.\nMy father will go to school tomorrow morning. - Bố mình sẽ đi học sáng mai.\nHe will have dinner tonight. - Cậu ấy sẽ ăn tối tối nay."
       },
       {
         "id": 1774,
@@ -39427,7 +39427,7 @@
           },
           {
             "en": "Little Red Riding Hood",
-            "vi": "Cô bé quàng khăn đỏ"
+            "vi": "Bé gái quàng khăn đỏ"
           },
           {
             "en": "The Legend of the Watermelon",
@@ -39435,10 +39435,10 @@
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           }
         ],
-        "hint": "The Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nLittle Red Riding Hood - Cô bé quàng khăn đỏ\nThe Legend of the Watermelon - Sự tích dưa hấu\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu"
+        "hint": "The Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nLittle Red Riding Hood - Bé gái quàng khăn đỏ\nThe Legend of the Watermelon - Sự tích dưa hấu\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu"
       },
       {
         "id": 1791,
@@ -39873,8 +39873,8 @@
             "vi": "Jack nhảy múa sáng hôm qua."
           },
           {
-            "en": "Lucy and Peter bought some bread last summer.",
-            "vi": "Lucy và Peter mua bánh mì mùa hè năm ngoái."
+            "en": "Lucy and Peter bought some bread last Sunday.",
+            "vi": "Lucy và Peter mua bánh mì Chủ nhật tuần trước."
           },
           {
             "en": "David went to the zoo last month.",
@@ -39885,7 +39885,7 @@
             "vi": "Bạn đi sở thú tối qua."
           }
         ],
-        "hint": "Jack danced yesterday morning. - Jack nhảy múa sáng hôm qua.\nLucy and Peter bought some bread last summer. - Lucy và Peter mua bánh mì mùa hè năm ngoái.\nDavid went to the zoo last month. - David đi sở thú tháng trước.\nYou went to the zoo last night. - Bạn đi sở thú tối qua."
+        "hint": "Jack danced yesterday morning. - Jack nhảy múa sáng hôm qua.\nLucy and Peter bought some bread last Sunday. - Lucy và Peter mua bánh mì Chủ nhật tuần trước.\nDavid went to the zoo last month. - David đi sở thú tháng trước.\nYou went to the zoo last night. - Bạn đi sở thú tối qua."
       },
       {
         "id": 1811,
@@ -40375,8 +40375,8 @@
         "id": 1833,
         "title": [
           {
-            "en": "Linh will get up tomorrow.",
-            "vi": "Linh sẽ thức dậy ngày mai."
+            "en": "Linh will get up early tomorrow.",
+            "vi": "Linh sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "I will brush my teeth tomorrow.",
@@ -40391,7 +40391,7 @@
             "vi": "Chúng mình sẽ sưu tầm tem ngày mai."
           }
         ],
-        "hint": "Linh will get up tomorrow. - Linh sẽ thức dậy ngày mai.\nI will brush my teeth tomorrow. - Mình sẽ đánh răng ngày mai.\nHe will play the piano tomorrow morning. - Cậu ấy sẽ chơi đàn pi-a-nô sáng mai.\nWe will collect stamps tomorrow. - Chúng mình sẽ sưu tầm tem ngày mai."
+        "hint": "Linh will get up early tomorrow. - Linh sẽ dậy sớm vào ngày mai.\nI will brush my teeth tomorrow. - Mình sẽ đánh răng ngày mai.\nHe will play the piano tomorrow morning. - Cậu ấy sẽ chơi đàn pi-a-nô sáng mai.\nWe will collect stamps tomorrow. - Chúng mình sẽ sưu tầm tem ngày mai."
       },
       {
         "id": 1834,
@@ -40427,15 +40427,15 @@
             "vi": "Jenny sẽ thả diều sáng mai."
           },
           {
-            "en": "We will buy some bread next summer.",
-            "vi": "Chúng mình sẽ mua bánh mì mùa hè năm sau."
+            "en": "We will buy some bread next Sunday.",
+            "vi": "Chúng mình sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "David and Khang will play chess tomorrow.",
             "vi": "David và Khang sẽ chơi cờ vua ngày mai."
           }
         ],
-        "hint": "I will write an email tomorrow morning. - Mình sẽ viết thư điện tử sáng mai.\nJenny will fly a kite tomorrow morning. - Jenny sẽ thả diều sáng mai.\nWe will buy some bread next summer. - Chúng mình sẽ mua bánh mì mùa hè năm sau.\nDavid and Khang will play chess tomorrow. - David và Khang sẽ chơi cờ vua ngày mai."
+        "hint": "I will write an email tomorrow morning. - Mình sẽ viết thư điện tử sáng mai.\nJenny will fly a kite tomorrow morning. - Jenny sẽ thả diều sáng mai.\nWe will buy some bread next Sunday. - Chúng mình sẽ mua bánh mì Chủ nhật tuần sau.\nDavid and Khang will play chess tomorrow. - David và Khang sẽ chơi cờ vua ngày mai."
       },
       {
         "id": 1836,
@@ -41915,8 +41915,8 @@
         "id": 1903,
         "title": [
           {
-            "en": "We will go to bed tomorrow.",
-            "vi": "Chúng mình sẽ đi ngủ ngày mai."
+            "en": "We will go to bed early tonight.",
+            "vi": "Chúng mình sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "She will make a model plane tomorrow.",
@@ -41931,7 +41931,7 @@
             "vi": "Anna sẽ đi cắm trại ngày mai."
           }
         ],
-        "hint": "We will go to bed tomorrow. - Chúng mình sẽ đi ngủ ngày mai.\nShe will make a model plane tomorrow. - Cô ấy sẽ làm máy bay mô hình ngày mai.\nHe will study tomorrow morning. - Cậu ấy sẽ học bài sáng mai.\nAnna will go camping tomorrow. - Anna sẽ đi cắm trại ngày mai."
+        "hint": "We will go to bed early tonight. - Chúng mình sẽ đi ngủ sớm tối nay.\nShe will make a model plane tomorrow. - Cô ấy sẽ làm máy bay mô hình ngày mai.\nHe will study tomorrow morning. - Cậu ấy sẽ học bài sáng mai.\nAnna will go camping tomorrow. - Anna sẽ đi cắm trại ngày mai."
       },
       {
         "id": 1904,
@@ -43577,11 +43577,11 @@
             "vi": "Cô ấy trông như thế nào? - Cô ấy có mái tóc thẳng."
           },
           {
-            "en": "What's the matter? - I have fever.",
-            "vi": "Bạn bị làm sao vậy? - Mình bị sốt."
+            "en": "I have a headache. I should take a rest.",
+            "vi": "Mình bị đau đầu. Mình nên nghỉ ngơi."
           }
         ],
-        "hint": "What will you do tomorrow morning? - I will buy some bread. - Sáng mai bạn sẽ làm gì? - Mình sẽ mua bánh mì.\nWhose umbrella is this? - It's Rosy's. - Cái ô này của ai? - Nó là của Rosy.\nWhat does she look like? - She has straight hair. - Cô ấy trông như thế nào? - Cô ấy có mái tóc thẳng.\nWhat's the matter? - I have fever. - Bạn bị làm sao vậy? - Mình bị sốt."
+        "hint": "What will you do tomorrow morning? - I will buy some bread. - Sáng mai bạn sẽ làm gì? - Mình sẽ mua bánh mì.\nWhose umbrella is this? - It's Rosy's. - Cái ô này của ai? - Nó là của Rosy.\nWhat does she look like? - She has straight hair. - Cô ấy trông như thế nào? - Cô ấy có mái tóc thẳng.\nI have a headache. I should take a rest. - Mình bị đau đầu. Mình nên nghỉ ngơi."
       },
       {
         "id": 1979,
@@ -44027,8 +44027,8 @@
         "id": 1999,
         "title": [
           {
-            "en": "What's the matter? - I have fever.",
-            "vi": "Bạn bị làm sao vậy? - Mình bị sốt."
+            "en": "I have a headache. I should take a rest.",
+            "vi": "Mình bị đau đầu. Mình nên nghỉ ngơi."
           },
           {
             "en": "What did you do yesterday? - I caught fish.",
@@ -44043,7 +44043,7 @@
             "vi": "Chiếc mũ lưỡi trai giá bao nhiêu? - Nó giá 50.000 đồng."
           }
         ],
-        "hint": "What's the matter? - I have fever. - Bạn bị làm sao vậy? - Mình bị sốt.\nWhat did you do yesterday? - I caught fish. - Hôm qua bạn đã làm gì? - Mình đã bắt cá.\nWhat does he look like? - He has long black hair. - Anh ấy trông như thế nào? - Anh ấy có mái tóc dài màu đen.\nHow much is the cap? - It's 50,000 dong. - Chiếc mũ lưỡi trai giá bao nhiêu? - Nó giá 50.000 đồng."
+        "hint": "I have a headache. I should take a rest. - Mình bị đau đầu. Mình nên nghỉ ngơi.\nWhat did you do yesterday? - I caught fish. - Hôm qua bạn đã làm gì? - Mình đã bắt cá.\nWhat does he look like? - He has long black hair. - Anh ấy trông như thế nào? - Anh ấy có mái tóc dài màu đen.\nHow much is the cap? - It's 50,000 dong. - Chiếc mũ lưỡi trai giá bao nhiêu? - Nó giá 50.000 đồng."
       },
       {
         "id": 2000,
@@ -45160,8 +45160,8 @@
             "vi": "Mình viết thư điện tử tháng trước."
           },
           {
-            "en": "Daisy went to bed yesterday.",
-            "vi": "Daisy đi ngủ hôm qua."
+            "en": "Daisy went to bed late last night.",
+            "vi": "Daisy đi ngủ muộn tối qua."
           },
           {
             "en": "Jenny ate noodles two days ago.",
@@ -45172,7 +45172,7 @@
             "vi": "Ông mình xem phim hoạt hình hôm qua."
           }
         ],
-        "hint": "I wrote an email last month. - Mình viết thư điện tử tháng trước.\nDaisy went to bed yesterday. - Daisy đi ngủ hôm qua.\nJenny ate noodles two days ago. - Jenny ăn mì hai ngày trước.\nMy grandfather watched cartoons yesterday. - Ông mình xem phim hoạt hình hôm qua."
+        "hint": "I wrote an email last month. - Mình viết thư điện tử tháng trước.\nDaisy went to bed late last night. - Daisy đi ngủ muộn tối qua.\nJenny ate noodles two days ago. - Jenny ăn mì hai ngày trước.\nMy grandfather watched cartoons yesterday. - Ông mình xem phim hoạt hình hôm qua."
       },
       {
         "id": 2051,
@@ -45257,10 +45257,10 @@
           },
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           }
         ],
-        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nThe Three Little Pigs - Ba chú heo con\nPinocchio - Cậu bé người gỗ Pinocchio"
+        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nThe Three Little Pigs - Ba chú heo con\nPinocchio - Bé trai người gỗ Pinocchio"
       },
       {
         "id": 2055,
@@ -45446,8 +45446,8 @@
             "vi": "Jack sẽ đi cắm trại mùa hè năm sau."
           },
           {
-            "en": "Minh will go to bed tomorrow.",
-            "vi": "Minh sẽ đi ngủ ngày mai."
+            "en": "Minh will go to bed early tonight.",
+            "vi": "Minh sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "She will have dinner tonight.",
@@ -45458,7 +45458,7 @@
             "vi": "Mình sẽ chạy trong công viên sáng mai."
           }
         ],
-        "hint": "Jack will go camping next summer. - Jack sẽ đi cắm trại mùa hè năm sau.\nMinh will go to bed tomorrow. - Minh sẽ đi ngủ ngày mai.\nShe will have dinner tonight. - Cô ấy sẽ ăn tối tối nay.\nI will run in the park tomorrow morning. - Mình sẽ chạy trong công viên sáng mai."
+        "hint": "Jack will go camping next summer. - Jack sẽ đi cắm trại mùa hè năm sau.\nMinh will go to bed early tonight. - Minh sẽ đi ngủ sớm tối nay.\nShe will have dinner tonight. - Cô ấy sẽ ăn tối tối nay.\nI will run in the park tomorrow morning. - Mình sẽ chạy trong công viên sáng mai."
       },
       {
         "id": 2064,
@@ -45904,8 +45904,8 @@
         "id": 2084,
         "title": [
           {
-            "en": "Peter will get up tomorrow.",
-            "vi": "Peter sẽ thức dậy ngày mai."
+            "en": "Peter will get up early tomorrow.",
+            "vi": "Peter sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "You will go camping tomorrow morning.",
@@ -45920,7 +45920,7 @@
             "vi": "Cô ấy sẽ làm bánh sáng mai."
           }
         ],
-        "hint": "Peter will get up tomorrow. - Peter sẽ thức dậy ngày mai.\nYou will go camping tomorrow morning. - Bạn sẽ đi cắm trại sáng mai.\nMinh will go swimming next week. - Minh sẽ đi bơi tuần sau.\nShe will make a cake tomorrow morning. - Cô ấy sẽ làm bánh sáng mai."
+        "hint": "Peter will get up early tomorrow. - Peter sẽ dậy sớm vào ngày mai.\nYou will go camping tomorrow morning. - Bạn sẽ đi cắm trại sáng mai.\nMinh will go swimming next week. - Minh sẽ đi bơi tuần sau.\nShe will make a cake tomorrow morning. - Cô ấy sẽ làm bánh sáng mai."
       },
       {
         "id": 2085,
@@ -46477,7 +46477,7 @@
         "title": [
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "The Legend of the Watermelon",
@@ -46489,10 +46489,10 @@
           },
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           }
         ],
-        "hint": "Pinocchio - Cậu bé người gỗ Pinocchio\nThe Legend of the Watermelon - Sự tích dưa hấu\nTam and Cam - Tấm Cám\nCinderella - Cô bé Lọ Lem"
+        "hint": "Pinocchio - Bé trai người gỗ Pinocchio\nThe Legend of the Watermelon - Sự tích dưa hấu\nTam and Cam - Tấm Cám\nCinderella - Bé gái Lọ Lem"
       },
       {
         "id": 2111,
@@ -46511,10 +46511,10 @@
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           }
         ],
-        "hint": "The Ugly Duckling - Vịt con xấu xí\nTam and Cam - Tấm Cám\nSnow White - Nàng Bạch Tuyết\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu"
+        "hint": "The Ugly Duckling - Vịt con xấu xí\nTam and Cam - Tấm Cám\nSnow White - Nàng Bạch Tuyết\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu"
       },
       {
         "id": 2112,
@@ -46788,8 +46788,8 @@
             "vi": "Mình sẽ uống sữa sáng mai."
           },
           {
-            "en": "He will go to bed tomorrow.",
-            "vi": "Cậu ấy sẽ đi ngủ ngày mai."
+            "en": "He will go to bed early tonight.",
+            "vi": "Cậu ấy sẽ đi ngủ sớm tối nay."
           },
           {
             "en": "Lucy will fly a kite tonight.",
@@ -46800,7 +46800,7 @@
             "vi": "Quan sẽ nói tiếng Anh ngày mai."
           }
         ],
-        "hint": "I will drink milk tomorrow morning. - Mình sẽ uống sữa sáng mai.\nHe will go to bed tomorrow. - Cậu ấy sẽ đi ngủ ngày mai.\nLucy will fly a kite tonight. - Lucy sẽ thả diều tối nay.\nQuan will speak English tomorrow. - Quan sẽ nói tiếng Anh ngày mai."
+        "hint": "I will drink milk tomorrow morning. - Mình sẽ uống sữa sáng mai.\nHe will go to bed early tonight. - Cậu ấy sẽ đi ngủ sớm tối nay.\nLucy will fly a kite tonight. - Lucy sẽ thả diều tối nay.\nQuan will speak English tomorrow. - Quan sẽ nói tiếng Anh ngày mai."
       },
       {
         "id": 2125,
@@ -47365,14 +47365,14 @@
           },
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           }
         ],
-        "hint": "The Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nThe Three Little Pigs - Ba chú heo con\nCinderella - Cô bé Lọ Lem\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu"
+        "hint": "The Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nThe Three Little Pigs - Ba chú heo con\nCinderella - Bé gái Lọ Lem\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu"
       },
       {
         "id": 2151,
@@ -47602,8 +47602,8 @@
             "vi": "Bố mình sẽ đi câu cá mùa hè năm sau."
           },
           {
-            "en": "You will buy some bread next summer.",
-            "vi": "Bạn sẽ mua bánh mì mùa hè năm sau."
+            "en": "You will buy some bread next Sunday.",
+            "vi": "Bạn sẽ mua bánh mì Chủ nhật tuần sau."
           },
           {
             "en": "You will make a cake next week.",
@@ -47614,7 +47614,7 @@
             "vi": "Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
           }
         ],
-        "hint": "My father will go fishing next summer. - Bố mình sẽ đi câu cá mùa hè năm sau.\nYou will buy some bread next summer. - Bạn sẽ mua bánh mì mùa hè năm sau.\nYou will make a cake next week. - Bạn sẽ làm bánh tuần sau.\nMy sister will do morning exercise tomorrow. - Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
+        "hint": "My father will go fishing next summer. - Bố mình sẽ đi câu cá mùa hè năm sau.\nYou will buy some bread next Sunday. - Bạn sẽ mua bánh mì Chủ nhật tuần sau.\nYou will make a cake next week. - Bạn sẽ làm bánh tuần sau.\nMy sister will do morning exercise tomorrow. - Chị gái mình sẽ tập thể dục buổi sáng ngày mai."
       },
       {
         "id": 2162,
@@ -47730,8 +47730,8 @@
         "id": 2167,
         "title": [
           {
-            "en": "Tim and Jenny will get up tomorrow.",
-            "vi": "Tim và Jenny sẽ thức dậy ngày mai."
+            "en": "Tim and Jenny will get up early tomorrow.",
+            "vi": "Tim và Jenny sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "My friends will study next Sunday.",
@@ -47746,7 +47746,7 @@
             "vi": "Họ sẽ đọc truyện tranh ngày mai."
           }
         ],
-        "hint": "Tim and Jenny will get up tomorrow. - Tim và Jenny sẽ thức dậy ngày mai.\nMy friends will study next Sunday. - Các bạn của mình sẽ học bài Chủ nhật tuần sau.\nMy brother will go to the zoo tonight. - Anh trai mình sẽ đi sở thú tối nay.\nThey will read comics tomorrow. - Họ sẽ đọc truyện tranh ngày mai."
+        "hint": "Tim and Jenny will get up early tomorrow. - Tim và Jenny sẽ dậy sớm vào ngày mai.\nMy friends will study next Sunday. - Các bạn của mình sẽ học bài Chủ nhật tuần sau.\nMy brother will go to the zoo tonight. - Anh trai mình sẽ đi sở thú tối nay.\nThey will read comics tomorrow. - Họ sẽ đọc truyện tranh ngày mai."
       },
       {
         "id": 2168,
@@ -48629,11 +48629,11 @@
             "vi": "Anh trai mình sẽ thăm ông bà mùa hè năm sau."
           },
           {
-            "en": "She will go to bed tomorrow.",
-            "vi": "Cô ấy sẽ đi ngủ ngày mai."
+            "en": "She will go to bed early tonight.",
+            "vi": "Cô ấy sẽ đi ngủ sớm tối nay."
           }
         ],
-        "hint": "Mai will dance tomorrow morning. - Mai sẽ nhảy múa sáng mai.\nAmy will go to school tomorrow. - Amy sẽ đi học ngày mai.\nMy brother will visit his grandparents next summer. - Anh trai mình sẽ thăm ông bà mùa hè năm sau.\nShe will go to bed tomorrow. - Cô ấy sẽ đi ngủ ngày mai."
+        "hint": "Mai will dance tomorrow morning. - Mai sẽ nhảy múa sáng mai.\nAmy will go to school tomorrow. - Amy sẽ đi học ngày mai.\nMy brother will visit his grandparents next summer. - Anh trai mình sẽ thăm ông bà mùa hè năm sau.\nShe will go to bed early tonight. - Cô ấy sẽ đi ngủ sớm tối nay."
       },
       {
         "id": 2208,
@@ -49901,15 +49901,15 @@
             "vi": "Mai sẽ nói tiếng Anh tuần sau."
           },
           {
-            "en": "Long and Max will get up tomorrow.",
-            "vi": "Long và Max sẽ thức dậy ngày mai."
+            "en": "Long and Max will get up early tomorrow.",
+            "vi": "Long và Max sẽ dậy sớm vào ngày mai."
           },
           {
             "en": "She will study tomorrow.",
             "vi": "Cô ấy sẽ học bài ngày mai."
           }
         ],
-        "hint": "We will speak English next Sunday. - Chúng mình sẽ nói tiếng Anh Chủ nhật tuần sau.\nMai will speak English next week. - Mai sẽ nói tiếng Anh tuần sau.\nLong and Max will get up tomorrow. - Long và Max sẽ thức dậy ngày mai.\nShe will study tomorrow. - Cô ấy sẽ học bài ngày mai."
+        "hint": "We will speak English next Sunday. - Chúng mình sẽ nói tiếng Anh Chủ nhật tuần sau.\nMai will speak English next week. - Mai sẽ nói tiếng Anh tuần sau.\nLong and Max will get up early tomorrow. - Long và Max sẽ dậy sớm vào ngày mai.\nShe will study tomorrow. - Cô ấy sẽ học bài ngày mai."
       },
       {
         "id": 2266,
@@ -50280,10 +50280,10 @@
           },
           {
             "en": "Goldilocks and the Three Bears",
-            "vi": "Cô bé tóc vàng và ba chú gấu"
+            "vi": "Bé gái tóc vàng và ba chú gấu"
           }
         ],
-        "hint": "The Legend of the Watermelon - Sự tích dưa hấu\nJack and the Beanstalk - Jack và cây đậu thần\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nGoldilocks and the Three Bears - Cô bé tóc vàng và ba chú gấu"
+        "hint": "The Legend of the Watermelon - Sự tích dưa hấu\nJack and the Beanstalk - Jack và cây đậu thần\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nGoldilocks and the Three Bears - Bé gái tóc vàng và ba chú gấu"
       },
       {
         "id": 2283,
@@ -50323,11 +50323,11 @@
             "vi": "Bill và Tom sẽ bắt cá tối nay."
           },
           {
-            "en": "Tim and Jenny will get up tomorrow.",
-            "vi": "Tim và Jenny sẽ thức dậy ngày mai."
+            "en": "Tim and Jenny will get up early tomorrow.",
+            "vi": "Tim và Jenny sẽ dậy sớm vào ngày mai."
           }
         ],
-        "hint": "My friends will take photos next week. - Các bạn của mình sẽ chụp ảnh tuần sau.\nThey will ride a bike tomorrow morning. - Họ sẽ đạp xe sáng mai.\nBill and Tom will catch fish tonight. - Bill và Tom sẽ bắt cá tối nay.\nTim and Jenny will get up tomorrow. - Tim và Jenny sẽ thức dậy ngày mai."
+        "hint": "My friends will take photos next week. - Các bạn của mình sẽ chụp ảnh tuần sau.\nThey will ride a bike tomorrow morning. - Họ sẽ đạp xe sáng mai.\nBill and Tom will catch fish tonight. - Bill và Tom sẽ bắt cá tối nay.\nTim and Jenny will get up early tomorrow. - Tim và Jenny sẽ dậy sớm vào ngày mai."
       },
       {
         "id": 2285,
@@ -50993,8 +50993,8 @@
         "id": 2315,
         "title": [
           {
-            "en": "What's the matter? - I have fever.",
-            "vi": "Bạn bị làm sao vậy? - Mình bị sốt."
+            "en": "I have a headache. I should take a rest.",
+            "vi": "Mình bị đau đầu. Mình nên nghỉ ngơi."
           },
           {
             "en": "When is your birthday? - It's on the sixteenth of October.",
@@ -51009,7 +51009,7 @@
             "vi": "Bạn có thường đi xem phim không? - Ba lần một tháng."
           }
         ],
-        "hint": "What's the matter? - I have fever. - Bạn bị làm sao vậy? - Mình bị sốt.\nWhen is your birthday? - It's on the sixteenth of October. - Sinh nhật của bạn khi nào? - Vào ngày 16 tháng 10.\nHow much is the cap? - It's 90,000 dong. - Chiếc mũ lưỡi trai giá bao nhiêu? - Nó giá 90.000 đồng.\nHow often do you go to the cinema? - Three times a month. - Bạn có thường đi xem phim không? - Ba lần một tháng."
+        "hint": "I have a headache. I should take a rest. - Mình bị đau đầu. Mình nên nghỉ ngơi.\nWhen is your birthday? - It's on the sixteenth of October. - Sinh nhật của bạn khi nào? - Vào ngày 16 tháng 10.\nHow much is the cap? - It's 90,000 dong. - Chiếc mũ lưỡi trai giá bao nhiêu? - Nó giá 90.000 đồng.\nHow often do you go to the cinema? - Three times a month. - Bạn có thường đi xem phim không? - Ba lần một tháng."
       },
       {
         "id": 2316,
@@ -51225,11 +51225,11 @@
             "vi": "Bạn sẽ dọn phòng Chủ nhật tuần sau."
           },
           {
-            "en": "Minh will go to bed tomorrow.",
-            "vi": "Minh sẽ đi ngủ ngày mai."
+            "en": "Minh will go to bed early tonight.",
+            "vi": "Minh sẽ đi ngủ sớm tối nay."
           }
         ],
-        "hint": "Nga will do morning exercise tomorrow. - Nga sẽ tập thể dục buổi sáng ngày mai.\nI will run in the park tonight. - Mình sẽ chạy trong công viên tối nay.\nYou will tidy your room next Sunday. - Bạn sẽ dọn phòng Chủ nhật tuần sau.\nMinh will go to bed tomorrow. - Minh sẽ đi ngủ ngày mai."
+        "hint": "Nga will do morning exercise tomorrow. - Nga sẽ tập thể dục buổi sáng ngày mai.\nI will run in the park tonight. - Mình sẽ chạy trong công viên tối nay.\nYou will tidy your room next Sunday. - Bạn sẽ dọn phòng Chủ nhật tuần sau.\nMinh will go to bed early tonight. - Minh sẽ đi ngủ sớm tối nay."
       },
       {
         "id": 2326,
@@ -51499,8 +51499,8 @@
         "id": 2338,
         "title": [
           {
-            "en": "Lucy and Peter bought some bread last summer.",
-            "vi": "Lucy và Peter mua bánh mì mùa hè năm ngoái."
+            "en": "Lucy and Peter bought some bread last Sunday.",
+            "vi": "Lucy và Peter mua bánh mì Chủ nhật tuần trước."
           },
           {
             "en": "Lan played the guitar two days ago.",
@@ -51515,7 +51515,7 @@
             "vi": "Chúng mình làm máy bay mô hình mùa hè năm ngoái."
           }
         ],
-        "hint": "Lucy and Peter bought some bread last summer. - Lucy và Peter mua bánh mì mùa hè năm ngoái.\nLan played the guitar two days ago. - Lan chơi đàn ghi-ta hai ngày trước.\nThey played volleyball yesterday. - Họ chơi bóng chuyền hôm qua.\nWe made a model plane last summer. - Chúng mình làm máy bay mô hình mùa hè năm ngoái."
+        "hint": "Lucy and Peter bought some bread last Sunday. - Lucy và Peter mua bánh mì Chủ nhật tuần trước.\nLan played the guitar two days ago. - Lan chơi đàn ghi-ta hai ngày trước.\nThey played volleyball yesterday. - Họ chơi bóng chuyền hôm qua.\nWe made a model plane last summer. - Chúng mình làm máy bay mô hình mùa hè năm ngoái."
       },
       {
         "id": 2339,
@@ -51610,7 +51610,7 @@
         "title": [
           {
             "en": "Pinocchio",
-            "vi": "Cậu bé người gỗ Pinocchio"
+            "vi": "Bé trai người gỗ Pinocchio"
           },
           {
             "en": "The Legend of Hoan Kiem Lake",
@@ -51625,7 +51625,7 @@
             "vi": "Thánh Gióng"
           }
         ],
-        "hint": "Pinocchio - Cậu bé người gỗ Pinocchio\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nSaint Giong - Thánh Gióng"
+        "hint": "Pinocchio - Bé trai người gỗ Pinocchio\nThe Legend of Hoan Kiem Lake - Sự tích Hồ Gươm\nThe Mountain God and the Water God - Sơn Tinh, Thủy Tinh\nSaint Giong - Thánh Gióng"
       },
       {
         "id": 2344,
@@ -51863,11 +51863,11 @@
             "vi": "Mẹ mình sẽ bắt cá sáng mai."
           },
           {
-            "en": "My grandfather will climb trees tomorrow.",
-            "vi": "Ông mình sẽ trèo cây ngày mai."
+            "en": "My grandfather will water the plants tomorrow.",
+            "vi": "Ông mình sẽ tưới cây vào ngày mai."
           }
         ],
-        "hint": "Rosy will have lunch tomorrow. - Rosy sẽ ăn trưa ngày mai.\nKate will go swimming tomorrow morning. - Kate sẽ đi bơi sáng mai.\nMy mother will catch fish tomorrow morning. - Mẹ mình sẽ bắt cá sáng mai.\nMy grandfather will climb trees tomorrow. - Ông mình sẽ trèo cây ngày mai."
+        "hint": "Rosy will have lunch tomorrow. - Rosy sẽ ăn trưa ngày mai.\nKate will go swimming tomorrow morning. - Kate sẽ đi bơi sáng mai.\nMy mother will catch fish tomorrow morning. - Mẹ mình sẽ bắt cá sáng mai.\nMy grandfather will water the plants tomorrow. - Ông mình sẽ tưới cây vào ngày mai."
       },
       {
         "id": 2355,
@@ -52475,15 +52475,15 @@
             "vi": "Minh sẽ nhảy dây Chủ nhật tuần sau."
           },
           {
-            "en": "My grandfather will climb trees tomorrow.",
-            "vi": "Ông mình sẽ trèo cây ngày mai."
+            "en": "My grandfather will water the plants tomorrow.",
+            "vi": "Ông mình sẽ tưới cây vào ngày mai."
           },
           {
             "en": "We will help our mother tomorrow.",
             "vi": "Chúng mình sẽ giúp mẹ ngày mai."
           }
         ],
-        "hint": "Sue will study Maths next week. - Sue sẽ học Toán tuần sau.\nMinh will skip rope next Sunday. - Minh sẽ nhảy dây Chủ nhật tuần sau.\nMy grandfather will climb trees tomorrow. - Ông mình sẽ trèo cây ngày mai.\nWe will help our mother tomorrow. - Chúng mình sẽ giúp mẹ ngày mai."
+        "hint": "Sue will study Maths next week. - Sue sẽ học Toán tuần sau.\nMinh will skip rope next Sunday. - Minh sẽ nhảy dây Chủ nhật tuần sau.\nMy grandfather will water the plants tomorrow. - Ông mình sẽ tưới cây vào ngày mai.\nWe will help our mother tomorrow. - Chúng mình sẽ giúp mẹ ngày mai."
       },
       {
         "id": 2383,
@@ -52721,11 +52721,11 @@
             "vi": "Amy sẽ nói tiếng Anh ngày mai."
           },
           {
-            "en": "Peter will get up tomorrow.",
-            "vi": "Peter sẽ thức dậy ngày mai."
+            "en": "Peter will get up early tomorrow.",
+            "vi": "Peter sẽ dậy sớm vào ngày mai."
           }
         ],
-        "hint": "Amy will read comics tonight. - Amy sẽ đọc truyện tranh tối nay.\nHe will tidy his room tomorrow. - Cậu ấy sẽ dọn phòng ngày mai.\nAmy will speak English tomorrow. - Amy sẽ nói tiếng Anh ngày mai.\nPeter will get up tomorrow. - Peter sẽ thức dậy ngày mai."
+        "hint": "Amy will read comics tonight. - Amy sẽ đọc truyện tranh tối nay.\nHe will tidy his room tomorrow. - Cậu ấy sẽ dọn phòng ngày mai.\nAmy will speak English tomorrow. - Amy sẽ nói tiếng Anh ngày mai.\nPeter will get up early tomorrow. - Peter sẽ dậy sớm vào ngày mai."
       },
       {
         "id": 2394,
@@ -52762,14 +52762,14 @@
           },
           {
             "en": "Cinderella",
-            "vi": "Cô bé Lọ Lem"
+            "vi": "Bé gái Lọ Lem"
           },
           {
             "en": "Snow White",
             "vi": "Nàng Bạch Tuyết"
           }
         ],
-        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Star Fruit Tree - Cây khế\nCinderella - Cô bé Lọ Lem\nSnow White - Nàng Bạch Tuyết"
+        "hint": "Jack and the Beanstalk - Jack và cây đậu thần\nThe Star Fruit Tree - Cây khế\nCinderella - Bé gái Lọ Lem\nSnow White - Nàng Bạch Tuyết"
       },
       {
         "id": 2396,
@@ -52801,8 +52801,8 @@
             "vi": "Daisy và Bao uống sữa Chủ nhật tuần trước."
           },
           {
-            "en": "My brother went to bed yesterday.",
-            "vi": "Anh trai mình đi ngủ hôm qua."
+            "en": "My brother went to bed late last night.",
+            "vi": "Anh trai mình đi ngủ muộn tối qua."
           },
           {
             "en": "We swam yesterday.",
@@ -52813,7 +52813,7 @@
             "vi": "Ben học Toán tối qua."
           }
         ],
-        "hint": "Daisy and Bao drank milk last Sunday. - Daisy và Bao uống sữa Chủ nhật tuần trước.\nMy brother went to bed yesterday. - Anh trai mình đi ngủ hôm qua.\nWe swam yesterday. - Chúng mình bơi hôm qua.\nBen studied Maths last night. - Ben học Toán tối qua."
+        "hint": "Daisy and Bao drank milk last Sunday. - Daisy và Bao uống sữa Chủ nhật tuần trước.\nMy brother went to bed late last night. - Anh trai mình đi ngủ muộn tối qua.\nWe swam yesterday. - Chúng mình bơi hôm qua.\nBen studied Maths last night. - Ben học Toán tối qua."
       },
       {
         "id": 2398,

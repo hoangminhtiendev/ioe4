@@ -107,7 +107,7 @@
         "value": {
           "id": 241,
           "audioUrl": "",
-          "question": "",
+          "question": "con chuột",
           "correctAnswer": [
             "M",
             "OU",
@@ -186,7 +186,7 @@
         "type": "multiChoice",
         "value": {
           "id": 242,
-          "question": "<i>Choose the missing letter.</i>\n<b>Jan_ary</b>",
+          "question": "Choose the missing letter.\nJan_ary",
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
@@ -226,7 +226,7 @@
         "value": {
           "id": 242,
           "audioUrl": "",
-          "question": "",
+          "question": "At Halloween, we carve pumpkins.",
           "correctAnswer": [
             "At",
             "Halloween,",
@@ -272,7 +272,7 @@
         "value": {
           "id": 243,
           "sentence": "be_room",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bedroom.png",
           "audioUrl": "",
           "answer": "d",
           "hint": "bedroom: phòng ngủ",
@@ -473,7 +473,7 @@
         "value": {
           "id": 1,
           "audioUrl": "",
-          "question": "",
+          "question": "dừng",
           "correctAnswer": [
             "ST",
             "OP"
@@ -590,7 +590,7 @@
         "value": {
           "id": 2,
           "audioUrl": "",
-          "question": "",
+          "question": "Vy likes singing.",
           "correctAnswer": [
             "Vy",
             "likes",
@@ -640,7 +640,7 @@
           "id": 244,
           "sentence": "pati_nt",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/patient.mp3",
           "answer": "e",
           "hint": "patient: kiên nhẫn",
           "topicId": 2
@@ -716,7 +716,7 @@
         "value": {
           "id": 244,
           "audioUrl": "",
-          "question": "",
+          "question": "I have a rabbit. Its name is Mimi.",
           "correctAnswer": [
             "I",
             "have",
@@ -853,7 +853,7 @@
             "chơi bóng chuyền."
           ],
           "scramble": [
-            "Chúng mình",
+            "nhưng",
             "chơi bóng chuyền.",
             "Họ",
             "không biết"
@@ -966,7 +966,7 @@
         "value": {
           "id": 246,
           "audioUrl": "",
-          "question": "",
+          "question": "con tê giác",
           "correctAnswer": [
             "R",
             "HI",
@@ -1205,7 +1205,7 @@
         "value": {
           "id": 4,
           "audioUrl": "",
-          "question": "",
+          "question": "I am active.",
           "correctAnswer": [
             "I",
             "am",
@@ -1332,7 +1332,7 @@
         "value": {
           "id": 247,
           "audioUrl": "",
-          "question": "",
+          "question": "Yesterday I did my homework.",
           "correctAnswer": [
             "Yesterday",
             "I",
@@ -1579,7 +1579,7 @@
         "value": {
           "id": 249,
           "audioUrl": "",
-          "question": "",
+          "question": "This is my cousin. He is a postman.",
           "correctAnswer": [
             "This",
             "is",
@@ -1715,7 +1715,7 @@
             "tham lam."
           ],
           "scramble": [
-            "David",
+            "nhưng",
             "Họ",
             "tham lam."
           ],
@@ -1827,7 +1827,7 @@
         "value": {
           "id": 6,
           "audioUrl": "",
-          "question": "",
+          "question": "đi (xe)",
           "correctAnswer": [
             "R",
             "I",
@@ -1876,7 +1876,7 @@
         "value": {
           "id": 250,
           "sentence": "gor_lla",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/gorilla.png",
           "audioUrl": "",
           "answer": "i",
           "hint": "gorilla: con khỉ đột",
@@ -1961,7 +1961,7 @@
           ],
           "scramble": [
             "mỗi sáng.",
-            "Anna và Mai",
+            "nhưng",
             "thả diều",
             "Cậu ấy"
           ],
@@ -2073,7 +2073,7 @@
         "value": {
           "id": 251,
           "audioUrl": "",
-          "question": "",
+          "question": "má",
           "correctAnswer": [
             "CH",
             "EE",
@@ -2152,8 +2152,8 @@
         "type": "multiChoice",
         "value": {
           "id": 252,
-          "question": "<i>Choose the missing letter.</i>\n<b>re_orter</b>",
-          "questionImageUrl": "",
+          "question": "Choose the missing letter.\nre_orter",
+          "questionImageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/reporter.png",
           "questionAudioUrl": "",
           "choices": [
             "A. d",
@@ -2192,7 +2192,7 @@
         "value": {
           "id": 252,
           "audioUrl": "",
-          "question": "",
+          "question": "Peter did the laundry yesterday.",
           "correctAnswer": [
             "Peter",
             "did",
@@ -2315,7 +2315,7 @@
         "value": {
           "id": 7,
           "audioUrl": "",
-          "question": "",
+          "question": "They were not handsome.",
           "correctAnswer": [
             "They",
             "were not",
@@ -2486,7 +2486,7 @@
         "value": {
           "id": 253,
           "sentence": "_hark",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/shark.png",
           "audioUrl": "",
           "answer": "s",
           "hint": "shark: cá mập",
@@ -2611,7 +2611,7 @@
           "id": 254,
           "sentence": "hone_t",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/honest.mp3",
           "answer": "s",
           "hint": "honest: trung thực",
           "topicId": 2
@@ -2687,7 +2687,7 @@
         "value": {
           "id": 254,
           "audioUrl": "",
-          "question": "",
+          "question": "My grandma is slim. She likes collecting stamps.",
           "correctAnswer": [
             "My",
             "grandma",
@@ -2722,12 +2722,12 @@
           "question": "",
           "imageUrls": [
             "https://hoangminhtiendev.github.io/ioe4/photos/heisswimming.png",
-            "https://hoangminhtiendev.github.io/ioe4/photos/theywaterpark.png",
+            "https://hoangminhtiendev.github.io/ioe4/photos/isometimesgotothewaterpark.png",
             "https://hoangminhtiendev.github.io/ioe4/photos/hedrinkswater.png"
           ],
           "imageNames": [
             "He is swimming.",
-            "They water park.",
+            "I sometimes go to the water park.",
             "He drinks water."
           ],
           "correctIndex": 2,
@@ -2824,7 +2824,7 @@
             "sau giờ học."
           ],
           "scramble": [
-            "Mẹ mình nấu ăn",
+            "nhưng",
             "Emma",
             "nhảy múa",
             "sau giờ học."
@@ -2937,7 +2937,7 @@
         "value": {
           "id": 9,
           "audioUrl": "",
-          "question": "",
+          "question": "She visits an eco-farm.",
           "correctAnswer": [
             "She",
             "visits",
@@ -2982,7 +2982,7 @@
         "value": {
           "id": 10,
           "sentence": "_ushion",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cushion.png",
           "audioUrl": "",
           "answer": "c",
           "hint": "cushion: gối tựa",
@@ -3065,7 +3065,7 @@
             "hồi hộp."
           ],
           "scramble": [
-            "Mia cũng",
+            "nhưng",
             "Emma",
             "hồi hộp."
           ],
@@ -3107,7 +3107,7 @@
         "value": {
           "id": 256,
           "sentence": "nep_ew",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/nephew.png",
           "audioUrl": "",
           "answer": "h",
           "hint": "nephew: cháu trai",
@@ -3184,7 +3184,7 @@
         "value": {
           "id": 256,
           "audioUrl": "",
-          "question": "",
+          "question": "miệng",
           "correctAnswer": [
             "M",
             "OUT",
@@ -3303,7 +3303,7 @@
         "value": {
           "id": 257,
           "audioUrl": "",
-          "question": "",
+          "question": "She sometimes cooks Vietnamese food.",
           "correctAnswer": [
             "She",
             "sometimes",
@@ -3550,7 +3550,7 @@
         "value": {
           "id": 11,
           "audioUrl": "",
-          "question": "",
+          "question": "vẽ",
           "correctAnswer": [
             "DR",
             "A",
@@ -3592,7 +3592,7 @@
         "value": {
           "id": 12,
           "sentence": "wi_dy",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/windy.png",
           "audioUrl": "",
           "answer": "n",
           "hint": "windy: trời có gió",
@@ -3669,7 +3669,7 @@
         "value": {
           "id": 12,
           "audioUrl": "",
-          "question": "",
+          "question": "My sister is helpful.",
           "correctAnswer": [
             "My",
             "sister",
@@ -3797,7 +3797,7 @@
         "value": {
           "id": 259,
           "audioUrl": "",
-          "question": "",
+          "question": "This is my glue stick. It is white.",
           "correctAnswer": [
             "This",
             "is",
@@ -3936,7 +3936,7 @@
           "scramble": [
             "hát",
             "mỗi Chủ nhật.",
-            "Mình",
+            "nhưng",
             "Bà mình"
           ],
           "hint": "My grandmother sings songs every Sunday. → Bà mình hát mỗi Chủ nhật.",
@@ -4047,7 +4047,7 @@
         "value": {
           "id": 261,
           "audioUrl": "",
-          "question": "",
+          "question": "khoai tây chiên",
           "correctAnswer": [
             "CH",
             "I",
@@ -4088,11 +4088,11 @@
         "type": "completeSentence",
         "value": {
           "id": 13,
-          "sentence": "My _ _ _ _ climbs trees every morning.",
+          "sentence": "Amy _ _ _ _ _ a bike every morning.",
           "imageUrl": "",
-          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/myauntclimbstreeseverymorning.mp3",
-          "answer": "aunt",
-          "hint": "My aunt climbs trees every morning: Cô mình trèo cây mỗi sáng.",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/amyridesabikeeverymorning.mp3",
+          "answer": "rides",
+          "hint": "Amy rides a bike every morning: Amy đạp xe mỗi sáng.",
           "topicId": 1
         }
       },
@@ -4288,7 +4288,7 @@
         "value": {
           "id": 14,
           "audioUrl": "",
-          "question": "",
+          "question": "We've got a horse.",
           "correctAnswer": [
             "We've",
             "got",
@@ -4417,7 +4417,7 @@
         "value": {
           "id": 262,
           "audioUrl": "",
-          "question": "",
+          "question": "He visits Dam Sen Aquarium.",
           "correctAnswer": [
             "He",
             "visits",
@@ -4664,7 +4664,7 @@
         "value": {
           "id": 264,
           "audioUrl": "",
-          "question": "",
+          "question": "Its head was small. Its tail was long.",
           "correctAnswer": [
             "Its",
             "head",
@@ -4777,15 +4777,15 @@
           "imageUrls": [
             "https://hoangminhtiendev.github.io/ioe4/photos/wife.png",
             "https://hoangminhtiendev.github.io/ioe4/photos/boy.png",
-            "https://hoangminhtiendev.github.io/ioe4/photos/brother.png"
+            "https://hoangminhtiendev.github.io/ioe4/photos/baby.png"
           ],
           "imageNames": [
             "wife",
             "boy",
-            "brother"
+            "baby"
           ],
           "correctIndex": 1,
-          "hint": "boy: cậu bé",
+          "hint": "boy: bé trai",
           "topicId": 2
         }
       },
@@ -4802,7 +4802,7 @@
           "scramble": [
             "rất ích kỉ.",
             "Max",
-            "Mẹ mình nấu ăn"
+            "nhưng"
           ],
           "hint": "Max is very selfish. → Max rất ích kỉ.",
           "eraseFlag": 0,
@@ -4912,7 +4912,7 @@
         "value": {
           "id": 16,
           "audioUrl": "",
-          "question": "",
+          "question": "em bé",
           "correctAnswer": [
             "BA",
             "B",
@@ -5046,7 +5046,7 @@
           ],
           "scramble": [
             "bây giờ.",
-            "Jane",
+            "nhưng",
             "đang giúp mẹ",
             "Mai"
           ],
@@ -5081,7 +5081,7 @@
         "value": {
           "id": 266,
           "sentence": "av_cado",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/avocado.png",
           "audioUrl": "",
           "answer": "o",
           "hint": "avocado: quả bơ",
@@ -5158,7 +5158,7 @@
         "value": {
           "id": 266,
           "audioUrl": "",
-          "question": "",
+          "question": "Ai Cập",
           "correctAnswer": [
             "E",
             "GY",
@@ -5277,7 +5277,7 @@
         "value": {
           "id": 267,
           "audioUrl": "",
-          "question": "",
+          "question": "They will speak English tonight.",
           "correctAnswer": [
             "They",
             "will",
@@ -5400,7 +5400,7 @@
         "value": {
           "id": 17,
           "audioUrl": "",
-          "question": "",
+          "question": "Its head was small.",
           "correctAnswer": [
             "Its",
             "head",
@@ -5774,7 +5774,7 @@
         "value": {
           "id": 269,
           "audioUrl": "",
-          "question": "",
+          "question": "My grandma is a farmer. Farmers grow food.",
           "correctAnswer": [
             "My",
             "grandma",
@@ -5827,7 +5827,7 @@
         "value": {
           "id": 270,
           "sentence": "draw_r",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/drawer.png",
           "audioUrl": "",
           "answer": "e",
           "hint": "drawer: ngăn kéo",
@@ -5911,7 +5911,7 @@
             "ngày mai."
           ],
           "scramble": [
-            "Hung và Sam",
+            "nhưng",
             "sẽ viết thư",
             "Họ",
             "ngày mai."
@@ -6024,7 +6024,7 @@
         "value": {
           "id": 19,
           "audioUrl": "",
-          "question": "",
+          "question": "Look! This is my family.",
           "correctAnswer": [
             "Look!",
             "This",
@@ -6108,9 +6108,9 @@
         "type": "multiChoice",
         "value": {
           "id": 20,
-          "question": "<i>Choose the missing letter.</i>\n<b>Mo_day</b>",
+          "question": "Choose the missing letter.\nMo_day",
           "questionImageUrl": "",
-          "questionAudioUrl": "",
+          "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/monday.mp3",
           "choices": [
             "A. f",
             "B. n",
@@ -6154,7 +6154,7 @@
             "rất nhút nhát."
           ],
           "scramble": [
-            "Cô ấy",
+            "nhưng",
             "Bạn",
             "rất nhút nhát."
           ],
@@ -6273,7 +6273,7 @@
         "value": {
           "id": 271,
           "audioUrl": "",
-          "question": "",
+          "question": "quả xoài",
           "correctAnswer": [
             "MA",
             "N",
@@ -6315,7 +6315,7 @@
         "value": {
           "id": 272,
           "sentence": "or_nge",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/orange.png",
           "audioUrl": "",
           "answer": "a",
           "hint": "orange: quả cam",
@@ -6352,8 +6352,8 @@
         "type": "multiChoice",
         "value": {
           "id": 272,
-          "question": "<i>Choose the missing letter.</i>\n<b>jump_r</b>",
-          "questionImageUrl": "",
+          "question": "Choose the missing letter.\njump_r",
+          "questionImageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/jumper.png",
           "questionAudioUrl": "",
           "choices": [
             "A. c",
@@ -6392,7 +6392,7 @@
         "value": {
           "id": 272,
           "audioUrl": "",
-          "question": "",
+          "question": "My friends studied Maths yesterday.",
           "correctAnswer": [
             "My",
             "friends",
@@ -6515,23 +6515,23 @@
         "value": {
           "id": 273,
           "audioUrl": "",
-          "question": "Jenny đi ngủ hôm qua.",
+          "question": "Jenny học Toán sáng hôm qua.",
           "correctAnswer": [
             "Jenny",
-            "went",
-            "to",
-            "bed",
-            "yesterday."
+            "studied",
+            "Maths",
+            "yesterday",
+            "morning."
           ],
           "scramble": [
-            "to",
-            "all",
-            "bed",
+            "morning.",
             "Jenny",
-            "went",
-            "yesterday."
+            "all",
+            "Maths",
+            "yesterday",
+            "studied"
           ],
-          "hint": "Jenny đi ngủ hôm qua. → Jenny went to bed yesterday.",
+          "hint": "Jenny học Toán sáng hôm qua. → Jenny studied Maths yesterday morning.",
           "eraseFlag": 0,
           "topicId": 8
         }
@@ -6562,7 +6562,7 @@
         "value": {
           "id": 21,
           "sentence": "mushr_om",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mushroom.png",
           "audioUrl": "",
           "answer": "o",
           "hint": "mushroom: nấm",
@@ -6639,7 +6639,7 @@
         "value": {
           "id": 21,
           "audioUrl": "",
-          "question": "",
+          "question": "cô/dì/bác gái",
           "correctAnswer": [
             "AU",
             "N",
@@ -6718,7 +6718,7 @@
         "type": "multiChoice",
         "value": {
           "id": 22,
-          "question": "<i>Listen and choose the correct answer.</i>\n<b>What is she doing?</b>",
+          "question": "Listen and choose the correct answer.\nWhat is she doing?",
           "questionImageUrl": "",
           "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/sheispaintingapicture.mp3",
           "choices": [
@@ -6758,7 +6758,7 @@
         "value": {
           "id": 22,
           "audioUrl": "",
-          "question": "",
+          "question": "Dolphins can swim well.",
           "correctAnswer": [
             "Dolphins",
             "can",
@@ -6886,7 +6886,7 @@
         "value": {
           "id": 274,
           "audioUrl": "",
-          "question": "",
+          "question": "OK. How do you go to school, Lucy?",
           "correctAnswer": [
             "OK.",
             "How",
@@ -7023,7 +7023,7 @@
           "scramble": [
             "tuần sau.",
             "Họ",
-            "Jane",
+            "nhưng",
             "sẽ thả diều"
           ],
           "hint": "They will fly a kite next week. → Họ sẽ thả diều tuần sau.",
@@ -7134,7 +7134,7 @@
         "value": {
           "id": 276,
           "audioUrl": "",
-          "question": "",
+          "question": "bóng bầu dục",
           "correctAnswer": [
             "RU",
             "GB",
@@ -7375,7 +7375,7 @@
         "value": {
           "id": 24,
           "audioUrl": "",
-          "question": "",
+          "question": "He can cook Vietnamese food.",
           "correctAnswer": [
             "He",
             "can",
@@ -7506,7 +7506,7 @@
         "value": {
           "id": 277,
           "audioUrl": "",
-          "question": "",
+          "question": "My family members are tall.",
           "correctAnswer": [
             "My",
             "family",
@@ -7552,7 +7552,7 @@
         "value": {
           "id": 278,
           "sentence": "moun_ain",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mountain.png",
           "audioUrl": "",
           "answer": "t",
           "hint": "mountain: núi",
@@ -7753,7 +7753,7 @@
         "value": {
           "id": 279,
           "audioUrl": "",
-          "question": "",
+          "question": "Nam was a fish. His costume was blue.",
           "correctAnswer": [
             "Nam",
             "was",
@@ -7892,7 +7892,7 @@
           "scramble": [
             "đọc sách.",
             "thích",
-            "thích bóng bay",
+            "nhưng",
             "Daisy"
           ],
           "hint": "Daisy likes reading books. → Daisy thích đọc sách.",
@@ -8003,7 +8003,7 @@
         "value": {
           "id": 26,
           "audioUrl": "",
-          "question": "",
+          "question": "nước cô-la",
           "correctAnswer": [
             "C",
             "O",
@@ -8052,7 +8052,7 @@
         "value": {
           "id": 280,
           "sentence": "ca_endar",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/calendar.png",
           "audioUrl": "",
           "answer": "l",
           "hint": "calendar: tờ lịch",
@@ -8138,7 +8138,7 @@
           "scramble": [
             "cùng với ai?",
             "đã đi",
-            "đã chơi đàn ghi-ta",
+            "nhưng",
             "Bạn"
           ],
           "hint": "Who did you go with? → Bạn đã đi cùng với ai?",
@@ -8249,7 +8249,7 @@
         "value": {
           "id": 281,
           "audioUrl": "",
-          "question": "",
+          "question": "diễn viên",
           "correctAnswer": [
             "A",
             "CTO",
@@ -8368,7 +8368,7 @@
         "value": {
           "id": 282,
           "audioUrl": "",
-          "question": "",
+          "question": "Fold the card in half.",
           "correctAnswer": [
             "Fold",
             "the",
@@ -8491,7 +8491,7 @@
         "value": {
           "id": 27,
           "audioUrl": "",
-          "question": "",
+          "question": "A goat can climb.",
           "correctAnswer": [
             "A",
             "goat",
@@ -8752,7 +8752,7 @@
           "scramble": [
             "school",
             "bag.",
-            "mountain",
+            "seven",
             "my",
             "I",
             "take"
@@ -8788,7 +8788,7 @@
         "value": {
           "id": 284,
           "sentence": "v_olin",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/violin.png",
           "audioUrl": "",
           "answer": "i",
           "hint": "violin: đàn vi-ô-lông",
@@ -8865,7 +8865,7 @@
         "value": {
           "id": 284,
           "audioUrl": "",
-          "question": "",
+          "question": "It is hot in summer. I wear shorts.",
           "correctAnswer": [
             "It",
             "is",
@@ -9002,7 +9002,7 @@
           "scramble": [
             "bằng phà.",
             "thường đi",
-            "Bạn",
+            "nhưng",
             "Cậu ấy"
           ],
           "hint": "He often goes by ferry. → Cậu ấy thường đi bằng phà.",
@@ -9057,15 +9057,15 @@
               "vi": "nước"
             },
             {
-              "en": "cola",
-              "vi": "nước cô-la"
+              "en": "doctor",
+              "vi": "bác sĩ"
             },
             {
-              "en": "lemonade",
-              "vi": "nước chanh"
+              "en": "supermarket",
+              "vi": "siêu thị"
             }
           ],
-          "hint": "chips - khoai tây chiên\nwater - nước\ncola - nước cô-la\nlemonade - nước chanh",
+          "hint": "chips - khoai tây chiên\nwater - nước\ndoctor - bác sĩ\nsupermarket - siêu thị",
           "topicId": 1
         }
       },
@@ -9113,7 +9113,7 @@
         "value": {
           "id": 29,
           "audioUrl": "",
-          "question": "",
+          "question": "Go to the board, Nam.",
           "correctAnswer": [
             "Go",
             "to",
@@ -9247,7 +9247,7 @@
             "bơi.",
             "không biết",
             "Mia",
-            "Lan thăm ông bà"
+            "nhưng"
           ],
           "hint": "Mia cannot swim. → Mia không biết bơi.",
           "eraseFlag": 0,
@@ -9364,7 +9364,7 @@
         "value": {
           "id": 286,
           "audioUrl": "",
-          "question": "",
+          "question": "Ý",
           "correctAnswer": [
             "IT",
             "AL",
@@ -9406,7 +9406,7 @@
         "value": {
           "id": 287,
           "sentence": "st_ol",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/stool.png",
           "audioUrl": "",
           "answer": "o",
           "hint": "stool: ghế đẩu",
@@ -9483,7 +9483,7 @@
         "value": {
           "id": 287,
           "audioUrl": "",
-          "question": "",
+          "question": "Would you like chicken noodles?",
           "correctAnswer": [
             "Would",
             "you",
@@ -9730,7 +9730,7 @@
         "value": {
           "id": 31,
           "audioUrl": "",
-          "question": "",
+          "question": "mũi",
           "correctAnswer": [
             "N",
             "OS",
@@ -9772,7 +9772,7 @@
         "value": {
           "id": 32,
           "sentence": "_useum",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/museum.png",
           "audioUrl": "",
           "answer": "m",
           "hint": "museum: bảo tàng",
@@ -9849,7 +9849,7 @@
         "value": {
           "id": 32,
           "audioUrl": "",
-          "question": "",
+          "question": "Peach blossoms are pink.",
           "correctAnswer": [
             "Peach",
             "blossoms",
@@ -9977,7 +9977,7 @@
         "value": {
           "id": 289,
           "audioUrl": "",
-          "question": "",
+          "question": "This is a dolphin. That is an elephant.",
           "correctAnswer": [
             "This",
             "is",
@@ -10067,8 +10067,8 @@
         "type": "multiChoice",
         "value": {
           "id": 290,
-          "question": "<i>Choose the missing letter.</i>\n<b>sand_ls</b>",
-          "questionImageUrl": "",
+          "question": "Choose the missing letter.\nsand_ls",
+          "questionImageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/sandals.png",
           "questionAudioUrl": "",
           "choices": [
             "A. a",
@@ -10114,7 +10114,7 @@
             "trong vườn."
           ],
           "scramble": [
-            "trong công viên tối nay.",
+            "nhưng",
             "đang tưới hoa",
             "trong vườn.",
             "Hùng"
@@ -10171,15 +10171,15 @@
               "vi": "sáo dọc"
             },
             {
-              "en": "flute",
-              "vi": "sáo"
+              "en": "bored",
+              "vi": "chán"
             },
             {
               "en": "saxophone",
               "vi": "kèn sắc-xô-phôn"
             }
           ],
-          "hint": "drums - trống\nrecorder - sáo dọc\nflute - sáo\nsaxophone - kèn sắc-xô-phôn",
+          "hint": "drums - trống\nrecorder - sáo dọc\nbored - chán\nsaxophone - kèn sắc-xô-phôn",
           "topicId": 2
         }
       },
@@ -10218,7 +10218,7 @@
             "girl"
           ],
           "correctIndex": 2,
-          "hint": "girl: cô bé",
+          "hint": "girl: bé gái",
           "topicId": 3
         }
       },
@@ -10227,7 +10227,7 @@
         "value": {
           "id": 291,
           "audioUrl": "",
-          "question": "",
+          "question": "bánh mì",
           "correctAnswer": [
             "B",
             "RE",
@@ -10428,7 +10428,7 @@
         "type": "multiChoice",
         "value": {
           "id": 34,
-          "question": "<i>Choose the missing letter.</i>\n<b>E_hics</b>",
+          "question": "Choose the missing letter.\nE_hics",
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
@@ -10468,7 +10468,7 @@
         "value": {
           "id": 34,
           "audioUrl": "",
-          "question": "",
+          "question": "Did the ant work hard?",
           "correctAnswer": [
             "Did",
             "the",
@@ -10599,7 +10599,7 @@
         "value": {
           "id": 292,
           "audioUrl": "",
-          "question": "",
+          "question": "There were many fun games.",
           "correctAnswer": [
             "There",
             "were",
@@ -10645,7 +10645,7 @@
         "value": {
           "id": 293,
           "sentence": "s_apler",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/stapler.png",
           "audioUrl": "",
           "answer": "t",
           "hint": "stapler: cái dập ghim",
@@ -10846,7 +10846,7 @@
         "value": {
           "id": 294,
           "audioUrl": "",
-          "question": "",
+          "question": "It is cloudy. Let's go for a walk.",
           "correctAnswer": [
             "It",
             "is",
@@ -10982,7 +10982,7 @@
             "không đang thả diều."
           ],
           "scramble": [
-            "Chúng ta",
+            "nhưng",
             "Mình",
             "không đang thả diều."
           ],
@@ -11094,7 +11094,7 @@
         "value": {
           "id": 36,
           "audioUrl": "",
-          "question": "",
+          "question": "mặc",
           "correctAnswer": [
             "W",
             "EA",
@@ -11227,7 +11227,7 @@
             "trong phòng ngủ."
           ],
           "scramble": [
-            "trong lớp.",
+            "nhưng",
             "trong phòng ngủ.",
             "Đức",
             "đang ngủ"
@@ -11340,7 +11340,7 @@
         "value": {
           "id": 296,
           "audioUrl": "",
-          "question": "",
+          "question": "cái kệ",
           "correctAnswer": [
             "S",
             "HE",
@@ -11419,8 +11419,8 @@
         "type": "multiChoice",
         "value": {
           "id": 297,
-          "question": "<i>Choose the missing letter.</i>\n<b>blo_se</b>",
-          "questionImageUrl": "",
+          "question": "Choose the missing letter.\nblo_se",
+          "questionImageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/blouse.png",
           "questionAudioUrl": "",
           "choices": [
             "A. o",
@@ -11459,7 +11459,7 @@
         "value": {
           "id": 297,
           "audioUrl": "",
-          "question": "",
+          "question": "Be safe at the beach!",
           "correctAnswer": [
             "Be",
             "safe",
@@ -11582,7 +11582,7 @@
         "value": {
           "id": 37,
           "audioUrl": "",
-          "question": "",
+          "question": "Hoa did experiments yesterday.",
           "correctAnswer": [
             "Hoa",
             "did",
@@ -11756,7 +11756,7 @@
           "id": 298,
           "sentence": "_njoy",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/enjoy.mp3",
           "answer": "e",
           "hint": "enjoy: thích thú",
           "topicId": 2
@@ -11780,11 +11780,11 @@
               "vi": "khuôn mặt"
             },
             {
-              "en": "finger",
-              "vi": "ngón tay"
+              "en": "sailing",
+              "vi": "đua thuyền buồm"
             }
           ],
-          "hint": "thumb - ngón tay cái\nelbow - khuỷu tay\nface - khuôn mặt\nfinger - ngón tay",
+          "hint": "thumb - ngón tay cái\nelbow - khuỷu tay\nface - khuôn mặt\nsailing - đua thuyền buồm",
           "topicId": 2
         }
       },
@@ -11845,7 +11845,7 @@
             "Let's",
             "beach",
             "keep",
-            "school.",
+            "seven",
             "the"
           ],
           "hint": "Chúng mình hãy giữ bãi biển sạch sẽ. → Let's keep the beach clean.",
@@ -11880,7 +11880,7 @@
           "id": 299,
           "sentence": "acti_e",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/active.mp3",
           "answer": "v",
           "hint": "active: năng động",
           "topicId": 2
@@ -11956,7 +11956,7 @@
         "value": {
           "id": 299,
           "audioUrl": "",
-          "question": "",
+          "question": "Leo works on a farm. He feeds animals.",
           "correctAnswer": [
             "Leo",
             "works",
@@ -12009,7 +12009,7 @@
         "value": {
           "id": 300,
           "sentence": "_yclo",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/cyclo.png",
           "audioUrl": "",
           "answer": "c",
           "hint": "cyclo: xích lô",
@@ -12095,7 +12095,7 @@
           "scramble": [
             "dưới cái ô.",
             "đang ngồi",
-            "Trời có gió, nên họ",
+            "nhưng",
             "Mia"
           ],
           "hint": "Mia is sitting under the umbrella. → Mia đang ngồi dưới cái ô.",
@@ -12206,7 +12206,7 @@
         "value": {
           "id": 39,
           "audioUrl": "",
-          "question": "",
+          "question": "We were in Nha Trang.",
           "correctAnswer": [
             "We",
             "were",
@@ -12290,7 +12290,7 @@
         "type": "multiChoice",
         "value": {
           "id": 40,
-          "question": "<i>Listen and choose the correct answer.</i>\n<b>What are they doing?</b>",
+          "question": "Listen and choose the correct answer.\nWhat are they doing?",
           "questionImageUrl": "",
           "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/theyaregoingtothecinema.mp3",
           "choices": [
@@ -12337,7 +12337,7 @@
           ],
           "scramble": [
             "mỗi tối.",
-            "mỗi cuối tuần.",
+            "nhưng",
             "Trang học bài"
           ],
           "hint": "Trang studies every evening. → Trang học bài mỗi tối.",
@@ -12455,7 +12455,7 @@
         "value": {
           "id": 301,
           "audioUrl": "",
-          "question": "",
+          "question": "cái bảng",
           "correctAnswer": [
             "BO",
             "AR",
@@ -12522,11 +12522,11 @@
               "vi": "kính râm"
             },
             {
-              "en": "sweater",
-              "vi": "áo len"
+              "en": "hippos",
+              "vi": "những con hà mã"
             }
           ],
-          "hint": "hoodie - áo có mũ trùm\njumper - áo len chui đầu\nsunglasses - kính râm\nsweater - áo len",
+          "hint": "hoodie - áo có mũ trùm\njumper - áo len chui đầu\nsunglasses - kính râm\nhippos - những con hà mã",
           "topicId": 2
         }
       },
@@ -12574,7 +12574,7 @@
         "value": {
           "id": 302,
           "audioUrl": "",
-          "question": "",
+          "question": "How old is your mother?",
           "correctAnswer": [
             "How",
             "old",
@@ -12706,7 +12706,7 @@
             "you."
           ],
           "scramble": [
-            "have",
+            "seven",
             "for",
             "are",
             "Apples",
@@ -12821,7 +12821,7 @@
         "value": {
           "id": 41,
           "audioUrl": "",
-          "question": "",
+          "question": "đầu gối",
           "correctAnswer": [
             "K",
             "NE",
@@ -12906,7 +12906,7 @@
           "choices": [
             "A. an",
             "B. a",
-            "C. the",
+            "C. many",
             "D. some"
           ],
           "correctAnswerIndex": 1,
@@ -12940,7 +12940,7 @@
         "value": {
           "id": 42,
           "audioUrl": "",
-          "question": "",
+          "question": "He will dance tomorrow.",
           "correctAnswer": [
             "He",
             "will",
@@ -13068,7 +13068,7 @@
         "value": {
           "id": 304,
           "audioUrl": "",
-          "question": "",
+          "question": "I am from Viet Nam. I am Vietnamese.",
           "correctAnswer": [
             "I",
             "am",
@@ -13122,7 +13122,7 @@
           "id": 305,
           "sentence": "_onely",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/lonely.mp3",
           "answer": "l",
           "hint": "lonely: cô đơn",
           "topicId": 2
@@ -13204,7 +13204,7 @@
             "mỗi Chủ nhật."
           ],
           "scramble": [
-            "Nam có một cây bút chì",
+            "nhưng",
             "mỗi Chủ nhật.",
             "Lan thăm ông bà"
           ],
@@ -13316,7 +13316,7 @@
         "value": {
           "id": 306,
           "audioUrl": "",
-          "question": "",
+          "question": "con lạc đà",
           "correctAnswer": [
             "C",
             "AM",
@@ -13557,7 +13557,7 @@
         "value": {
           "id": 44,
           "audioUrl": "",
-          "question": "",
+          "question": "She works in the morning.",
           "correctAnswer": [
             "She",
             "works",
@@ -13611,7 +13611,7 @@
         "value": {
           "id": 307,
           "sentence": "d_ctor",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/doctor.png",
           "audioUrl": "",
           "answer": "o",
           "hint": "doctor: bác sĩ",
@@ -13688,7 +13688,7 @@
         "value": {
           "id": 307,
           "audioUrl": "",
-          "question": "",
+          "question": "Yesterday we ate local food.",
           "correctAnswer": [
             "Yesterday",
             "we",
@@ -13858,7 +13858,7 @@
         "value": {
           "id": 309,
           "sentence": "mon_ey",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/monkey.png",
           "audioUrl": "",
           "answer": "k",
           "hint": "monkey: con khỉ",
@@ -13935,7 +13935,7 @@
         "value": {
           "id": 309,
           "audioUrl": "",
-          "question": "",
+          "question": "My dad is surfing. He is very good.",
           "correctAnswer": [
             "My",
             "dad",
@@ -14070,7 +14070,7 @@
           ],
           "scramble": [
             "đã rất lạnh.",
-            "đã đến Bà Nà Hills.",
+            "nhưng",
             "Nước biển"
           ],
           "hint": "The sea was cold. → Nước biển đã rất lạnh.",
@@ -14104,7 +14104,7 @@
         "value": {
           "id": 46,
           "sentence": "p_zza",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/pizza.png",
           "audioUrl": "",
           "answer": "i",
           "hint": "pizza: bánh pi-da",
@@ -14121,8 +14121,8 @@
               "vi": "hạt đậu"
             },
             {
-              "en": "pea",
-              "vi": "hạt đậu Hà Lan"
+              "en": "clever",
+              "vi": "thông minh"
             },
             {
               "en": "longan",
@@ -14133,7 +14133,7 @@
               "vi": "tỏi"
             }
           ],
-          "hint": "bean - hạt đậu\npea - hạt đậu Hà Lan\nlongan - quả nhãn\ngarlic - tỏi",
+          "hint": "bean - hạt đậu\nclever - thông minh\nlongan - quả nhãn\ngarlic - tỏi",
           "topicId": 1
         }
       },
@@ -14181,7 +14181,7 @@
         "value": {
           "id": 46,
           "audioUrl": "",
-          "question": "",
+          "question": "sống",
           "correctAnswer": [
             "LI",
             "V",
@@ -14313,7 +14313,7 @@
             "đang chơi cầu lông bây giờ."
           ],
           "scramble": [
-            "Bóng bay được treo",
+            "nhưng",
             "đang chơi cầu lông bây giờ.",
             "Mình"
           ],
@@ -14425,7 +14425,7 @@
         "value": {
           "id": 311,
           "audioUrl": "",
-          "question": "",
+          "question": "Ấn Độ",
           "correctAnswer": [
             "I",
             "ND",
@@ -14449,12 +14449,12 @@
           "question": "",
           "imageUrls": [
             "https://hoangminhtiendev.github.io/ioe4/photos/nephew.png",
-            "https://hoangminhtiendev.github.io/ioe4/photos/aunt.png",
+            "https://hoangminhtiendev.github.io/ioe4/photos/father.png",
             "https://hoangminhtiendev.github.io/ioe4/photos/mother.png"
           ],
           "imageNames": [
             "nephew",
-            "aunt",
+            "father",
             "mother"
           ],
           "correctIndex": 2,
@@ -14544,7 +14544,7 @@
         "value": {
           "id": 312,
           "audioUrl": "",
-          "question": "",
+          "question": "We've got lots of chickens.",
           "correctAnswer": [
             "We've",
             "got",
@@ -14667,7 +14667,7 @@
         "value": {
           "id": 47,
           "audioUrl": "",
-          "question": "",
+          "question": "Draw a purple circle.",
           "correctAnswer": [
             "Draw",
             "a",
@@ -14712,7 +14712,7 @@
           "id": 48,
           "sentence": "ups_t",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/upset.mp3",
           "answer": "e",
           "hint": "upset: buồn bực",
           "topicId": 1
@@ -15019,20 +15019,20 @@
         "type": "choosePhoto",
         "value": {
           "id": 404,
-          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ilikehotdog.mp3",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/ilikehotdogs.mp3",
           "question": "",
           "imageUrls": [
             "https://hoangminhtiendev.github.io/ioe4/photos/iliketodance.png",
             "https://hoangminhtiendev.github.io/ioe4/photos/ilikeiceskating.png",
-            "https://hoangminhtiendev.github.io/ioe4/photos/ilikehotdog.png"
+            "https://hoangminhtiendev.github.io/ioe4/photos/ilikehotdogs.png"
           ],
           "imageNames": [
             "I like to dance.",
             "I like ice skating.",
-            "I like hot dog."
+            "I like hot dogs."
           ],
           "correctIndex": 2,
-          "hint": "I like hot dog: Mình thích bánh mì kẹp xúc xích.",
+          "hint": "I like hot dogs: Mình thích bánh mì kẹp xúc xích.",
           "topicId": 3
         }
       },
@@ -15041,7 +15041,7 @@
         "value": {
           "id": 314,
           "audioUrl": "",
-          "question": "",
+          "question": "Here comes a storm. It is getting dark.",
           "correctAnswer": [
             "Here",
             "comes",
@@ -15179,7 +15179,7 @@
           "scramble": [
             "ở tiệm làm tóc.",
             "Họ làm việc",
-            "Mình"
+            "nhưng"
           ],
           "hint": "They work in a hair salon. → Họ làm việc ở tiệm làm tóc.",
           "eraseFlag": 0,
@@ -15289,7 +15289,7 @@
         "value": {
           "id": 49,
           "audioUrl": "",
-          "question": "",
+          "question": "Nick and Jack will swim tonight.",
           "correctAnswer": [
             "Nick and Jack",
             "will",
@@ -15418,7 +15418,7 @@
           ],
           "scramble": [
             "đã chạy thế nào?",
-            "đã đến thăm Đà Lạt.",
+            "nhưng",
             "Thỏ"
           ],
           "hint": "How did the hare run? → Thỏ đã chạy thế nào?",
@@ -15476,8 +15476,8 @@
               "vi": "buồn ngủ"
             },
             {
-              "en": "sad",
-              "vi": "buồn"
+              "en": "running",
+              "vi": "chạy bộ"
             },
             {
               "en": "worried",
@@ -15488,7 +15488,7 @@
               "vi": "đói"
             }
           ],
-          "hint": "sleepy - buồn ngủ\nsad - buồn\nworried - lo lắng\nhungry - đói",
+          "hint": "sleepy - buồn ngủ\nrunning - chạy bộ\nworried - lo lắng\nhungry - đói",
           "topicId": 2
         }
       },
@@ -15536,7 +15536,7 @@
         "value": {
           "id": 316,
           "audioUrl": "",
-          "question": "",
+          "question": "giày",
           "correctAnswer": [
             "SH",
             "O",
@@ -15655,7 +15655,7 @@
         "value": {
           "id": 317,
           "audioUrl": "",
-          "question": "",
+          "question": "These are our school facilities.",
           "correctAnswer": [
             "These",
             "are",
@@ -15898,7 +15898,7 @@
         "value": {
           "id": 51,
           "audioUrl": "",
-          "question": "",
+          "question": "rửa / giặt",
           "correctAnswer": [
             "WA",
             "S",
@@ -16017,7 +16017,7 @@
         "value": {
           "id": 52,
           "audioUrl": "",
-          "question": "",
+          "question": "She helps at home.",
           "correctAnswer": [
             "She",
             "helps",
@@ -16145,7 +16145,7 @@
         "value": {
           "id": 319,
           "audioUrl": "",
-          "question": "",
+          "question": "I like running. My favourite subject is PE.",
           "correctAnswer": [
             "I",
             "like",
@@ -16281,7 +16281,7 @@
           "scramble": [
             "đã ở trường.",
             "Hôm qua cậu ấy",
-            "Emma"
+            "nhưng"
           ],
           "hint": "He was at school yesterday. → Hôm qua cậu ấy đã ở trường.",
           "eraseFlag": 0,
@@ -16314,7 +16314,7 @@
         "value": {
           "id": 321,
           "sentence": "_usband",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/husband.png",
           "audioUrl": "",
           "answer": "h",
           "hint": "husband: chồng",
@@ -16391,7 +16391,7 @@
         "value": {
           "id": 321,
           "audioUrl": "",
-          "question": "",
+          "question": "ủng / bốt",
           "correctAnswer": [
             "BO",
             "OT",
@@ -16555,7 +16555,7 @@
         "value": {
           "id": 54,
           "sentence": "spina_h",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/spinach.png",
           "audioUrl": "",
           "answer": "c",
           "hint": "spinach: rau chân vịt",
@@ -16580,11 +16580,11 @@
               "vi": "răng"
             },
             {
-              "en": "thumb",
-              "vi": "ngón tay cái"
+              "en": "egg",
+              "vi": "trứng"
             }
           ],
-          "hint": "finger - ngón tay\nback - lưng\ntooth - răng\nthumb - ngón tay cái",
+          "hint": "finger - ngón tay\nback - lưng\ntooth - răng\negg - trứng",
           "topicId": 1
         }
       },
@@ -16632,7 +16632,7 @@
         "value": {
           "id": 54,
           "audioUrl": "",
-          "question": "",
+          "question": "It was great! We were excited.",
           "correctAnswer": [
             "It",
             "was",
@@ -16765,7 +16765,7 @@
         "value": {
           "id": 322,
           "audioUrl": "",
-          "question": "",
+          "question": "There'll be pizza, burgers and chips.",
           "correctAnswer": [
             "There'll",
             "be",
@@ -17004,7 +17004,7 @@
         "value": {
           "id": 324,
           "audioUrl": "",
-          "question": "",
+          "question": "It is nine thirty. Let's have a break.",
           "correctAnswer": [
             "It",
             "is",
@@ -17056,7 +17056,7 @@
           "id": 55,
           "sentence": "g_nerous",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/generous.mp3",
           "answer": "e",
           "hint": "generous: hào phóng",
           "topicId": 1
@@ -17138,7 +17138,7 @@
             "là một loài chim."
           ],
           "scramble": [
-            "là pho mát và nước ngọt.",
+            "nhưng",
             "là một loài chim.",
             "Vẹt"
           ],
@@ -17173,7 +17173,7 @@
         "value": {
           "id": 56,
           "sentence": "b_okshop",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/bookshop.png",
           "audioUrl": "",
           "answer": "o",
           "hint": "bookshop: hiệu sách",
@@ -17216,7 +17216,7 @@
           "choices": [
             "A. a",
             "B. an",
-            "C. the",
+            "C. many",
             "D. some"
           ],
           "correctAnswerIndex": 0,
@@ -17232,12 +17232,12 @@
           "question": "",
           "imageUrls": [
             "https://hoangminhtiendev.github.io/ioe4/photos/car.png",
-            "https://hoangminhtiendev.github.io/ioe4/photos/taxi.png",
+            "https://hoangminhtiendev.github.io/ioe4/photos/bike.png",
             "https://hoangminhtiendev.github.io/ioe4/photos/tram.png"
           ],
           "imageNames": [
             "car",
-            "taxi",
+            "bike",
             "tram"
           ],
           "correctIndex": 0,
@@ -17250,7 +17250,7 @@
         "value": {
           "id": 56,
           "audioUrl": "",
-          "question": "",
+          "question": "con búp bê",
           "correctAnswer": [
             "D",
             "O",
@@ -17302,7 +17302,7 @@
           "id": 325,
           "sentence": "_xcited",
           "imageUrl": "",
-          "audioUrl": "",
+          "audioUrl": "https://hoangminhtiendev.github.io/ioe4/audios/excited.mp3",
           "answer": "e",
           "hint": "excited: hào hứng",
           "topicId": 2
@@ -17385,7 +17385,7 @@
           ],
           "scramble": [
             "không biết chơi đàn ghi-ta.",
-            "không thích ca hát.",
+            "nhưng",
             "Chúng mình"
           ],
           "hint": "We cannot play the guitar. → Chúng mình không biết chơi đàn ghi-ta.",
@@ -17419,7 +17419,7 @@
         "value": {
           "id": 326,
           "sentence": "jum_er",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/jumper.png",
           "audioUrl": "",
           "answer": "p",
           "hint": "jumper: áo len chui đầu",
@@ -17496,7 +17496,7 @@
         "value": {
           "id": 326,
           "audioUrl": "",
-          "question": "",
+          "question": "váy liền",
           "correctAnswer": [
             "DR",
             "E",
@@ -17538,7 +17538,7 @@
         "value": {
           "id": 327,
           "sentence": "_echanic",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/mechanic.png",
           "audioUrl": "",
           "answer": "m",
           "hint": "mechanic: thợ sửa máy",
@@ -17615,7 +17615,7 @@
         "value": {
           "id": 327,
           "audioUrl": "",
-          "question": "",
+          "question": "Mai and Minh study at school.",
           "correctAnswer": [
             "Mai and Minh",
             "study",
@@ -17736,7 +17736,7 @@
         "value": {
           "id": 57,
           "audioUrl": "",
-          "question": "",
+          "question": "What do doctors do?",
           "correctAnswer": [
             "What",
             "do",
@@ -17951,7 +17951,7 @@
           "questionAudioUrl": "",
           "choices": [
             "A. a",
-            "B. the",
+            "B. many",
             "C. an",
             "D. (no word)"
           ],
@@ -18108,7 +18108,7 @@
         "value": {
           "id": 329,
           "audioUrl": "",
-          "question": "",
+          "question": "Sorry, I cannot. I am doing my homework.",
           "correctAnswer": [
             "Sorry,",
             "I",
@@ -18244,7 +18244,7 @@
             "đã nhảy lò cò."
           ],
           "scramble": [
-            "Nam",
+            "nhưng",
             "đã nhảy lò cò.",
             "Hôm qua mình"
           ],
@@ -18356,7 +18356,7 @@
         "value": {
           "id": 59,
           "audioUrl": "",
-          "question": "",
+          "question": "I like apples. He likes bananas.",
           "correctAnswer": [
             "I",
             "like",
@@ -18405,7 +18405,7 @@
         "value": {
           "id": 60,
           "sentence": "pl_nt",
-          "imageUrl": "",
+          "imageUrl": "https://hoangminhtiendev.github.io/ioe4/photos/plant.png",
           "audioUrl": "",
           "answer": "a",
           "hint": "plant: trồng",
@@ -18490,7 +18490,7 @@
           "scramble": [
             "nhưng cũng mệt.",
             "Vui lắm,",
-            "nhưng không thể bay."
+            "nhưng"
           ],
           "hint": "It was fun, but it was tiring. → Vui lắm, nhưng cũng mệt.",
           "eraseFlag": 0,
